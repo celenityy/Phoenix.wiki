@@ -1,1 +1,6 @@
-Welcome to the Wiki.
+Welcome to Phoenix! Grab yourself a cup of coffee & stay awhile. ☕
+
+___
+
+## [Features](https://codeberg.org/Magnesium1062/Phoenix/wiki/Features)
+## [Website Compatibility](https://codeberg.org/Magnesium1062/Phoenix/wiki/Web-Compat)
