@@ -104,7 +104,7 @@ ___
 |                     **[Waterfox](https://www.waterfox.net/)**          - **<span style="color:red">Fork</span>**                      | **<span style="color:orange">Partially</span>** |        **<span style="color:orange">Yes w/ Fallback</span>**        | **<span style="color:orange">Cloudflare (w/ oDoH)</span>** |
 |                      **[Zen](https://www.zen-browser.app/)**           - **<span style="color:red">Fork</span>**                      |      **<span style="color:red">No</span>**      | **<span style="color:#fc5f1a">Limited Rollout w/ Fallback </span>** |      **<span style="color:orange">Cloudflare</span>**      |
 
-**ADVANCED HARDENING**
+### **ADVANCED HARDENING**
 
 The following are advanced features that may cause breakage & some headache at the cost of enhanced privacy & security. **Not for everyone.** See [here](https://codeberg.org/Magnesium1062/Phoenix/wiki/Web-Compat) for details.
 

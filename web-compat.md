@@ -8,7 +8,7 @@ Please report any breakage as you encounter it!
 
 `app.plex.tv` - Movies & Shows provided by Plex may stream at a lower quality or complain due to lack of DRM. Does not impact local media
 
-HARDENED:
+### HARDENED:
 
 `appleid.apple.com` - Certain icons (such as the "X" in the top left corner of the box when adding a payment method) won't display unless `network.http.referer.XOriginPolicy` is set to `1` (or `0`)
 
