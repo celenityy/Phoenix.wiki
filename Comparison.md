@@ -168,7 +168,7 @@ That being said:
 
 Safe Browsing is a powerful tool that provides real-time protection against malicious downloads & domains.
 
-Firefox's [implementation of Safe Browsing](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work) is generally privacy-respecting, with the only concerns being:
+Firefox's [implementation of Safe Browsing](https://feeding.cloud.geek.nz/posts/how-safe-browsing-works-in-firefox/) is generally privacy-respecting, with the only concerns being:
 
 * Safe Browsing exposes your IP Address to Google *(Use a VPN/Proxy or some other way to mask your IP Address, which you should be doing anyways)*
 * By default, Safe Browsing also [shares metadata of your downloaded files with Google](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work#w_what-information-is-sent-to-mozilla-or-its-partners-when-phishing-and-malware-protection-is-enabled). *(Where this applies is documented on the table)*
