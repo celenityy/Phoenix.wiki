@@ -144,8 +144,8 @@ ___
 
 ### What else do I need to know?
 
-* **Phoenix** & **Brace** provide additional protection against malicious domains by setting Quad9 as the default DNS resolver.
-* On top of Mozilla's blocklist, **Phoenix** also includes an enhanced extension blocklist of its own. 
+* **Phoenix** & **Brace** provide additional protection against malicious domains by setting [Quad9](https://quad9.net/) as the default DNS resolver.
+* On top of Mozilla's blocklist, **Phoenix** also includes [an enhanced extension blocklist of its own](https://codeberg.org/Magnesium1062/Phoenix/src/branch/main/policies/Blocklist/blocklist.json). 
 * **Brace** blocks **all** extensions besides **uBlock Origin**, **NoScript**, & **enhanced-h264ify**.
 
 # NOTES:
