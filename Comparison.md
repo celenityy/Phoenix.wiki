@@ -198,7 +198,7 @@ Additionally, **Phoenix** enables the following lists:
 * **HaGeZi's Threat Intelligence Feeds**
 * **HaGeZi's Threat Intelligence Feeds - IPs**
 * **Phishing URL Blocklist**
-* **BadBlock**
+* **BadBlock - Unsafe**
 * **Dan Pollock’s hosts file**
 * **EasyList/uBO – Cookie Notices**
 * **AdGuard/uBO – Cookie Notices**
@@ -211,11 +211,11 @@ Additionally, **Phoenix** enables the following lists:
 
 **Phoenix** also adds the following lists (but does *not* enable them by default):
 
-* **BadBlock - Unsafe** *(Included in BadBlock)*
 * **HaGeZi's Badware Hoster Blocklist**
 * **HaGeZi's Most Abused TLDs**
 * **Newly Registered Domains (14 Days)**
 * **BadBlock Lite**
+* **BadBlock**
 * **BadBlock+**
 * **HaGeZi - Multi LIGHT**
 * **HaGeZi - Multi NORMAL**
