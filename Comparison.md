@@ -10,9 +10,9 @@ Please report any issues or inaccuracies!
 
 Forks:
 
-* **Add increased attack surface & trusted party**
-* **Result in delayed updates**
-* **Are usually unnecessary & what they accomplishes can be accomplished through configs/policies/user.js files**
+* **Increase attack surface**
+* **Result in delayed updates, posing severe security concerns**
+* **Are usually unnecessary & what they accomplish can generally be accomplished through other means *(ex. configs/policies/user.js files)***
 * **Cause serious harm if simply treated as a hobbyist project** - Remember that your browser is one of the, if not **the**, most security-sensitive components in your life. It **must** be taken seriously!
 
 **In nearly all cases *(With the most notable exceptions being Mullvad Browser & Tor Browser)*  you should opt to use configs/policies/user.js files *(or whatever else suits your fancy)* instead.**
