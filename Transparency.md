@@ -96,10 +96,10 @@ Note that all of this applies to any standard installation of uBlock Origin *(be
 
 ### Misc.
 
-On launch of your browser, as well as a set interval, Phoenix will connect to [Codeberg](https://codeberg.org/) in order to check for updates to our configuration. Additionally, on macOS, Phoenix updates its policies through [our own Codeberg Tap Repository](https://codeberg.org/Magnesium1062/Phoenix-Policies-macOS). On Fedora Linux, policies are updated through [our COPR Repository](https://copr.fedorainfracloud.org/coprs/retold3202/Phoenix-Policies/).
+On launch of your browser, as well as a set interval, Phoenix will connect to [Codeberg](https://codeberg.org/) in order to check for updates to our configuration. Additionally, on macOS, Phoenix updates its policies through [our own Codeberg Tap Repository](https://codeberg.org/celenity/Phoenix-Policies-macOS). On Fedora Linux, policies are updated through [our COPR Repository](https://copr.fedorainfracloud.org/coprs/retold3202/Phoenix-Policies/).
 
 No sensitive data is shared with Codeberg or the Fedora Project besides your IP address. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md) & Fedora's [here](https://docs.fedoraproject.org/en-US/legal/privacy/).
 
-To disable this functionality, you may install Phoenix [manually](https://codeberg.org/Magnesium1062/Phoenix#manual-mode-not-recommended).
+To disable this functionality, you may install Phoenix [manually](https://codeberg.org/celenity/Phoenix#manual-mode-not-recommended).
 
 Phoenix may additionally connect to OCSP servers for revocation checks when a domain doesn't support CRLite and doesn't enable stapling. No sensitive information is shared in these cases besides your IP address.

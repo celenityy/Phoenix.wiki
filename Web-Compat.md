@@ -18,6 +18,8 @@ Please report any breakage as you encounter it!
 
 `www.crazygames.com` - Games require `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`. Some games (Ex. https://www.crazygames.com/game/tag-2-3-4-players) also require `network.http.referer.XOriginPolicy` set to `1` (or `0`)
 
+`www.jerseymikes.com` - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
+
 `fandango.com` - Requires `javascript.options.wasm` set to `true` for various functionality (ex. Sign-in & "FanRewards Points")
 
 `drive.google.com` - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback
