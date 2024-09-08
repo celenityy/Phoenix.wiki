@@ -10,19 +10,33 @@ Please report any breakage as you encounter it!
 
 ### HARDENED:
 
+The following are **only** problems on our **Hardened** config.
+
 `appleid.apple.com` - Certain icons (such as the "X" in the top left corner of the box when adding a payment method) won't display unless `network.http.referer.XOriginPolicy` is set to `1` (or `0`)
 
-`search.brave.com` - Requires `webgl.disabled` set to `false` for Maps functionality & `javascript.options.wasm` set to `true` for CAPTCHAs
+`search.brave.com` - Requires `webgl.disabled` set to `false` & permission granted to extract canvas data for Maps functionality, also requires `javascript.options.wasm` set to `true` for CAPTCHAs
 
 `www.chipotle.com` - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
 
+`www.coolmathgames.com` - Games require `webgl.disabled` set to `false`, some also require `javascript.options.wasm` set to `true` & may require permission granted to extract canvas data, as well as granted autoplay permission
+
 `www.crazygames.com` - Games require `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`. Some games (Ex. https://www.crazygames.com/game/tag-2-3-4-players) also require `network.http.referer.XOriginPolicy` set to `1` (or `0`)
+
+`www.emulatrix.com` - Requires `webgl.disabled` set to `false`
 
 `fandango.com` - Requires `javascript.options.wasm` set to `true` for various functionality (ex. Sign-in & "FanRewards Points")
 
 `drive.google.com` - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback
 
 `earth.google.com` - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`
+
+`binbashbanana.github.io` - Requires `javascript.options.wasm` set to `true` 
+
+`grubbyplaya.github.io` - Requires `javascript.options.wasm` set to `true`
+
+`udbsite.github.io` - Requires `javascript.options.wasm` set to `true`
+
+`vinmannie.github.io` - Requires `javascript.options.wasm` set to `true`
 
 `amazon-web.grubhub.com` - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`)
 
