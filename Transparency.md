@@ -24,23 +24,46 @@ You can check out [Mozilla's Privacy Policy](https://www.mozilla.org/privacy/fir
 
 Additionally, while not enabled by default, Phoenix also supports [Firefox Sync](https://www.mozilla.org/firefox/features/sync/). Firefox Sync uses E2EE, meaning Mozilla has no access to any data shared. You can learn more about what data is collected & how it's handled by Mozilla [here](https://www.mozilla.org/privacy/firefox/#sync) & [here](https://www.mozilla.org/privacy/mozilla-accounts/). You can also learn more about Sync's design [here](https://hacks.mozilla.org/2018/11/firefox-sync-privacy/).
 
-### Google
+### Search
 
-Unfortunately, Firefox's default search engine is currently Google. It is impossible for us to change this. **We would strongly recommend our users switch to a more private alternative, such as [Brave Search](https://search.brave.com/) or [DuckDuckGo](https://duckduckgo.com/), the latter of which is included as an option in Firefox by default.** 
+Firefox's default search engine is currently Google. This is **not** the case for Phoenix.
 
-Phoenix does however disable search suggestions, meaning that **the only data sent to Google (or your search engine of choice) is explicitly what you choose to send it.**
+Phoenix's default search engine is [Brave Search](https://search.brave.com/), due its strong focus on privacy, lack of censorship, & independent search index.
 
-You can see Google's privacy policy [here](https://policies.google.com/privacy) to better understand how this data is handled *(it is not handled well :/)*.
+See Brave's privacy policy [here](https://search.brave.com/help/privacy-policy) for information on what data they collect & how they handle it.
 
-Additionally, Phoenix makes use of Google's Safe Browsing technology to provide real-time protection against malicious domains & downloaded files. You can see [here](https://feeding.cloud.geek.nz/posts/how-safe-browsing-works-in-firefox/) & [here](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work) to better understand how this works.  
+**Keep in mind that you are always in control - When you first install Phoenix, it will ask you before changing your default search engine to Brave.**
+
+In addition to the search engines Firefox includes by default, Phoenix adds the following for you to choose from:
+
+* DuckDuckGo (HTML) - [Privacy Policy](https://duckduckgo.com/privacy)
+* DuckDuckGo (Lite) - [Privacy Policy](https://duckduckgo.com/privacy)
+* Ecosia - [Privacy Policy](https://blog.ecosia.org/privacy/)
+* Kagi - [Privacy Policy](https://kagi.com/privacy)
+* Kagi (HTML) - [Privacy Policy](https://kagi.com/privacy)
+* Mojeek - [Privacy Policy](https://www.mojeek.com/about/privacy/)
+* Mullvad Leta (Brave Index) - [Privacy Policy](https://mullvad.net/help/privacy-policy)
+* Mullvad Leta (Google Index) - [Privacy Policy](https://mullvad.net/help/privacy-policy)
+* Qwant - [Privacy Policy](https://about.qwant.com/en/legal/confidentialite/)
+* Startpage - [Privacy Policy](https://www.startpage.com/en/privacy-policy/)
+
+Phoenix even gives you the option to not use a search engine at all!
+
+It should also be noted that Phoenix fully disables search suggestions, meaning that **the only data sent to your search engine of choice is explicitly what you choose to send it.**
+
+### Google Safe Browsing
+
+By default, Firefox (& Phoenix) make use of Google's Safe Browsing technology to provide real-time protection against malicious domains & downloaded files. You can see [here](https://feeding.cloud.geek.nz/posts/how-safe-browsing-works-in-firefox/) & [here](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work) to better understand how this works.  
 
 Out of the box, if Firefox can't identify a file you download, it can send metadata to Google. Phoenix fully disables this functionality, meaning that the only queries you will see to Google for this functionality are simply used for updating the database. **All checks for malicious domains & downloaded files are done locally on device.**
 
 This will expose your IP address to Google, so you should ensure that you are making use of some kind of VPN or proxy, which you should already be doing anyways.
 
+You can see Google's privacy policy [here](https://policies.google.com/privacy).
+
 ### Quad9
 
-Phoenix enables DNS over HTTPS (without Fallback), with [Quad9](https://quad9.net/) as the default provider. 
+Phoenix enables DNS over HTTPS (without Fallback), with [Quad9](https://quad9.net/) as the default provider.
 
 DNS over HTTPS provides a substantial improvement to privacy & security, so we believe that it's in the best interest of our users to enable.
 
@@ -96,7 +119,7 @@ Note that all of this applies to any standard installation of uBlock Origin *(be
 
 ### Misc.
 
-On launch of your browser, as well as a set interval, Phoenix will connect to [Codeberg](https://codeberg.org/) in order to check for updates to our configuration. Additionally, on macOS, Phoenix updates its policies through [our own Codeberg Tap Repository](https://codeberg.org/celenity/Phoenix-Policies-macOS). On Fedora Linux, policies are updated through [our COPR Repository](https://copr.fedorainfracloud.org/coprs/retold3202/Phoenix-Policies/).
+On launch of your browser, as well as a set interval, Phoenix will connect to our domain `phoenix.celenity.dev` (hosted over on [Codeberg](https://codeberg.org/)) in order to check for configuration updates. Additionally, on macOS, Phoenix updates its policies through [our own Codeberg Tap Repository](https://codeberg.org/celenity/Phoenix-Policies-macOS). On Fedora Linux, policies are updated through [our COPR Repository](https://copr.fedorainfracloud.org/coprs/celenity/phoenix-policies/).
 
 No sensitive data is shared with Codeberg or the Fedora Project besides your IP address. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md) & Fedora's [here](https://docs.fedoraproject.org/en-US/legal/privacy/).
 
