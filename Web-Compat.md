@@ -40,6 +40,8 @@ The following are **only** problems on our **Hardened** config.
 
 `amazon-web.grubhub.com` - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`)
 
+`www.ivpn.net` - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for payment
+
 `www.jerseymikes.com` - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
 
 `www.kraken.com` - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for account log-in/sign-up
