@@ -109,7 +109,7 @@ Our blocklist currently includes the following:
 * ⚠️ [Ecosia — The search engine that plants trees](https://addons.mozilla.org/firefox/addon/ecosia-the-green-search/)
 * ⚠️ [Eno® from Capital One®](https://addons.mozilla.org/firefox/addon/capital-one-eno/)
 * ⚠️ [ExpressVPN](https://addons.mozilla.org/firefox/addon/expressvpn/)
-* [Ezy Alarm Clock & Custom Web Search](https://addons.mozilla.org/firefox/addon/ezy-alarmclock-customwebsearch/)
+* ⚠️ [Ezy Alarm Clock & Custom Web Search](https://addons.mozilla.org/firefox/addon/ezy-alarmclock-customwebsearch/)
 * ⚠️ [Ezy Photo Tab & Custom Web Search](https://addons.mozilla.org/firefox/addon/ezyphototabcustomwebsearch/)
 * ⚠️ [Ezy Screenshot & Custom Web Search](https://addons.mozilla.org/firefox/addon/ezyscreenshotcustom-web-search/)
 * ⚠️ [Ezy Speed Test & Custom Web Search](https://addons.mozilla.org/firefox/addon/ezy-speed-test-customwebsearch/)
