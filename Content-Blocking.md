@@ -30,6 +30,7 @@ We include our own custom configuration, which enables the following lists by de
 * [EasyList - Social Widgets](https://ublockorigin.github.io/uAssets/thirdparties/easylist-social.txt)
 * [EasyPrivacy](https://ublockorigin.github.io/uAssets/thirdparties/easyprivacy.txt)
 * [Fanboy - Anti-Facebook](https://secure.fanboy.co.nz/fanboy-antifacebook.txt)
+* [FMHY Unsafe sites filterlist - Plus](https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist.txt)
 * [HaGeZi - Multi PRO++](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/pro.plus.txt)
 * [HaGeZi's Dynamic DNS Blocklist](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/dyndns.txt)
 * [HaGeZi's Threat Intelligence Feeds](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/tif.txt)
@@ -57,6 +58,7 @@ In addition to these lists, we also add the following built-in for you to choose
 * [Developer Dan's Ads & Tracking](https://www.github.developerdan.com/hosts/lists/ads-and-tracking-extended.txt)
 * [Divested Combined Blocklist](https://divested.dev/hosts-domains-wildcards)
 * [DRM Blocklist](https://badblock.celenity.dev/abp/drm.txt)
+* [FMHY Unsafe sites filterlist - Basic](https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist-basic.txt)
 * [HaGeZi - Multi LIGHT](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/light.txt)
 * [HaGeZi - Multi NORMAL](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/multi.txt)
 * [HaGeZi - Multi PRO](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/pro.txt)
@@ -69,6 +71,13 @@ In addition to these lists, we also add the following built-in for you to choose
 * [oisd](https://big.oisd.nl/)
 * [oisd nsfw](https://nsfw.oisd.nl/)
 * [Steven Black (Unified)](https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts)
+* [YouTube Anti-Shorts](https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/yt-shorts.txt)
+* [YouTube Neuter](https://raw.githubusercontent.com/mchangrh/yt-neuter/main/yt-neuter.txt)
+* [YouTube Neuter - SponsorBlock Supplement](https://raw.githubusercontent.com/mchangrh/yt-neuter/main/filters/sponsorblock.txt)
+
+**NOTE:** Do not unnecessarily combine lists. For instance, if you use `HaGeZi - Multi ULTIMATE`, you should disable `HaGeZi - Multi LIGHT, NORMAL, PRO, & PRO++`. Same for the `BadBlock` lists. This will unnecessarily & fairly severely degrade your performance, without any gain or actual benefit, since all rules covered by lower tiers are also covered by the higher tiers.
+
+We would **highly** recommend users leave `HaGeZi's Threat Intelligence Feeds` enabled - However, if you are on a lower end device & the list is simply too much to process, you could consider disabling it & using `HaGeZi's Threat Intelligence Feeds - Medium` instead. **Do not keep both enabled at once, see above.**
 
 We would generally recommend users stick to our default selection of lists - as they are carefully considered & of the highest quality possible. The other lists we build in can be desirable though depending on you, your device, & your personal preference.
 
