@@ -2,7 +2,10 @@ Welcome to Phoenix! Grab yourself a cup of coffee & stay awhile. ☕
 
 ___
 
-## [Features](https://codeberg.org/celenity/Phoenix/wiki/Features)
-## [Website Compatibility](https://codeberg.org/celenity/Phoenix/wiki/Web-Compat)
-## [Comparison Table](https://codeberg.org/celenity/Phoenix/wiki/Comparison)
-## [Privacy Notice](https://codeberg.org/celenity/Phoenix/wiki/Transparency)
+## [Comparison Table](Comparison.md)
+## [Content Blocking](Content-Blocking.md)
+## [Extensions](Extensions.md)
+## [Features](Features.md)
+## [Privacy Notice](Transparency.md)
+## [Search](Search.md)
+## [Website Compatibility](Web-Compat.md)

@@ -47,7 +47,7 @@ In addition to the search engines Firefox includes by default, Phoenix adds the 
 * Qwant - [Privacy Policy](https://about.qwant.com/en/legal/confidentialite/)
 * Startpage - [Privacy Policy](https://www.startpage.com/en/privacy-policy/)
 
-Phoenix even gives you the option to not use a search engine at all!
+Phoenix even gives you the option to use no search engine at all!
 
 It should also be noted that Phoenix fully disables search suggestions, meaning that **the only data sent to your search engine of choice is explicitly what you choose to send it.**
 

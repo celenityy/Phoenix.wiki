@@ -18,7 +18,7 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 
 * Enforces that full URLs are always shown
 
-* Enforces always showing punycode to protect against [IDN Homograph Attacks](https://wikipedia.org/wiki/IDN_homograph_attack)
+* Always shows punycode by default to protect against [IDN Homograph Attacks](https://wikipedia.org/wiki/IDN_homograph_attack)
 
 * Disables autofilling/autocompleting URLs to avoid undesired connections
 
