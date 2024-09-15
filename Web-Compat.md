@@ -54,4 +54,4 @@ The following are **only** problems on our **Hardened** config.
 
 `wallet.proton.me` - Requires `javascript.options.wasm` set to `true`
 
-`twitter.com`/`x.com` - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for images to appear in DMs
+`twitter.com`/`x.com` - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for images to appear in DMs, requires permission granted to extract canvas data to add a profile picture
