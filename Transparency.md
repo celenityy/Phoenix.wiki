@@ -41,6 +41,7 @@ In addition to the search engines Firefox includes by default, Phoenix adds the 
 * Ecosia - [Privacy Policy](https://blog.ecosia.org/privacy/)
 * Kagi - [Privacy Policy](https://kagi.com/privacy)
 * Kagi (HTML) - [Privacy Policy](https://kagi.com/privacy)
+* MetaGer - [Privacy Policy](https://metager.org/datenschutz)
 * Mojeek - [Privacy Policy](https://www.mojeek.com/about/privacy/)
 * Mullvad Leta (Brave Index) - [Privacy Policy](https://mullvad.net/help/privacy-policy)
 * Mullvad Leta (Google Index) - [Privacy Policy](https://mullvad.net/help/privacy-policy)

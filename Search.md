@@ -15,6 +15,7 @@ Note that after installing Phoenix, **Firefox will always ask you before changin
 * [Ecosia](https://www.ecosia.org/)
 * [Kagi](https://kagi.com)
 * [Kagi HTML](https://kagi.com/html)
+* [MetaGer](https://metager.org/)
 * [Mojeek](https://www.mojeek.com/)
 * [Mullvad Leta](https://leta.mullvad.net/)
 * [Qwant](https://www.qwant.com/)
