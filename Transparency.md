@@ -120,10 +120,10 @@ Note that all of this applies to any standard installation of uBlock Origin *(be
 
 ### Misc.
 
-On launch of your browser, as well as a set interval, Phoenix will connect to our domain `phoenix.celenity.dev` (hosted over on [Codeberg](https://codeberg.org/)) in order to check for configuration updates. Additionally, on macOS, Phoenix updates its policies through [our own Codeberg Tap Repository](https://codeberg.org/celenity/Phoenix-Policies-macOS). On Fedora Linux, policies are updated through [our COPR Repository](https://copr.fedorainfracloud.org/coprs/celenity/phoenix-policies/).
+On launch of your browser, as well as a set interval, Phoenix will connect to our domain `phoenix.celenity.dev` (hosted over on [Codeberg](https://codeberg.org/)) in order to check for configuration updates. Additionally, on macOS, Phoenix updates its policies through [our own Codeberg Tap Repository](https://codeberg.org/celenity/Phoenix-Policies-macOS). On Arch Linux, policies are updated through the [AUR](https://aur.archlinux.org/packages/phoenix-policies). On Fedora Linux, policies are updated through [our COPR Repository](https://copr.fedorainfracloud.org/coprs/celenity/phoenix-policies/).
 
-No sensitive data is shared with Codeberg or the Fedora Project besides your IP address. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md) & Fedora's [here](https://docs.fedoraproject.org/en-US/legal/privacy/).
+No sensitive data is shared with Codeberg, Arch Linux, or the Fedora Project besides your IP address. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md), Arch's [here](https://terms.archlinux.org/docs/privacy-policy/), & Fedora's [here](https://docs.fedoraproject.org/en-US/legal/privacy/).
 
-To disable this functionality, you may install Phoenix [manually](https://codeberg.org/celenity/Phoenix#manual-mode-not-recommended).
+To disable this functionality, you may install Phoenix [manually](https://phoenix.celenity.dev/#manual-mode-not-recommended).
 
 Phoenix may additionally connect to OCSP servers for revocation checks when a domain doesn't support CRLite and doesn't enable stapling. No sensitive information is shared in these cases besides your IP address.
