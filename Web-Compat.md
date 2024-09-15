@@ -26,6 +26,8 @@ The following are **only** problems on our **Hardened** config.
 
 `fandango.com` - Requires `javascript.options.wasm` set to `true` for various functionality (ex. Sign-in & "FanRewards Points")
 
+`favicon.io` - Requires permission granted to extract canvas data
+
 `gitlab.com` - Requires permission granted to extract canvas data to add a public avatar
 
 `drive.google.com` - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback
