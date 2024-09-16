@@ -1,11 +1,16 @@
 Welcome to Phoenix! Grab yourself a cup of coffee & stay awhile. ☕
 
+**All users are encouraged to read through this wiki** - however pages marked with ❗ are *especially* important.
+
 ___
 
-## [Comparison Table](Comparison.md)
-## [Content Blocking](Content-Blocking.md)
-## [Extensions](Extensions.md)
-## [Features](Features.md)
-## [Privacy Notice](Transparency.md)
-## [Search](Search.md)
-## [Website Compatibility](Web-Compat.md)
+- [❗ Important](Important.md)
+- [❗ Limitations](Limitations.md)
+- [🫂 Comparison Table](Comparison.md)
+- [🤔 Why Firefox?](Why-Firefox.md)
+- [🛑 Content Blocking](Content-Blocking.md)
+- [➕ Extensions](Extensions.md)
+- [⭐ Features](Features.md)
+- [🔒 Privacy Notice](Transparency.md)
+- [🔎 Search](Search.md)
+- [🌐 Website Compatibility](Web-Compat.md)

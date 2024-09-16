@@ -1,4 +1,4 @@
-# Search
+# 🔎 Search
 
 Firefox's default search engine is Google.
 

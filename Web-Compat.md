@@ -1,3 +1,5 @@
+# 🌐 Website Compatibility
+
 Documenting websites that have issues with Phoenix & why, as well as fixes if applicable
 
 Please report any breakage as you encounter it!

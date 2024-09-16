@@ -1,4 +1,6 @@
-**Privacy Considerations when using Phoenix**
+# 🔒 Privacy Notice
+
+Privacy Considerations when using Phoenix
 
 **1.** Phoenix does not collect any data of any kind. It is impossible for us to even if we wanted to, due to the nature of this project.
 
@@ -117,6 +119,12 @@ Out of the box, Phoenix includes the [uBlock Origin](https://github.com/gorhill/
 **No sensitive information is sent to any of these providers besides your IP address!**
 
 Note that all of this applies to any standard installation of uBlock Origin *(besides Codeberg)*.
+
+### Chrome Mask
+
+Out of the box, Phoenix includes the [Chrome Mask](https://github.com/denschub/chrome-mask) browser extension to enhance usability & improve quality of life, as it is developed by a Mozilla employee, & meets our high quality standards.
+
+You can see their privacy policy [here](https://github.com/denschub/chrome-mask/blob/main/Privacy.md) - No sensitive data is collected.
 
 ### Misc.
 

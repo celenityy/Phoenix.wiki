@@ -1,4 +1,4 @@
-# Features (WIP)
+# ⭐ Features (WIP)
 
 Note that this list is not exhaustive, Phoenix also covers much more that can be seen directly from our cfg files & policies. This is just what's notable.
 
@@ -14,13 +14,13 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 
 * Disables Search Suggestions/keylogging
 
-* Prevents installed search engines from remotely updating
+* Prevents pre-installed search engines from remotely updating *(May re-evaluate)*
 
 * Enforces that full URLs are always shown
 
 * Always shows punycode by default to protect against [IDN Homograph Attacks](https://wikipedia.org/wiki/IDN_homograph_attack)
 
-* Disables autofilling/autocompleting URLs to avoid undesired connections
+* Disables autofilling/autocompleting URLs to avoid undesired connections (Can be re-enabled by setting `browser.urlbar.autoFill` to `true` in your `about:config`)
 
 * Enforces excluding JavaScript from URLbar results
 
@@ -62,15 +62,17 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 
 * Enables [DNS over HTTPS](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/) without fallback & sets to [Quad9](https://quad9.net/) by default
 
-* Expands list of built-in DoH providers
+* Expands list of built-in DoH providers - See [here](Transparency.md#quad9)
+
+* Expands list of default search engines - See [here](Search.md)
 
 * Disables DoH Connectivity Checks
 
 * Prevents disabling DoH from registry checks
 
-* Enforces [EncryptedClientHello](https://blog.cloudflare.com/announcing-encrypted-client-hello)
+* Enables [EncryptedClientHello](https://blog.cloudflare.com/announcing-encrypted-client-hello)
 
-* Enables native DNS HTTPS Lookups
+* Enables native DNS HTTPS Lookups by default
 
 * Enables & enforces [CRLite Revocation Checks](https://blog.mozilla.org/security/2020/01/09/crlite-part-1-all-web-pki-revocations-compressed/)
 
@@ -96,13 +98,13 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 
 * Denies websites access to geolocation by default
 
-* Removes Google & Microsoft Geolocation Providers (Hopefully better solution can be found here)
+* Removes Google & Microsoft Geolocation Providers - Uses [BeaconDB](https://beacondb.net/) instead - *See [here](Transparency.md#geolocation) for details*
 
 * Hardens WebRTC
 
 * Always sandboxes the [WebRTC Media Transport](https://searchfox.org/mozilla-central/source/security/sandbox/common/SandboxSettings.cpp)
 
-* Disables Search & Form History - [Can be leaked to websites](https://blog.mindedsecurity.com/2011/10/autocompleteagain.html)
+* Disables Search & Form History - [Can be leaked to websites](https://blog.mindedsecurity.com/2011/10/autocompleteagain.html) *(Browsing history is still supported, but cleared on exit by default as noted below)*
 
 * Disables disk caching
 
@@ -132,11 +134,11 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 
 * Enforces only allowing extensions signed by Mozilla
 
-* Enforces Mozilla's [Extension Blocklist](https://wiki.mozilla.org/Extension_Blocklisting) & includes our own blocklist of questionable/malicious/undesired extensions from the AMO
+* Enforces Mozilla's [Extension Blocklist](https://wiki.mozilla.org/Extension_Blocklisting) & includes our own blocklist of questionable/malicious/undesired extensions from the AMO - *See [here](Extensions.md) for details*
 
-* Only allows installing extensions from the [AMO](https://addons.mozilla.org/) (With exceptions for [Mullvad's browser extension](https://mullvad.net/help/mullvad-browser-extension), [Bypass Paywalls Clean](https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean), & [Query AMO ID](https://github.com/mkaply/queryamoid))
+* Only allows installing extensions from the [AMO](https://addons.mozilla.org/) (With certain exceptions as explained [here](Extensions.md)
 
-* Installs, enforces, & configures [uBlock Origin](https://github.com/gorhill/uBlock)
+* Installs, enforces, & configures [uBlock Origin](https://github.com/gorhill/uBlock) - *See [here](Content-Blocking.md) for more details*
 
 * Disables bypassing 3rd party extension installation prompts
 
@@ -222,13 +224,13 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 
 * Enforces extension updates
 
-* Disables Remote Debugging features
+* Fully locks & disables Remote Debugging features
 
 * Enforces that URLs are never logged in Reader errors
 
 * Enables [Containers](https://support.mozilla.org/kb/how-use-firefox-containers) & isolates site permissions per container
 
-* Enables Mozilla's new UI for switching & managing browser profiles
+* Enables Mozilla's new WIP UI for switching & managing browser profiles
 
 * Forces pop-ups to open in new tabs instead of new windows
 
@@ -243,6 +245,8 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 * Locks various prefs that actively harm privacy rather than improve it
 
 #### Misc.
+
+* Installs [Chrome Mask](https://github.com/denschub/chrome-mask) by default
 
 * Disables Mozilla [Feature/Extension Recommendations](https://support.mozilla.org/kb/recommendations-firefox) & [Discovery](https://support.mozilla.org/kb/personalized-extension-recommendations)
 
@@ -260,7 +264,7 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 
 * Removes all Mozilla Promotions & Advertising
 
-* Disables Mozilla Onboarding & about:welcome
+* Disables Mozilla Onboarding & `about:welcome`
 
 * Disables "UI Tour" & various other "feature tours"
 
@@ -294,7 +298,7 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 
 * Enables smooth scrolling by default & enforces with prefs from [Smoothfox](https://github.com/yokoffing/Betterfox/blob/main/Smoothfox.js)
 
-* Enables support for custom CSS
+* Enables support for custom CSS out of the box
 
 * Automatically exports bookmarks to HTML by default
 
@@ -302,7 +306,7 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 
 * Enables viewing image info from the context menu
 
-* Enables wallpaper support on about:home
+* Enables wallpaper support on `about:home`
 
 * Enables settings UI for toggling experimental features (about:preferences#experimental)
 

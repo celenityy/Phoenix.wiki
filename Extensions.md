@@ -1,4 +1,4 @@
-# Extensions
+# ➕ Extensions
 
 Out of the box, Firefox allows users to install any extension or theme, as long as it is signed by Mozilla. Mozilla also includes a constantly updated built-in Blocklist to take care of malicious or vulnerable extensions.
 
