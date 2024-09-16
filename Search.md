@@ -21,7 +21,7 @@ Note that after installing Phoenix, **Firefox will always ask you before changin
 * [Qwant](https://www.qwant.com/)
 * [Startpage](https://www.startpage.com/)
 
-Phoenix also gives you the option to not use a search engine at all!
+Phoenix also gives you the option to use no search engine at all!
 
 We're able to accomplish this through creating & installing our own search "extensions"...
 
