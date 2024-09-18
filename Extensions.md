@@ -71,7 +71,7 @@ We may block an extension or theme for any of the following reasons:
 * Provides no value (Typically where an extension only provides basic functionality that is already supported in the browser, ex. extensions for search engines)
 * Otherwise has a sketchy/worrying reputation
 
-See [here](link blocklist.json) for specific reasons on why an extension may be blocked.
+See [here](https://codeberg.org/celenity/Phoenix/src/branch/main/policies/Blocklist/blocklist.json) for specific reasons on why an extension may be blocked.
 
 Our blocklist currently includes the following:
 
