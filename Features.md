@@ -246,8 +246,6 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 
 #### Misc.
 
-* Installs [Chrome Mask](https://github.com/denschub/chrome-mask) by default
-
 * Disables Mozilla [Feature/Extension Recommendations](https://support.mozilla.org/kb/recommendations-firefox) & [Discovery](https://support.mozilla.org/kb/personalized-extension-recommendations)
 
 * Disables [Fakespot](https://www.fakespot.com/) Integration

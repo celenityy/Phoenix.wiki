@@ -120,12 +120,6 @@ Out of the box, Phoenix includes the [uBlock Origin](https://github.com/gorhill/
 
 Note that all of this applies to any standard installation of uBlock Origin *(besides Codeberg)*.
 
-### Chrome Mask
-
-Out of the box, Phoenix includes the [Chrome Mask](https://github.com/denschub/chrome-mask) browser extension to enhance usability & improve quality of life, as it is developed by a Mozilla employee, & meets our high quality standards.
-
-You can see their privacy policy [here](https://github.com/denschub/chrome-mask/blob/main/Privacy.md) - No sensitive data is collected.
-
 ### Misc.
 
 On launch of your browser, as well as a set interval, Phoenix will connect to our domain `phoenix.celenity.dev` (hosted over on [Codeberg](https://codeberg.org/)) in order to check for configuration updates. Additionally, on macOS, Phoenix updates its policies through [our own Homebrew Tap Repository](https://codeberg.org/celenity/Phoenix-Policies-macOS). On Arch Linux, policies are updated through the [AUR](https://aur.archlinux.org/packages/phoenix-policies). On Fedora Linux, policies are updated through [our COPR Repository](https://copr.fedorainfracloud.org/coprs/celenity/phoenix-policies/). On Debian/Ubuntu & derivatives, policies are updated through [our MPR repository](https://mpr.makedeb.org/packages/phoenix-policies).
