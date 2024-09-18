@@ -192,6 +192,7 @@ If you have an extreme [threat model](https://www.privacyguides.org/en/basics/th
 That being said:
 
 * **Firefox**, **Floorp**, **Mercury**, **Waterfox**, & **Zen** block a basic list of known fingerprinters.
+* Furthermore, **Phoenix**, **Brace**, **Cachy Browser**, **FireDragon**, **LibreWolf**, **Mullvad Browser**, **PostMarketOS Mobile Config**, & **Pulse** include uBlock Origin, which provides strong protection against known fingerprinters.
 * Additionally, **Phoenix**, **Betterfox**, & **Pulse** activate [protection against suspected fingerprinters](https://support.mozilla.org/kb/firefox-protection-against-fingerprinting), which includes some randomization.
 * Phoenix **(Hardened)**, **Arkenfox**, **Brace**, **Cachy Browser**, **IceCat**, **LibreWolf**, & **Narsil** also activate [Resist Fingerprinting](https://github.com/arkenfox/user.js/blob/master/user.js#L745), which provides more advanced fingerprinting protection, [at the cost of some breakage & weirdness](https://librewolf.net/docs/faq/#what-are-the-most-common-downsides-of-rfp-resist-fingerprinting).
 
