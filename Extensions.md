@@ -6,7 +6,7 @@ This is a significantly better approach than any other browser out there takes, 
 
 It is however not perfect - Malicious, shady, or otherwise undesirable extensions are able to fall through the cracks. 
 
-[Brace](https://codeberg.org/divested/brace) (a Firefox hardening project similar to Phoenix), developed by Divested Computing Group, decided to handle this by blocking all extensions uBlock Origin, NoScript, & enhanced-h264ify, as well as blocking all themes & other types available.
+[Brace](https://codeberg.org/divested/brace) (a Firefox hardening project similar to Phoenix), developed by Divested Computing Group, decided to handle this by blocking all extensions besides uBlock Origin, NoScript, & enhanced-h264ify, as well as blocking all themes & other types available.
 
 Phoenix disagrees with this approach - We believe that extensions are important & can provide legitimate benefits to end users. Mozilla also takes a very nice approach at protecting users unlike nearly every other browser out there. We don't think it's in the best interest of users to simply block all extensions.
 
