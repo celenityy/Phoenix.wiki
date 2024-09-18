@@ -14,7 +14,7 @@ Instead Phoenix has opted to do the following:
 
 * We enforce that all extensions must be signed & whitelisted by Mozilla before it can be installed. We also ensure that weak signature algorithms are never allowed.
 * We only allow installing extensions from the AMO, heavily reducing attack surface & preventing any site from being able to install extensions. (See below for info where exceptions apply)
-* We include our own Blocklist on top of Mozilla's including sketchy/untrustworthy/malicious extensions & themes. When an extension on our blocklist is found, it is immediately disabled & fully uninstalled. If you attempt to install the extension, you will receieve a pop-up explaining why it is blocked. You can see more info on this below (link)
+* We include our own Blocklist on top of Mozilla's including sketchy/untrustworthy/malicious extensions & themes. When an extension on our blocklist is found, it is immediately disabled & fully uninstalled. If you attempt to install the extension, you will receieve a pop-up explaining why it is blocked. You can see more info on this below.
 * Enforce that users are **always** warned before installing an extension, regardless of source.
 
 While this approach is not perfect - we feel it is currently the best option. It strikes a balance between allowing users freedom to install & use extensions - while still significantly improving security & the situation of installing them out of the box.
