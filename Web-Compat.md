@@ -48,7 +48,7 @@ amazon-web.**grubhub.com** - Requires `network.http.referer.XOriginPolicy` set t
 
 www.**ivpn.net** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for payment
 
-www.**jerseymikes.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
+www.**jerseymikes.com** - Requires `webgl.disabled` set to `false` for selecting a store location, & `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
 
 www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for account log-in/sign-up
 
