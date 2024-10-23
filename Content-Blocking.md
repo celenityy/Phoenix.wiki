@@ -13,7 +13,7 @@ We include our own custom configuration, which is set up as follows:
 >
 > 😇 means that the list is enabled out of the box on standard installs of uBlock Origin.
 >
-> 🚀 means that that the list added or enabled by Phoenix's custom config.
+> 🚀 means that that the list is added or enabled by Phoenix's custom config.
 
 
 
@@ -55,7 +55,7 @@ We include our own custom configuration, which is set up as follows:
 
     * [x] [⚠️ BadBlock - Unsafe](https://badblock.celenity.dev/abp/unsafe.txt) 🚀
     * [x] [💊 Dandelion Sprout's Anti-Malware List](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Dandelion%20Sprout's%20Anti-Malware%20List.txt) 🚀
-    * [ ] [💻 HaGeZi's Badware Hoster Blocklist](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/hoster.txt) 🚀
+    * [x] [💻 HaGeZi's Badware Hoster Blocklist](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/hoster.txt) 🚀
     * [x] [🔏 HaGeZi's Dynamic DNS Blocklist](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/dyndns.txt) 🚀
     * [ ] [🔮 HaGeZi's Most Abused TLDs](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/spam-tlds-ublock.txt) 🚀
     * [x] [🔐 HaGeZi's Threat Intelligence Feeds](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/tif.txt) 🚀
