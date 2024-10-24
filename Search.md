@@ -33,8 +33,9 @@ We're able to accomplish this through creating & installing our own search "exte
 * The extensions are built with MV3 & the latest standards, going above & beyond all of Mozilla's recommended practices.
 * Downloads & updates are installed through HTTPS directly from us.
 * Updates are verified through SHA512 hashes.
+* The extension ID is verified that it matches the downloaded extension from our `policies.json` file.
 * 2FA is enabled & active through hardware keys on all of my accounts.
-* You can disable or uninstall any of our added search engines through `about:addons` if desired (You can also simply remove the search engines in `about:preferences#search`).
+* You can disable or uninstall any of our added search engines 'extensions' through `about:addons` if desired (You can also simply remove the search engines in `about:preferences#search`).
 
 While Mozilla does offer a [SearchEngines](https://mozilla.github.io/policy-templates/#searchengines-this-policy-is-only-available-on-the-esr) policy, it is unfortunately only supported on ESR versions of Firefox, meaning we can't take advantage of it. Mozilla claims the reasoning for this is to prevent search hijacking. We disagree that this is effective to prevent that, and believe that Mozilla should remove this arbitrary restriction.
 
