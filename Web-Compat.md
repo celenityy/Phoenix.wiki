@@ -20,6 +20,8 @@ beta.maps.**apple.com** - Requires `webgl.disabled` set to `false`
 
 search.**brave.com** - Requires `webgl.disabled` set to `false` & permission granted to extract canvas data for Maps functionality, also requires `javascript.options.wasm` set to `true` for CAPTCHAs
 
+**bsky.app** - Requires permission granted to extract canvas data for uploading media
+
 www.**chipotle.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
 
 www.**coolmathgames.com** - Games require `webgl.disabled` set to `false`, some also require `javascript.options.wasm` set to `true` & may require permission granted to extract canvas data, as well as granted autoplay permission
