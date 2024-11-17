@@ -48,7 +48,9 @@ In addition to the search engines Firefox includes by default, Phoenix adds the 
 * Mullvad Leta (Brave Index) - [Privacy Policy](https://mullvad.net/help/privacy-policy)
 * Mullvad Leta (Google Index) - [Privacy Policy](https://mullvad.net/help/privacy-policy)
 * Qwant - [Privacy Policy](https://about.qwant.com/en/legal/confidentialite/)
+* Qwant Junior - [Privacy Policy](https://about.qwant.com/en/legal/confidentialite/)
 * Startpage - [Privacy Policy](https://www.startpage.com/en/privacy-policy/)
+* Swisscows - [Privacy Policy](https://swisscows.com/privacy)
 
 Phoenix even gives you the option to use no search engine at all!
 

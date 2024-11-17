@@ -13,13 +13,15 @@ Note that after installing Phoenix, **Firefox will always ask you before changin
 * [DuckDuckGo HTML](https://html.duckduckgo.com/html/)
 * [DuckDuckGo Lite](https://lite.duckduckgo.com/lite/)
 * [Ecosia](https://www.ecosia.org/)
-* [Kagi](https://kagi.com)
+* [Kagi](https://kagi.com/)
 * [Kagi HTML](https://kagi.com/html)
 * [MetaGer](https://metager.org/)
 * [Mojeek](https://www.mojeek.com/)
 * [Mullvad Leta](https://leta.mullvad.net/)
 * [Qwant](https://www.qwant.com/)
+* [Qwant Junior](https://www.qwantjunior.com/)
 * [Startpage](https://www.startpage.com/)
+* [Swisscows](https://swisscows.com/)
 
 Phoenix also gives you the option to use no search engine at all!
 
@@ -35,7 +37,7 @@ We're able to accomplish this through creating & installing our own search "exte
 * Updates are verified through SHA512 hashes.
 * The extension ID is verified that it matches the downloaded extension from our `policies.json` file.
 * 2FA is enabled & active through hardware keys on all of my accounts.
-* You can disable or uninstall any of our added search engines 'extensions' through `about:addons` if desired (You can also simply remove the search engines in `about:preferences#search`).
+* You can disable any of our added search engines 'extensions' through `about:addons` if desired (You can also simply remove the search engines in `about:preferences#search`).
 
 While Mozilla does offer a [SearchEngines](https://mozilla.github.io/policy-templates/#searchengines-this-policy-is-only-available-on-the-esr) policy, it is unfortunately only supported on ESR versions of Firefox, meaning we can't take advantage of it. Mozilla claims the reasoning for this is to prevent search hijacking. We disagree that this is effective to prevent that, and believe that Mozilla should remove this arbitrary restriction.
 
