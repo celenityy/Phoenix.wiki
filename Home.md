@@ -14,4 +14,3 @@ ___
 - [🔒 Privacy Notice](Transparency.md)
 - [🔎 Search](Search.md)
 - [🌐 Website Compatibility](Web-Compat.md)
-- 
