@@ -4,16 +4,16 @@ Out of the box, Firefox allows users to install any extension or theme, as long 
 
 This is a significantly better approach than any other browser out there takes, and we applaud Mozilla for their efforts.
 
-It is however not perfect - Malicious, shady, or otherwise undesirable extensions are able to fall through the cracks. 
+It is however not perfect - Malicious, shady, or otherwise undesirable extensions are able to fall through the cracks.
 
 [Brace](https://codeberg.org/divested/brace) (a Firefox hardening project similar to Phoenix), developed by Divested Computing Group, decided to handle this by blocking all extensions besides uBlock Origin, NoScript, & enhanced-h264ify, as well as blocking all themes & other types available.
 
-Phoenix disagrees with this approach - We believe that extensions are important & can provide legitimate benefits to end users. Mozilla also takes a very nice approach at protecting users unlike nearly every other browser out there. We don't think it's in the best interest of users to simply block all extensions.
+Phoenix disagrees with this approach - **We believe that extensions are important & can provide legitimate benefits to end users.** Mozilla also takes a very nice approach at protecting users unlike nearly every other browser out there (via their signing mechanism as described above). We don't think it's in the best interest of users to simply block all extensions.
 
 Instead Phoenix has opted to do the following:
 
-* We enforce that all extensions must be signed & whitelisted by Mozilla before it can be installed. We also ensure that weak signature algorithms are never allowed.
-* We only allow installing extensions from the AMO, heavily reducing attack surface & preventing any site from being able to install extensions. (See below for info where exceptions apply)
+* We enforce that all extensions must be signed & whitelisted by Mozilla before it can be installed. We also block weak signature algorithms.
+* We only allow installing extensions from the AMO, heavily reducing attack surface & preventing any site from being able to install extensions. *(See below for info where exceptions apply)*
 * We include our own Blocklist on top of Mozilla's including sketchy/untrustworthy/malicious extensions & themes. When an extension on our blocklist is found, it is immediately disabled & fully uninstalled. If you attempt to install the extension, you will receieve a pop-up explaining why it is blocked. You can see more info on this below.
 * Enforce that users are **always** warned before installing an extension, regardless of source.
 
@@ -23,7 +23,7 @@ In the future, we will likely consider running our own installation store - only
 
 ## Installation Sources
 
-**While we only recommend & encourage users to install extensions from the AMO**, we do allow installing certain extensions directly from the developer outside of the AMO. The extensions are still signed by Mozilla to meet their privacy & security standards. This is important to prevent censorship in regions where extensions may be blocked or unavailable in the AMO (or if the AMO itself is unavailable), as well as allows for use cases like beta/dev testing. Also valuable for cases where an extension may simply not be available in the AMO at all, period.
+**While we only recommend & encourage users to install extensions from the AMO**, we do allow installing certain extensions directly from the developer outside of the AMO. The extensions are still signed by Mozilla to meet their privacy & security standards. We feel this is necessary to [circumvent censorship in regions where extensions may be blocked or unavailable in the AMO](https://yro.slashdot.org/story/24/06/13/0333251/firefox-browser-blocks-anti-censorship-add-ons-at-russias-request) (or if the AMO itself is unavailable), and it allows for use cases like beta/dev testing. Also valuable for cases where an extension may simply not be available in the AMO at all, period.
 
 These extensions are carefully considered. If you would like an extension to be added, it must:
 
@@ -34,7 +34,7 @@ These extensions are carefully considered. If you would like an extension to be 
 * Have a solid upstanding & reputation
 * Extensions [recommended by Mozilla](https://support.mozilla.org/kb/add-on-badges#w_recommended-extensions) are preferred
 
-**It must be understood that an extension being listed here is not an endorsement or recommendation of any kind. We do not personally vet these (though Mozilla does through signing). They are simply added as they meet the above criteria, and we recognize the value they provide to users. YOU SHOULD ALWAYS GET YOUR EXTENSIONS FROM THE AMO IF POSSIBLE (which most of these are also available in).**
+**It must be understood that an extension being listed here is not an endorsement or recommendation of any kind. We do not personally vet these *(though Mozilla does through signing...)*. They are simply added as they meet the above criteria, and we recognize the value they provide to users. YOU SHOULD ALWAYS GET YOUR EXTENSIONS FROM THE AMO IF POSSIBLE *(which most of these are also available in!)*.**
 
 We currently allow installing the following from **outside** the AMO & directly from the developer:
 
@@ -42,16 +42,14 @@ We currently allow installing the following from **outside** the AMO & directly 
 * [Bypass Paywalls Clean](https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean) - MIT
 * ⭐ [Dark Reader](https://github.com/darkreader/darkreader) - MIT
 * [FastForward](https://github.com/FastForwardTeam/FastForward) - Unlicense
+* [FMHY SafeGuard](https://github.com/fmhy/FMHY-SafeGuard) - GPLv3
 * [I still don't care about cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies) - GPLv3
 * [Mullvad Browser Extension](https://mullvad.net/browser/extension) - GPLv3
-* ⭐ [NoScript](https://noscript.net/) - GPLv2
 * ⭐ [Privacy Badger](https://privacybadger.org/) - GPLv3
 * ⭐ [Query AMO Addon ID](https://github.com/mkaply/queryamoid)
 * [Runet Censorship Bypass](https://github.com/anticensority/runet-censorship-bypass) - GPLv3
 * ⭐ [SponsorBlock](https://github.com/ajayyy/SponsorBlock) - GPLv3
 * ⭐ [uBlock Origin](https://github.com/gorhill/uBlock) - GPLv3
-* [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home) - GPLv3
-* [uMatrix](https://github.com/gorhill/uMatrix) - GPLv3
 * [Violentmonkey](https://github.com/violentmonkey/violentmonkey) - MIT
 
 * Entries with a star are [recommended by Mozilla](https://support.mozilla.org/kb/add-on-badges#w_recommended-extensions) *(Or in the case of Query AMO Addon ID, developed by a Mozilla employee)*.

@@ -331,3 +331,4 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 * Prevents websites from hijacking browser shortcuts
 
 * Enables some nice-to-have devtool features
+* 
