@@ -73,7 +73,7 @@ We include our own custom configuration, which is set up as follows:
     * [x] [Peter Lowe’s Ad and tracking server list](https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext) 😇
     * [ ] [🔇 BadBlock](https://badblock.celenity.dev/abp/badblock.txt) 🚀
     * [ ] [⚡️ BadBlock Lite](https://badblock.celenity.dev/abp/badblock_lite.txt) 🚀
-    * [ ] [🔥 BadBlock+](https://badblock.celenity.dev/abp/badblock_plus.txt) 🚀
+    * [x] [🔥 BadBlock+](https://badblock.celenity.dev/abp/badblock_plus.txt) 🚀
     * [ ] [📗 HaGeZi - Multi LIGHT](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/light.txt) 🚀
     * [ ] [📘 HaGeZi - Multi NORMAL](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/multi.txt) 🚀
     * [ ] [📒 HaGeZi - Multi PRO](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/pro.txt) 🚀
