@@ -6,7 +6,7 @@ Google's values are very clearly not aligned with ours - so Phoenix has instead 
 
 Brave Search was chosen due to its strong focus on privacy, independent index, high quality results, & lack of censorship, among other factors.
 
-Note that after installing Phoenix, **Firefox will always ask you before changing your default search engine to Brave**. You are always in control of what engine you want to use. 
+Note that after installing Phoenix, **Firefox will always ask you before changing your default search engine to Brave**. You are always in control of what engine you want to use.
 
 **In addition to Brave Search & Firefox's built-in search engines, Phoenix also adds the following for you to choose from**:
 
