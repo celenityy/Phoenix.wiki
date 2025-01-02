@@ -5,6 +5,16 @@ Preferences that were historically included in Phoenix, but no longer are:
 ___
 
 ```sh
+lockPref("webchannel.allowObject.urlWhitelist", "");
+```
+
+**Why?**
+
+* Removed from Firefox
+
+___
+
+```sh
 defaultPref("intl.accept_languages", "en-US, en");
 defaultPref("intl.locale.requested", "en-US");
 ```
