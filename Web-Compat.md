@@ -28,6 +28,8 @@ www.**coolmathgames.com** - Games require `webgl.disabled` set to `false`, some 
 
 www.**crazygames.com** - Games require `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`. Some games (Ex. https://www.crazygames.com/game/tag-2-3-4-players) also require `network.http.referer.XOriginPolicy` set to `1` (or `0`)
 
+app.**element.io** - Requires `javascript.options.wasm` set to `true`
+
 www.**emulatrix.com** - Requires `webgl.disabled` set to `false`
 
 **fandango.com** - Requires `javascript.options.wasm` set to `true` for various functionality (ex. Sign-in & "FanRewards Points")
@@ -63,3 +65,5 @@ www.**photopea.com** - Requires `javascript.options.wasm` set to `true`
 wallet.**proton.me** - Requires `javascript.options.wasm` set to `true`
 
 **twitter.com**/**x.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for images to appear in DMs, requires permission granted to extract canvas data to add a profile picture
+
+element.**unredacted.org** - Requires `javascript.options.wasm` set to `true`
