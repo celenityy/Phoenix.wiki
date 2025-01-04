@@ -4,8 +4,6 @@ Things to note
 
 *Covers important information you need to know*
 
-* By default, Phoenix clears cookes & site data on exit, due to the major privacy benefit this provides. Rather than disable this protection, I would strongly recommend users stick with it & make exceptions for sites they wish to ex. stay logged in to. However, if you truly wish to disable this sanitization, you can toggle it from `about:preferences#privacy` or set `privacy.clearOnShutdown.cookies`, `privacy.clearOnShutdown.offlineApps`, & `privacy.clearOnShutdown_v2.cookiesAndStorage` to `false` in your `about:config`.
-
 * You might notice various search engines listed under `about:addons` or in your extensions menu. These are **not** actual extensions, please see [here](Search.md).
 
 * Phoenix enables [DNS over HTTPS](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/) without fallback & routes traffic through [Quad9](https://quad9.net/) by default, due to the major privacy & security benefits this provides. You can change providers or disable DNS over HTTPS entirely (not recommended) in `about:preferences#privacy`.
