@@ -14,4 +14,5 @@ ___
 - [🔒 Privacy Notice](Transparency.md)
 - [🔎 Search](Search.md)
 - [🌐 Website Compatibility](Web-Compat.md)
-- [⚠️ Removed Preferences](Removed-Prefs.md)
+- [💀 Removed Preferences](Removed-Prefs.md)
+- [⚠️ Overrides](Overrides.md)

@@ -1,4 +1,4 @@
-# ⚠️ Removed Preferences
+# 💀 Removed Preferences
 
 Preferences that were historically included in Phoenix, but no longer are:
 
