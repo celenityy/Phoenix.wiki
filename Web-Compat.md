@@ -67,3 +67,5 @@ wallet.**proton.me** - Requires `javascript.options.wasm` set to `true`
 **twitter.com**/**x.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for images to appear in DMs, requires permission granted to extract canvas data to add a profile picture
 
 element.**unredacted.org** - Requires `javascript.options.wasm` set to `true`
+
+app.**watchduty.org** - Requires `webgl.disabled` set to `false` & permission granted to extract canvas data for certain display issues
