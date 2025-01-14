@@ -8,17 +8,19 @@
 
 Please report any issues or inaccuracies!
 
-*Last updated December 16, 2024*
+*Last updated January 14, 2025*
 
 ### ⚠️ Avoid forks if possible
 
 Forks:
 
-* **Result in delayed updates, posing severe security concerns**
+* **Result in delayed updates, posing security concerns**
 * **Are usually unnecessary & what they accomplish can generally be accomplished through other means *(ex. configs/policies/user.js files)***
 * **Cause serious harm if simply treated as a hobbyist project** - Remember that your browser is one of the, if not **the**, most security-sensitive components in your life. It **must** be taken seriously!
 
 **In nearly all cases *(With the most notable exceptions being Mullvad Browser & Tor Browser)*  you should opt to use configs/policies/user.js files *(or whatever else suits your fancy)* instead.**
+
+**It should be noted that the situation is far different on mobile.** The first and final risks noted above **do** still apply, but due to Firefox on mobile being fundamentally limited in what it can and can not do, forks can provide benefits to offset these risks, as they can provide functionality that *can't* be achieved through simply changing settings, installing a config file, or other means. *(Ex. Removing proprietary libraries)*
 
 ___
 
