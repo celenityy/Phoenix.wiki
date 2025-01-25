@@ -28,7 +28,6 @@ Phoenix also gives you the option to use no search engine at all!
 We're able to accomplish this through creating & installing our own search "extensions"...
 
 * Our extensions have no permissions, no actual code, & do not run in the background. They are simply basic config files with a favicon & extension icon (Hence why "extensions" is in quotes). You can see the source code [here](https://codeberg.org/celenity/Phoenix/src/branch/main/extensions).
-* Due to Firefox's nature, if we were to ever add any permissions (We won't), you would always be prompted first.
 * This is the same way Firefox's built-in search engines work. (Only difference is Mozilla hides the search extensions from view, but they can still be seen under `about:support`, Phoenix does uninstall the extensions for Google, Bing, eBay, & Amazon, but you can still see ex. `ddg@search.mozilla.org`)
 * While there are lots of search extensions available on the AMO already (Including from the search engines themselves) - we chose to create our own so that we're always in control & are able to protect the privacy, security, & best interests of our users.
 * Our extensions are signed by Mozilla.
