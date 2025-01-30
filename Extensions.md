@@ -6,9 +6,9 @@ This is a significantly better approach than any other browser out there takes, 
 
 It is however not perfect - Malicious, shady, or otherwise undesirable extensions are able to fall through the cracks.
 
-[Brace](https://codeberg.org/divested/brace) (a Firefox hardening project similar to Phoenix), developed by Divested Computing Group, decided to handle this by blocking all extensions besides uBlock Origin, NoScript, & enhanced-h264ify, as well as blocking all themes & other types available.
+[Brace](https://codeberg.org/divested/brace) *(a Firefox hardening project similar to Phoenix)*, developed by Divested Computing Group, decided to handle this by blocking **all** extensions besides uBlock Origin, NoScript, & enhanced-h264ify, as well as blocking all themes & other types available.
 
-Phoenix disagrees with this approach - **We believe that extensions are important & can provide legitimate benefits to end users.** Mozilla also takes a very nice approach at protecting users unlike nearly every other browser out there (via their signing mechanism as described above). We don't think it's in the best interest of users to simply block all extensions.
+Phoenix disagrees with this approach - **We believe that extensions are important and can provide legitimate benefits to end users.** Mozilla also takes a very nice approach at protecting users unlike nearly every other browser out there (via their signing mechanism as described above). We don't think it's in the best interest of users to simply block all extensions.
 
 Instead Phoenix has opted to do the following:
 
@@ -19,8 +19,6 @@ Instead Phoenix has opted to do the following:
 
 While this approach is not perfect - we feel it is currently the best option. It strikes a balance between allowing users freedom to install & use extensions - while still significantly improving security & the situation of installing them out of the box.
 
-In the future, we will likely consider running our own installation store - only time will tell & we will have to figure out the best approach if we go that route.
-
 ## Installation Sources
 
 **While we only recommend & encourage users to install extensions from the AMO**, we do allow installing certain extensions directly from the developer outside of the AMO. The extensions are still signed by Mozilla to meet their privacy & security standards. We feel this is necessary to [circumvent censorship in regions where extensions may be blocked or unavailable in the AMO](https://yro.slashdot.org/story/24/06/13/0333251/firefox-browser-blocks-anti-censorship-add-ons-at-russias-request) (or if the AMO itself is unavailable), and it allows for use cases like beta/dev testing. Also valuable for cases where an extension may simply not be available in the AMO at all, period.
@@ -30,7 +28,7 @@ These extensions are carefully considered. If you would like an extension to be 
 * Be Signed by Mozilla
 * Be Free and Open Source
 * Provide legitimate value to end-users
-* Must never sell data or track users in any way. Any data shared to 3rd parties must be done so for legitimate reasons & with user consent. Anonymous telemetry/analytics are acceptable, although not preferred, and there **must** be a way for the user to opt out of if present.
+* Must never sell data or track users in any way. Any data shared to 3rd parties must be done so for legitimate purposes and with user consent. Anonymous telemetry/analytics are acceptable, although not preferred, but there **must** be a way for the user to opt out of this telemetry present.
 * Have a solid upstanding & reputation
 * Extensions [recommended by Mozilla](https://support.mozilla.org/kb/add-on-badges#w_recommended-extensions) are preferred
 

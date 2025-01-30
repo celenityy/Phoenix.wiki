@@ -14,8 +14,6 @@ Note that this list is not exhaustive, Phoenix also covers much more that can be
 
 * Disables Search Suggestions/keylogging
 
-* Prevents pre-installed search engines from remotely updating *(May re-evaluate)*
-
 * Enforces that full URLs are always shown
 
 * Always shows punycode by default to protect against [IDN Homograph Attacks](https://wikipedia.org/wiki/IDN_homograph_attack)

@@ -8,6 +8,46 @@ Privacy Considerations when using Phoenix
 
 **3.** Phoenix will **never** expose your data to 3rd parties without clear user consent unless explicitly outlined here or elsewhere.
 
+## 1st Party
+
+### Search Extensions
+
+With Phoenix installed, Firefox might connection to the following endpoints for installation and updates of our included [search 'extensions'](https://phoenix.celenity.dev/search):
+
+* `https://phoenix.celenity.dev/extensions/updates.json`
+* `https://phoenix.celenity.dev/extensions/xpi/search/duckduckgo/duckduckgo-latest.xpi`
+* `https://phoenix.celenity.dev/extensions/xpi/search/duckduckgo-html/duckduckgo-html-latest.xpi`
+* `https://phoenix.celenity.dev/extensions/xpi/search/duckduckgo-lite/duckduckgo-lite-latest.xpi`
+* `https://phoenix.celenity.dev/extensions/xpi/search/ecosia/ecosia-latest.xpi`
+* `https://phoenix.celenity.dev/extensions/xpi/search/mojeek/mojeek-latest.xpi`
+* `https://phoenix.celenity.dev/extensions/xpi/search/no-search/no-search-latest.xpi`
+* `https://phoenix.celenity.dev/extensions/xpi/search/qwant/qwant-latest.xpi`
+* `https://phoenix.celenity.dev/extensions/xpi/search/qwant-junior/qwant-junior-latest.xpi`
+* `https://phoenix.celenity.dev/extensions/xpi/search/startpage/startpage-latest.xpi`
+* `https://phoenix.celenity.dev/extensions/xpi/search/swisscows/swisscows-latest.xpi`
+
+These files [are hosted on Codeberg](https://codeberg.org/celenity/Phoenix/src/branch/pages/extensions); with the exception of your IP address, no sensitive or identifying data is shared to Codeberg. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md).
+
+See more details on Phoenix's included search engines [below](#search).
+
+### Extension Recommendations
+
+When navigating to the `Recommendations` panel of `about:addons`, Phoenix may connect to `https://phoenix.celenity.dev/extensions/recommendations.json` to update our [list of recommended extension and themes](https://phoenix.celenity.dev/recommended-extensions). This connection is **only** made when navigating to the `Recommendations` panel as described.
+
+`recommendations.json` [is hosted on Codeberg](https://codeberg.org/celenity/Phoenix/src/branch/pages/extensions/recommendations.json); with the exception of your IP address, no sensitive or identifying data is shared to Codeberg. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md).
+
+This functionality can be disabled by setting the value of **`extensions.getAddons.showPane`** to **`false`** in your `about:config`.
+
+### uBlock Origin Assets
+
+With Phoenix installed, uBlock Origin may connect to `https://phoenix.celenity.dev/uBlock/assets.json` for updates to [our configuration](https://phoenix.celenity.dev/recommended-extensions). This configuration is primarily used for enabling and disabling filterlists in uBlock Origin by default, and for adding non-standard filterlists to uBlock Origin.
+
+uBlock Origin may also connect to `https://phoenix.celenity.dev/uBlock/badlists.txt` - which contains a blocklist of filterlists known to cause issues with uBlock Origin, overly generic whitelisting, and whitelists that some invasive services co-erce users to enable.
+
+`assets.json` and `badlists.txt` [are hosted on Codeberg](https://codeberg.org/celenity/Phoenix/src/branch/pages/uBlock); with the exception of your IP address, no sensitive or identifying data is shared to Codeberg. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md).
+
+See more details on other connections uBlock Origin might make [below](#ublock-origin).
+
 ## 3rd Parties
 
 ### Mozilla
@@ -30,23 +70,16 @@ Additionally, while not enabled by default, Phoenix also supports [Firefox Sync]
 
 Firefox's default search engine is currently Google. This is **not** the case for Phoenix.
 
-Phoenix's default search engine is [Brave Search](https://search.brave.com/), due its strong focus on privacy, lack of censorship, & independent search index.
+Phoenix's default search engine is [DuckDuckGo](https://duckduckgo.com/), due to its strong focus on privacy, high quality results, and good reputation.
 
-See Brave's privacy policy [here](https://search.brave.com/help/privacy-policy) for information on what data they collect & how they handle it.
+See DuckDuckGo's privacy policy [here](https://duckduckgo.com/privacy) for information on what data they collect & how they handle it.
 
-**Keep in mind that you are always in control - When you first install Phoenix, it will ask you before changing your default search engine to Brave.**
-
-In addition to the search engines Firefox includes by default, Phoenix adds the following for you to choose from:
+**In addition to DuckDuckGo & Firefox's built-in search engines, Phoenix also adds the following for you to choose from**:
 
 * DuckDuckGo (HTML) - [Privacy Policy](https://duckduckgo.com/privacy)
 * DuckDuckGo (Lite) - [Privacy Policy](https://duckduckgo.com/privacy)
 * Ecosia - [Privacy Policy](https://blog.ecosia.org/privacy/)
-* Kagi - [Privacy Policy](https://kagi.com/privacy)
-* Kagi (HTML) - [Privacy Policy](https://kagi.com/privacy)
-* MetaGer - [Privacy Policy](https://metager.org/datenschutz)
 * Mojeek - [Privacy Policy](https://www.mojeek.com/about/privacy/)
-* Mullvad Leta (Brave Index) - [Privacy Policy](https://mullvad.net/help/privacy-policy)
-* Mullvad Leta (Google Index) - [Privacy Policy](https://mullvad.net/help/privacy-policy)
 * Qwant - [Privacy Policy](https://about.qwant.com/en/legal/confidentialite/)
 * Qwant Junior - [Privacy Policy](https://about.qwant.com/en/legal/confidentialite/)
 * Startpage - [Privacy Policy](https://www.startpage.com/en/privacy-policy/)
@@ -58,21 +91,21 @@ It should also be noted that Phoenix disables 'search suggestions', meaning that
 
 ### Google Safe Browsing
 
-By default, Firefox (& Phoenix) make use of Google's Safe Browsing technology to provide real-time protection against malicious domains & downloaded files. You can see [here](https://feeding.cloud.geek.nz/posts/how-safe-browsing-works-in-firefox/) & [here](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work) to better understand how this works.  
+By default, Firefox (& Phoenix) make use of Google's Safe Browsing technology to provide real-time protection against malicious domains & downloaded files. You can see [here](https://feeding.cloud.geek.nz/posts/how-safe-browsing-works-in-firefox/) and [here](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work) to better understand how this works, as well as what specific data is shared and to whom.
 
-Out of the box, if Firefox can't determine the safety of a file you download, it may send metadata of the downloaded file to Google. Phoenix fully disables this functionality, meaning that the only queries you will see to Google for this functionality are simply used for updating the database. **All checks for malicious domains & downloaded files are done locally on device.**
+Out of the box, if Firefox can't determine the safety of a file you download, it may send metadata of the downloaded file to Google. Phoenix disables this functionality, meaning that downloaded files are **only** checked locally.
 
-This will expose your IP address to Google, so you should ensure that you are making use of some kind of VPN or proxy *(which you should already be doing anyways...)*.
+It should also be noted that unlike standard installations of Firefox, Phoenix **proxies** connections to Google Safe Browsing (`safebrowsing.googleapis.com`) via our own endpoint (`safebrowsing.ironfoxoss.org`). This is similar to the approach of [Brave](https://support.brave.com/hc/articles/15222663599629-Safe-Browsing-in-Brave) and [Safari](https://www.zdnet.com/article/apple-will-proxy-safe-browsing-traffic-on-ios-14-5-to-hide-user-ips-from-google/). **This means that your IP address is never exposed to Google Servers.** This proxy is hosted on [Cloudflare R2 Storage](https://developers.cloudflare.com/r2/) under the [European Union jurisdiction](https://developers.cloudflare.com/r2/reference/data-location/#available-jurisdictions). Additionally, Cloudflare's [Observability/Worker Logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/) are explicitly disabled. As the name suggests, this same proxy/instance is used by IronFox, and you can see the proxy's implementation [here](https://gitlab.com/ironfox-oss/safebrowsing-proxy).
 
-You can see Google's privacy policy [here](https://policies.google.com/privacy).
+You can see Google's privacy policy [here](https://policies.google.com/privacy) and Cloudflare's privacy policy [here](https://www.cloudflare.com/privacypolicy/).
 
 ### Quad9
 
-Phoenix enables DNS over HTTPS (without Fallback), with [Quad9](https://quad9.net/) as the default provider.
+Phoenix enables DNS over HTTPS (without Fallback), with [Quad9](https://quad9.net/) as the default resolver.
 
 DNS over HTTPS provides a substantial improvement to privacy & security over standard DNS resolution *(especially when compared to the default DNS servers operated by ISPs...)*, so we believe that it's in the best interest of our users to enable in this manner.
 
-Quad9 was chosen as our default provider as they have a strict privacy policy, strong track record, servers world-wide, & are a non-profit protected under Swiss jurisdiction. You can check out their privacy policy for more details [here](https://quad9.net/privacy/policy/).
+Quad9 was chosen as our default resolver due to their strict privacy policy, strong track record, world-wide servers, non-profit structure, and protection under Swiss jurisdiction. You can check out their privacy policy for more details [here](https://quad9.net/privacy/policy/).
 
 Additionally, **Quad9 provides real-time protection against malicious domains.** This provides our users with enhanced protection & online safety.
 
@@ -87,7 +120,7 @@ You can disable this functionality or change providers via the `DNS over HTTPS` 
 
 ### Geolocation
 
-Some websites may request access to your geolocation for various functionality. 
+Some websites may request access to your geolocation for various functionality.
 
 **Your geolocation is only shared with websites that you explicitly grant permission to access it**. Phoenix disables Geolocation access to all websites by default *(no annoying prompts!)*- meaning you are always in control & will explicitly determine who you want to share your location with, when, & even if at all.
 
@@ -124,12 +157,12 @@ Note that all of this applies to any standard installation of uBlock Origin *(be
 
 ### Misc.
 
-Phoenix currently receives updates via your operating system's package manager. On macOS, this is via [our own Homebrew Tap Repository](https://codeberg.org/celenity/tap). On Arch Linux, this is via the [AUR](https://aur.archlinux.org/packages/phoenix-arch). On Fedora Linux, this is via [our COPR Repository](https://copr.fedorainfracloud.org/coprs/celenity/copr).
-
-Additionally, Phoenix may connect to `phoenix.celenity.dev` for updates to our enhanced configuration of uBlock Origin. This is hosted via Codeberg.
+Phoenix currently receives updates via your operating system's package manager. On macOS, this is via [our own Homebrew Tap Repository](https://codeberg.org/celenity/tap). On Arch Linux, this is via the [AUR](https://aur.archlinux.org/packages/phoenix-arch). On Debian/Ubuntu & derivatives, this is via [our OBS repository](https://build.opensuse.org/project/show/home:celenity). On Fedora Linux, this is done via [our COPR repository](https://copr.fedorainfracloud.org/coprs/celenity/copr).
 
 No sensitive data is shared with Codeberg, Arch Linux, makedeb, or the Fedora Project besides your IP address. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md), Arch's [here](https://terms.archlinux.org/docs/privacy-policy/), & Fedora's [here](https://docs.fedoraproject.org/en-US/legal/privacy/).
 
 To disable this functionality, you may install Phoenix [manually](https://phoenix.celenity.dev/#manual-mode-not-recommended).
 
-Phoenix may additionally connect to various 3rd party OCSP servers for revocation checks when a domain doesn't support CRLite and doesn't enable stapling. No sensitive information is shared in these cases besides your IP address. This is similar behavior to Standard Firefox (though connections are made even less in our case due to our use of CRLite), and can be disabled via the `Security` section in `about:preferences#privacy`, **though is not recommended**.
+#### OCSP Checks
+
+Phoenix may additionally connect to various 3rd party OCSP servers for revocation checks when a domain doesn't support CRLite and doesn't enable stapling. No sensitive information is shared in these cases besides your IP address. This is similar behavior to Standard Firefox *(though connections are made even less in our case due to our use of CRLite)*, and can be disabled via the `Security` section in `about:preferences#privacy`, **though disabling this is NOT recommended**.

@@ -10,6 +10,7 @@ ___
 - [🤔 Why Firefox?](Why-Firefox.md)
 - [🛑 Content Blocking](Content-Blocking.md)
 - [➕ Extensions](Extensions.md)
+- [⭐ Recommended Extensions](Recommended-Extensions.md)
 - [⭐ Features](Features.md)
 - [🔒 Privacy Notice](Transparency.md)
 - [🔎 Search](Search.md)

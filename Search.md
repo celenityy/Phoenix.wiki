@@ -2,22 +2,16 @@
 
 Firefox's default search engine is Google.
 
-Google's values are very clearly not aligned with ours - so Phoenix has instead opted for a more private search engine as our default, [Brave Search](https://search.brave.com/).
+Google's values are very clearly not aligned with ours - so Phoenix has instead opted for a more private search engine as our default, [DuckDuckGo](https://duckduckgo.com/).
 
-Brave Search was chosen due to its strong focus on privacy, independent index, high quality results, & lack of censorship, among other factors.
+DuckDuckGo was chosen due to its strong focus on privacy, high quality results, and good reputation.
 
-Note that after installing Phoenix, **Firefox will always ask you before changing your default search engine to Brave**. You are always in control of what engine you want to use.
-
-**In addition to Brave Search & Firefox's built-in search engines, Phoenix also adds the following for you to choose from**:
+**In addition to DuckDuckGo & Firefox's built-in search engines, Phoenix also adds the following for you to choose from**:
 
 * [DuckDuckGo HTML](https://html.duckduckgo.com/html/)
 * [DuckDuckGo Lite](https://lite.duckduckgo.com/lite/)
 * [Ecosia](https://www.ecosia.org/)
-* [Kagi](https://kagi.com/)
-* [Kagi HTML](https://kagi.com/html)
-* [MetaGer](https://metager.org/)
 * [Mojeek](https://www.mojeek.com/)
-* [Mullvad Leta](https://leta.mullvad.net/)
 * [Qwant](https://www.qwant.com/)
 * [Qwant Junior](https://www.qwantjunior.com/)
 * [Startpage](https://www.startpage.com/)
@@ -28,7 +22,7 @@ Phoenix also gives you the option to use no search engine at all!
 We're able to accomplish this through creating & installing our own search "extensions"...
 
 * Our extensions have no permissions, no actual code, & do not run in the background. They are simply basic config files with a favicon & extension icon (Hence why "extensions" is in quotes). You can see the source code [here](https://codeberg.org/celenity/Phoenix/src/branch/main/extensions).
-* This is the same way Firefox's built-in search engines work. (Only difference is Mozilla hides the search extensions from view, but they can still be seen under `about:support`, Phoenix does uninstall the extensions for Google, Bing, eBay, & Amazon, but you can still see ex. `ddg@search.mozilla.org`)
+* This is the same way Firefox's built-in search engines work. (Only difference is Mozilla hides the search extensions from view, but they can still be seen under `about:support`, Phoenix does uninstall the extensions for Google, Bing, eBay, & Amazon, but you can still see ex. `wikipedia@search.mozilla.org`)
 * While there are lots of search extensions available on the AMO already (Including from the search engines themselves) - we chose to create our own so that we're always in control & are able to protect the privacy, security, & best interests of our users.
 * Our extensions are signed by Mozilla.
 * The extensions are built with MV3 & the latest standards, going above & beyond all of Mozilla's recommended practices.
