@@ -12,19 +12,9 @@ Privacy Considerations when using Phoenix
 
 ### Search Extensions
 
-With Phoenix installed, Firefox might connection to the following endpoints for installation and updates of our included [search 'extensions'](https://phoenix.celenity.dev/search):
+Once Phoenix is installed, Firefox might connect to `https://codeberg.org` for installation of our included [search 'extensions'](https://phoenix.celenity.dev/search). For example:
 
-* `https://phoenix.celenity.dev/extensions/updates.json`
-* `https://phoenix.celenity.dev/extensions/xpi/search/duckduckgo/duckduckgo-latest.xpi`
-* `https://phoenix.celenity.dev/extensions/xpi/search/duckduckgo-html/duckduckgo-html-latest.xpi`
-* `https://phoenix.celenity.dev/extensions/xpi/search/duckduckgo-lite/duckduckgo-lite-latest.xpi`
-* `https://phoenix.celenity.dev/extensions/xpi/search/ecosia/ecosia-latest.xpi`
-* `https://phoenix.celenity.dev/extensions/xpi/search/mojeek/mojeek-latest.xpi`
-* `https://phoenix.celenity.dev/extensions/xpi/search/no-search/no-search-latest.xpi`
-* `https://phoenix.celenity.dev/extensions/xpi/search/qwant/qwant-latest.xpi`
-* `https://phoenix.celenity.dev/extensions/xpi/search/qwant-junior/qwant-junior-latest.xpi`
-* `https://phoenix.celenity.dev/extensions/xpi/search/startpage/startpage-latest.xpi`
-* `https://phoenix.celenity.dev/extensions/xpi/search/swisscows/swisscows-latest.xpi`
+* `https://codeberg.org/celenity/Phoenix/raw/commit/.../extensions/xpi/search/duckduckgo/duckduckgo-0.0.1.xpi`
 
 These files [are hosted on Codeberg](https://codeberg.org/celenity/Phoenix/src/branch/pages/extensions); with the exception of your IP address, no sensitive or identifying data is shared to Codeberg. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md).
 
@@ -40,7 +30,7 @@ This functionality can be disabled by setting the value of **`extensions.getAddo
 
 ### uBlock Origin Assets
 
-With Phoenix installed, uBlock Origin may connect to `https://phoenix.celenity.dev/uBlock/assets.json` for updates to [our configuration](https://phoenix.celenity.dev/recommended-extensions). This configuration is primarily used for enabling and disabling filterlists in uBlock Origin by default, and for adding non-standard filterlists to uBlock Origin.
+With Phoenix installed, uBlock Origin may connect to `https://codeberg.org` for updates to [our configuration](https://phoenix.celenity.dev/recommended-extensions). *(Ex. `https://codeberg.org/celenity/Phoenix/raw/commit/.../uBlock/assets.json`)*. This configuration is primarily used for enabling and disabling filterlists in uBlock Origin by default, and for adding non-standard filterlists to uBlock Origin.
 
 uBlock Origin may also connect to `https://phoenix.celenity.dev/uBlock/badlists.txt` - which contains a blocklist of filterlists known to cause issues with uBlock Origin, overly generic whitelisting, and whitelists that some invasive services co-erce users to enable.
 

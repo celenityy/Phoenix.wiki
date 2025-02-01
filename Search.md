@@ -4,7 +4,7 @@ Firefox's default search engine is Google.
 
 Google's values are very clearly not aligned with ours - so Phoenix has instead opted for a more private search engine as our default, [DuckDuckGo](https://duckduckgo.com/).
 
-DuckDuckGo was chosen due to its strong focus on privacy, high quality results, and good reputation.
+DuckDuckGo was chosen due to its strong focus on privacy, high quality results, and solid reputation.
 
 **In addition to DuckDuckGo & Firefox's built-in search engines, Phoenix also adds the following for you to choose from**:
 
@@ -26,9 +26,10 @@ We're able to accomplish this through creating & installing our own search "exte
 * While there are lots of search extensions available on the AMO already (Including from the search engines themselves) - we chose to create our own so that we're always in control & are able to protect the privacy, security, & best interests of our users.
 * Our extensions are signed by Mozilla.
 * The extensions are built with MV3 & the latest standards, going above & beyond all of Mozilla's recommended practices.
-* Downloads & updates are installed through HTTPS directly from us.
-* Updates are verified through SHA512 hashes.
-* The extension ID is verified that it matches the downloaded extension from our `policies.json` file.
+* We explicitly disable automatic updates for our search extensions, meaning they are only updated alongside the rest of Phoenix - meaning updates are easier to audit and users are always left in control.
+* We also block our search extensions from accessing [restricted domains](https://support.mozilla.org/kb/quarantined-domains) and from accessing private windows *(The latter of which currently only applies to Nightly...)*.
+* In the event that the search extensions are updated out of band for whatever reason *(despite this being explicitly disabled by default...)*, updates are verified through SHA512 hashes.
+* Firefox verifies that the extension ID matches the downloaded extension from our `policies.json` file.
 * 2FA is enabled & active through hardware keys on all of my accounts.
 * You can disable any of our added search engines 'extensions' through `about:addons` if desired (You can also simply remove the search engines in `about:preferences#search`).
 
