@@ -144,12 +144,13 @@ It should be noted that Firefox-based web browsers [have security defiencies whe
 - Disables JavaScript in [PDF.js](https://mozilla.github.io/pdf.js/)
 - Disables JavaScript [Just-in-time Compilation (JIT)](https://microsoftedge.github.io/edgevr/posts/Super-Duper-Secure-Mode/)
 - Disables [MathML](https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=mathml)
-- Disables [`SharedArrayBuffer`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer) using [`window.postMessage`](https://developer.mozilla.org/docs/Web/API/Window/postMessage)
+- Disables [SharedArrayBuffer](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer) using [`window.postMessage`](https://developer.mozilla.org/docs/Web/API/Window/postMessage)
 - Disables third-party/OS-level root certificates
 - Disables TLS 1.3 [0-RTT](https://github.com/tlswg/tls13-spec/issues/1001)
 - Disables [UITour](https://firefox-source-docs.mozilla.org/browser/components/uitour/docs/index.html)
 - Disables [WebXR](https://developer.mozilla.org/docs/Web/API/WebXR_Device_API) by default
 - Disables [XFA](https://insert-script.blogspot.com/2019/01/adobe-reader-pdf-callback-via-xslt.html) in [PDF.js](https://mozilla.github.io/pdf.js/)
+- Displays hidden extensions in `about:debugging`
 - Displays URLs in [punycode](https://wikipedia.org/wiki/Punycode) for protection against [IDN homograph attacks](https://wikipedia.org/wiki/IDN_homograph_attack)
 - Displays URLs instead of [search terms](https://support.mozilla.org/kb/change-your-default-search-settings-firefox#w_default-search-engine) on search results
 - Enables [Certificate Transparency](https://wiki.mozilla.org/SecurityEngineering/Certificate_Transparency)
@@ -175,7 +176,7 @@ It should be noted that Firefox-based web browsers [have security defiencies whe
 - Explicitly excludes JavaScript URLs from Address Bar results
 - Forces [Remote Debugging](https://firefox-source-docs.mozilla.org/devtools/backend/protocol.html) *(if enabled)* to **always** prompt users before connecting
 - Forces [Remote Debugging](https://firefox-source-docs.mozilla.org/devtools/backend/protocol.html) *(if enabled)* to **only** work locally
-- [Hard-fails](https://github.com/arkenfox/user.js/issues/1576) OCSP checks
+- [Hard-fails](https://github.com/arkenfox/user.js/issues/1576) [OCSP]((https://wikipedia.org/wiki/Online_Certificate_Status_Protocol)) revocation checks
 - Limits [add-on scopes](https://archive.is/DYjAM) to *only* allow installation from `profile` & `application` directories
 - Limits the use of [Remote Debugging](https://firefox-source-docs.mozilla.org/devtools/backend/protocol.html) to per-session
 - Only allows installation of [signed](https://support.mozilla.org/kb/add-on-signing-in-firefox) extensions
@@ -186,7 +187,6 @@ It should be noted that Firefox-based web browsers [have security defiencies whe
 - Requires the use of Firefox's built-in certificates for installation and updates of extensions
 - Sets certificate error overrides to be per-session rather than permanent by default
 - Sets the delay between browser update prompts to `1 hour` *(instead of 192 hours...)*
-- Shows **all** extensions in `about:debugging`, even system/hidden ones
 - Requires [safe renegotiations](https://wiki.mozilla.org/Security:Renegotiation)
 - Upgrades insecure mixed display content on secure websites
 - Warns users for external `mailto:` URLs
