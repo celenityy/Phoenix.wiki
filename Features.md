@@ -138,7 +138,7 @@ It should be noted that Firefox-based web browsers [have security defiencies whe
 - Disables [automatic installation/enablement of third party extensions in Firefox's `installation` directory](https://support.mozilla.org/kb/deploying-firefox-with-extensions)
 - Disables Firefox's [built-in Password Manager](https://support.mozilla.org/kb/manage-your-logins-firefox-password-manager) by default
 - Disables [formless capture of log-in credentials](https://bugzilla.mozilla.org/show_bug.cgi?id=1166947)
-- Disables [GNOME Integration](https://searchfox.org/mozilla-central/source/browser/components/shell/nsGNOMEShellService.cpp)
+- Disables [GNOME Shell Integration](https://searchfox.org/mozilla-central/source/browser/components/shell/nsGNOMEShellService.cpp)
 - Disables [Graphite](https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=firefox+graphite) & [OpenType SVG](https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=firefox+svg) fonts
 - Disables [insecure background requests in HTTPS-Only Mode](https://bugzilla.mozilla.org/buglist.cgi?bug_id=1642387,1660945)
 - Disables JavaScript in [PDF.js](https://mozilla.github.io/pdf.js/)
