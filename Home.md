@@ -8,6 +8,7 @@ ___
 - [❗ Limitations](Limitations.md)
 - [⭐ Features](Features.md)
 - [✨ Extended](Extended.md)
+- [🤖 Android](Android.md)
 - [🫂 Comparison Table](Comparison.md)
 - [🤔 Why Firefox?](Why-Firefox.md)
 - [🛑 Content Blocking](Content-Blocking.md)
