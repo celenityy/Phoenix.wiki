@@ -124,7 +124,7 @@ It should be noted that Firefox-based web browsers [have security defiencies whe
 - Blocks [AutoConfig](https://support.mozilla.org/kb/customizing-firefox-using-autoconfig) files from [gaining privileged browser access](https://www.mozilla.org/firefox/62.0/releasenotes/) *(if configured)*
 - Blocks [Content Analysis *(Data Loss Prevention agents)*](https://github.com/chromium/content_analysis_sdk)
 - Blocks cross-origin sub-resources from opening `HTTP` authentication credentials dialogs *([meaning dialogs for embedded items are only presented when originating from the same site](https://support.mozilla.org/questions/1245144))* to protect against phishing
-- Blocks execution of scripts loaded via `file://` with improper MIME types
+- Blocks execution of scripts loaded via `file://` with improper `MIME` types
 - Blocks extensions signed with weak signature algorithms
 - Blocks insecure mixed active content on secure websites
 - Blocks insecure mixed display content on secure websites
