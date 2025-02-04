@@ -9,7 +9,7 @@ List of features for Phoenix's **Extended** configuration.
 ## Privacy
 
 - Disables cross-origin referers unless the hosts match
-- Disables [Total Cookie Protection (dFPI)](https://blog.mozilla.org/security/2021/02/23/total-cookie-protection/) heuristics
+- Disables [Total Cookie Protection (dFPI)](https://blog.mozilla.org/security/2021/02/23/total-cookie-protection/) [storage access heuristics](https://developer.mozilla.org/docs/Web/Privacy/State_Partitioning#storage_access_heuristics)
 - Forcefully excludes local IP addresses from WebRTC, even in trusted scenarios
 - Forces a single candidate for WebRTC ICE generation
 - Requires [the use of TURN servers/relays](https://gitlab.torproject.org/tpo/applications/mullvad-browser/-/issues/40#note_2884663) for WebRTC
