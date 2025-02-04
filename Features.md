@@ -2,9 +2,9 @@
 
 Note that this list is not exhaustive...
 
-**For features specific to `Extended` configurations of Phoenix, please see [here](/Extended.md)**
+**For features specific to `Extended` configurations of Phoenix, please see [here](/Extended.md)**.
 
-**For features specific to `Android` configurations of Phoenix, please see [here](/Android.md)**
+**For features specific to `Android` configurations of Phoenix, please see [here](/Android.md)**.
 
 ## Privacy
 
