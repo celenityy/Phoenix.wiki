@@ -24,6 +24,8 @@ search.**brave.com** - Requires `webgl.disabled` set to `false` & permission gra
 
 www.**chipotle.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
 
+app.**cinny.in** - Requires `javascript.options.wasm` set to `true`
+
 www.**coolmathgames.com** - Games require `webgl.disabled` set to `false`, some also require `javascript.options.wasm` set to `true` & may require permission granted to extract canvas data, as well as granted autoplay permission
 
 www.**crazygames.com** - Games require `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`. Some games (Ex. https://www.crazygames.com/game/tag-2-3-4-players) also require `network.http.referer.XOriginPolicy` set to `1` (or `0`)
