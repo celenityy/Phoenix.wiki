@@ -154,7 +154,7 @@ It should be noted that Firefox-based web browsers [have security defiencies whe
 - Disables [XFA](https://insert-script.blogspot.com/2019/01/adobe-reader-pdf-callback-via-xslt.html) in [PDF.js](https://mozilla.github.io/pdf.js/)
 - Displays hidden extensions in `about:debugging`
 - Displays URLs in [punycode](https://wikipedia.org/wiki/Punycode) for protection against [IDN homograph attacks](https://wikipedia.org/wiki/IDN_homograph_attack)
-- Displays URLs instead of [search terms](https://support.mozilla.org/kb/change-your-default-search-settings-firefox#w_default-search-engine) on search results
+- Displays URLs instead of [search terms](https://support.mozilla.org/kb/change-your-default-search-settings-firefox#w_default-search-engine) in the Address Bar on search results
 - Enables [Certificate Transparency](https://wiki.mozilla.org/SecurityEngineering/Certificate_Transparency)
 - Enables the `credentialless` Cross-Origin-Embedder-Policy (COEP) header
 - Enables [CRLite](https://blog.mozilla.org/security/2020/01/09/crlite-part-1-all-web-pki-revocations-compressed/) revocation checks *([without deferral to OCSP](https://bugzilla.mozilla.org/buglist.cgi?bug_id=1429800,1670985,1753071))*
@@ -207,7 +207,7 @@ It should be noted that Firefox-based web browsers [have security defiencies whe
 - Automatically exports bookmarks to `HTML` on exit by default
 - Automatically translates webpages via [Firefox Translations](https://support.mozilla.org/kb/website-translation) by default
 - Blocks [media autoplay](https://support.mozilla.org/kb/block-autoplay) by default
-- Block web notifications by default
+- Blocks web notifications by default
 - Cleans up the default UI/customization state
 - Customizes the list of built-in [DNS over HTTPS](https://support.mozilla.org/kb/dns-over-https) resolvers
 - Disables Address Bar clipboard suggestions
