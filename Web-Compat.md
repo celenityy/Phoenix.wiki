@@ -6,39 +6,53 @@ Please report any breakage as you encounter it!
 
 www.**amazon.com** *(Prime Video)* - Requires DRM for video playback
 
+search.**brave.com** - Requires permission granted to extract *(randomized)* canvas data for Maps functionality
+
+**bsky.app** - Requires permission granted to extract *(randomized)* canvas data to add a profile picture
+
+www.**coolmathgames.com** - Some games may require permission granted to extract *(randomized)* canvas data
+
+**favicon.io** - Requires permission granted to extract *(randomized)* canvas data
+
+**gitlab.com** - Requires permission granted to extract *(randomized)* canvas data to add a public avatar
+
 www.**netflix.com** - Requires DRM for video playback
 
-app.**plex.tv** - Movies & Shows provided by Plex may stream at a lower quality or complain due to lack of DRM. Does not impact local media
+www.**photopea.com** - Requires permission granted to extract *(randomized)* canvas data
 
-### HARDENED:
+app.**plex.tv** - Requires DRM for playback of certain movies & TV shows provided by Plex. Other movies & TV shows provided by Plex may still play, but only at a lower quality. These issues do **not** impact local media
 
-The following are **only** problems on our **Hardened** config.
+www.**pornhub.com** - Requires permission granted to extract *(randomized)* canvas data for thumbnail seeking
 
-appleid.**apple.com** - Certain icons (such as the "X" in the top left corner of the box when adding a payment method) won't display unless `network.http.referer.XOriginPolicy` is set to `1` (or `0`)
+**twitter.com**/**x.com** - Requires permission granted to extract *(randomized)* canvas data to add a profile picture
+
+app.**watchduty.org** - Requires permission granted to extract *(randomized)* canvas data for certain display issues
+
+## Extended:
+
+The following are **only** problems on Phoenix's **Extended** config.
+
+appleid.**apple.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for certain icons to display *(such as the "X" in the top left corner of the box when adding a payment method)*
 
 beta.maps.**apple.com** - Requires `webgl.disabled` set to `false`
 
-search.**brave.com** - Requires `webgl.disabled` set to `false` & permission granted to extract canvas data for Maps functionality, also requires `javascript.options.wasm` set to `true` for CAPTCHAs
-
-**bsky.app** - Requires permission granted to extract canvas data for uploading media
+search.**brave.com** - Requires `javascript.options.wasm` set to `true` for CAPTCHAs, and requires `webgl.disabled` set to `false` for Maps functionality
 
 www.**chipotle.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
 
 app.**cinny.in** - Requires `javascript.options.wasm` set to `true`
 
-www.**coolmathgames.com** - Games require `webgl.disabled` set to `false`, some also require `javascript.options.wasm` set to `true` & may require permission granted to extract canvas data, as well as granted autoplay permission
+www.**coolmathgames.com** - Requires `webgl.disabled` set to `false` for games. Some games may also require `javascript.options.wasm` set to `true` & permission granted to autoplay media
 
-www.**crazygames.com** - Games require `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`. Some games (Ex. https://www.crazygames.com/game/tag-2-3-4-players) also require `network.http.referer.XOriginPolicy` set to `1` (or `0`)
+www.**crazygames.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for games. Some games *(Ex. [https://www.crazygames.com/game/tag-2-3-4-players](https://www.crazygames.com/game/tag-2-3-4-players))* may also require `network.http.referer.XOriginPolicy` set to `1` (or `0`)
+
+**discord.com** - Requires `media.peerconnection.ice.default_address_only`, `media.peerconnection.ice.no_host`, & `media.peerconnection.ice.relay_only` set to **`false`** for calling
 
 app.**element.io** - Requires `javascript.options.wasm` set to `true`
 
 www.**emulatrix.com** - Requires `webgl.disabled` set to `false`
 
-**fandango.com** - Requires `javascript.options.wasm` set to `true` for various functionality (ex. Sign-in & "FanRewards Points")
-
-**favicon.io** - Requires permission granted to extract canvas data
-
-**gitlab.com** - Requires permission granted to extract canvas data to add a public avatar
+**fandango.com** - Requires `javascript.options.wasm` set to `true` for various functionality *(ex. `Sign-in` & `FanRewards Points`)*
 
 drive.**google.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback
 
@@ -56,7 +70,7 @@ amazon-web.**grubhub.com** - Requires `network.http.referer.XOriginPolicy` set t
 
 www.**ivpn.net** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for payment
 
-www.**jerseymikes.com** - Requires `webgl.disabled` set to `false` for selecting a store location, & `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
+www.**jerseymikes.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment, and requires `webgl.disabled` set to `false` for selecting a store location
 
 www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for account log-in/sign-up
 
@@ -66,8 +80,8 @@ www.**photopea.com** - Requires `javascript.options.wasm` set to `true`
 
 wallet.**proton.me** - Requires `javascript.options.wasm` set to `true`
 
-**twitter.com**/**x.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for images to appear in DMs, requires permission granted to extract canvas data to add a profile picture
+**twitter.com**/**x.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for images to appear in DMs, and requires `media.peerconnection.ice.no_host` & `media.peerconnection.ice.relay_only` set to `false` for speaking in Spaces
 
 element.**unredacted.org** - Requires `javascript.options.wasm` set to `true`
 
-app.**watchduty.org** - Requires `webgl.disabled` set to `false` & permission granted to extract canvas data for certain display issues
+app.**watchduty.org** - Requires `webgl.disabled` set to `false` for certain display issues
