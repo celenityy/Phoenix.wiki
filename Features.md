@@ -280,7 +280,6 @@ It should be noted that Firefox-based web browsers [have security defiencies whe
 - Prevents private windows from appearing as separate icons in the taskbar on Windows
 - Prevents scripts from moving, resizing, and messing with windows
 - Prevents websites from [dictating whether autofilling credentials is allowed](https://blog.0xbadc0de.be/archives/124)
-- Sets `1080p` as the target resolution for video playback *(instead of 480p)* by default *(like Firefox Nightly)*
 - Sets the default time-range when manually clearing browser data to `everything`
 
 ## Mozilla
