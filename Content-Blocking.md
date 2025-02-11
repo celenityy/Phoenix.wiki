@@ -33,6 +33,7 @@ We include our own custom configuration, which is set up as follows:
 * <details><summary>Ads</summary>
 
     * [x] [EasyList](https://ublockorigin.github.io/uAssets/thirdparties/easylist.txt) 😇
+    * [ ] [🎉 HaGeZi - Pop-up Ads](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/popupads.txt)
     * [x] [AdGuard – Ads](https://filters.adtidy.org/extension/ublock/filters/2_without_easylist.txt) 🚀
     * [x] [AdGuard - Mobile Ads](https://filters.adtidy.org/extension/ublock/filters/11.txt) 🚀
 
@@ -42,6 +43,7 @@ We include our own custom configuration, which is set up as follows:
 
     * [x] [EasyPrivacy](https://ublockorigin.github.io/uAssets/thirdparties/easyprivacy.txt) 😇
     * [x] [➗ Actually Legitimate URL Shortener Tool](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/LegitimateURLShortener.txt) 🚀
+    * [x] [🖱️ BadBlock - Click Tracking](https://badblock.celenity.dev/abp/click-tracking.txt) 🚀
     * [x] [🔍 Block third party fonts](https://raw.githubusercontent.com/yokoffing/filterlists/main/block_third_party_fonts.txt) 🚀
     * [x] [⛔ yokoffing's click2load filters](https://raw.githubusercontent.com/yokoffing/filterlists/main/click2load.txt) 🚀
     * [x] [AdGuard Tracking Protection](https://filters.adtidy.org/extension/ublock/filters/3.txt) 🚀
@@ -55,14 +57,16 @@ We include our own custom configuration, which is set up as follows:
 
     * [x] [⚠️ BadBlock - Unsafe](https://badblock.celenity.dev/abp/unsafe.txt) 🚀
     * [x] [💊 Dandelion Sprout's Anti-Malware List](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Dandelion%20Sprout's%20Anti-Malware%20List.txt) 🚀
-    * [x] [💻 HaGeZi's Badware Hoster Blocklist](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/hoster.txt) 🚀
-    * [x] [🔏 HaGeZi's Dynamic DNS Blocklist](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/dyndns.txt) 🚀
-    * [ ] [🔮 HaGeZi's Most Abused TLDs](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/spam-tlds-ublock.txt) 🚀
-    * [x] [🔐 HaGeZi's Threat Intelligence Feeds](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/tif.txt) 🚀
-    * [ ] [🔐 HaGeZi's Threat Intelligence Feeds - Medium](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/tif.medium.txt) 🚀
+    * [ ] [🔐 HaGeZi - Threat Intelligence Feeds](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/tif.txt) 🚀
+    * [ ] [🔐 HaGeZi - Threat Intelligence Feeds - Medium](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/tif.medium.txt) 🚀
+    * [x] [🔐 HaGeZi - Threat Intelligence Feeds - Mini](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/tif.mini.txt) 🚀
+    * [ ] [💻 HaGeZi - Badware Hoster](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/hoster.txt) 🚀
+    * [x] [🔏 HaGeZi - Dynamic DNS](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/dyndns.txt) 🚀
+    * [ ] [🔮 HaGeZi - Most Abused TLDs](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/spam-tlds-ublock.txt) 🚀
     * [ ] [🆕 Newly Registered Domains (14 Days)](https://raw.githubusercontent.com/xRuffKez/NRD/main/nrd-14day_adblock.txt) 🚀
     * [ ] [FMHY Unsafe sites filterlist - Basic](https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist-basic.txt) 🚀
     * [x] [FMHY Unsafe sites filterlist - Plus](https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist.txt) 🚀
+    * [ ] [HaGeZi - Fake](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/fake.txt) 🚀
     * [x] [Online Malicious URL Blocklist](https://malware-filter.gitlab.io/urlhaus-filter/urlhaus-filter-ag-online.txt) 😇
     * [x] [Phishing URL Blocklist](https://malware-filter.gitlab.io/phishing-filter/phishing-filter.txt) 🚀
 
@@ -74,11 +78,14 @@ We include our own custom configuration, which is set up as follows:
     * [ ] [🔇 BadBlock](https://badblock.celenity.dev/abp/badblock.txt) 🚀
     * [ ] [⚡️ BadBlock Lite](https://badblock.celenity.dev/abp/badblock_lite.txt) 🚀
     * [x] [🔥 BadBlock+](https://badblock.celenity.dev/abp/badblock_plus.txt) 🚀
-    * [ ] [📗 HaGeZi - Multi LIGHT](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/light.txt) 🚀
-    * [ ] [📘 HaGeZi - Multi NORMAL](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/multi.txt) 🚀
-    * [ ] [📒 HaGeZi - Multi PRO](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/pro.txt) 🚀
-    * [x] [📙 HaGeZi - Multi PRO++](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/pro.plus.txt) 🚀
-    * [ ] [📕 HaGeZi - Multi ULTIMATE](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/ultimate.txt) 🚀
+    * [ ] [📗 HaGeZi - Multi LIGHT](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/light.txt) 🚀
+    * [ ] [📘 HaGeZi - Multi NORMAL](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/multi.txt) 🚀
+    * [ ] [📒 HaGeZi - Multi PRO](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/pro.txt) 🚀
+    * [ ] [📒 HaGeZi - Multi PRO mini](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/pro.mini.txt) 🚀
+    * [ ] [📙 HaGeZi - Multi PRO++](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/pro.plus.txt) 🚀
+    * [ ] [📙 HaGeZi - Multi PRO++ mini](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/pro.plus.mini.txt) 🚀
+    * [ ] [📕 HaGeZi - Multi ULTIMATE](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/ultimate.txt) 🚀
+    * [x] [📕 HaGeZi - Multi ULTIMATE mini](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/ultimate.mini.txt) 🚀
     * [x] [Dan Pollock’s hosts file](https://someonewhocares.org/hosts/hosts) 🚀
     * [ ] [Developer Dan's Ads & Tracking](https://www.github.developerdan.com/hosts/lists/ads-and-tracking-extended.txt) 🚀
     * [ ] [Divested Combined Blocklist](https://divested.dev/hosts-domains-wildcards) 🚀
@@ -123,9 +130,10 @@ We include our own custom configuration, which is set up as follows:
         * [x] [EasyList - Other Annoyances](https://ublockorigin.github.io/uAssets/thirdparties/easylist-annoyances.txt) 🚀
 
         </details>
+    * [ ] [😇 BadBlock - Ethical Whitelist](https://badblock.celenity.dev/abp/ethical_whitelist.txt) 🚀
     * [ ] [⚙️ Dandelion Sprout's Annoyances List](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/AnnoyancesList) 🚀
     * [ ] [🔒 DRM Blocklist](https://badblock.celenity.dev/abp/drm.txt) 🚀
-    * [ ] [🎰 HaGeZi's Gambling Blocklist](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/gambling.txt) 🚀
+    * [ ] [🎰 HaGeZi - Gambling](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/gambling.txt) 🚀
     * [ ] [🔞 oisd nsfw](https://nsfw.oisd.nl/) 🚀
 
     * <details><summary>✅ AdGuard - Annoyances 🚀</summary>
