@@ -57,12 +57,12 @@ We include our own custom configuration, which is set up as follows:
 
     * [x] [⚠️ BadBlock - Unsafe](https://badblock.celenity.dev/abp/unsafe.txt) 🚀
     * [x] [💊 Dandelion Sprout's Anti-Malware List](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Dandelion%20Sprout's%20Anti-Malware%20List.txt) 🚀
-    * [ ] [🔐 HaGeZi - Threat Intelligence Feeds](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/tif.txt) 🚀
-    * [ ] [🔐 HaGeZi - Threat Intelligence Feeds - Medium](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/tif.medium.txt) 🚀
-    * [x] [🔐 HaGeZi - Threat Intelligence Feeds - Mini](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/tif.mini.txt) 🚀
     * [ ] [💻 HaGeZi - Badware Hoster](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/hoster.txt) 🚀
     * [x] [🔏 HaGeZi - Dynamic DNS](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/dyndns.txt) 🚀
     * [ ] [🔮 HaGeZi - Most Abused TLDs](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/spam-tlds-ublock.txt) 🚀
+    * [ ] [🔐 HaGeZi - Threat Intelligence Feeds](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/tif.txt) 🚀
+    * [ ] [🔐 HaGeZi - Threat Intelligence Feeds - Medium](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/tif.medium.txt) 🚀
+    * [x] [🔐 HaGeZi - Threat Intelligence Feeds - Mini](https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/adblock/tif.mini.txt) 🚀
     * [ ] [🆕 Newly Registered Domains (14 Days)](https://raw.githubusercontent.com/xRuffKez/NRD/main/nrd-14day_adblock.txt) 🚀
     * [ ] [FMHY Unsafe sites filterlist - Basic](https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist-basic.txt) 🚀
     * [x] [FMHY Unsafe sites filterlist - Plus](https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist.txt) 🚀
