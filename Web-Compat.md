@@ -78,6 +78,8 @@ www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (o
 
 **krunker.io** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`
 
+**p-bandai.com** - Requires `javascript.options.wasm` set to `true` for selecting items on the front page
+
 www.**photopea.com** - Requires `javascript.options.wasm` set to `true`
 
 wallet.**proton.me** - Requires `javascript.options.wasm` set to `true`
