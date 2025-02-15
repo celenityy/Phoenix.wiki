@@ -28,7 +28,7 @@ www.**pornhub.com** - Requires permission granted to extract *(randomized)* canv
 
 app.**watchduty.org** - Requires permission granted to extract *(randomized)* canvas data for certain display issues
 
-www.**youtube.com** - Requires `dom.security.trusted_types.enabled` set to `false` for Picture-in-Picture
+www.**youtube.com** - Requires `dom.security.trusted_types.enabled` set to `false` for Picture-in-Picture *(https://bugzilla.mozilla.org/show_bug.cgi?id=1947672)*
 
 ## Extended:
 
