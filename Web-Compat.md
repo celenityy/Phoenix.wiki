@@ -84,6 +84,8 @@ www.**photopea.com** - Requires `javascript.options.wasm` set to `true`
 
 wallet.**proton.me** - Requires `javascript.options.wasm` set to `true`
 
+www.**quranbookk.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) *(https://gitlab.com/ironfox-oss/IronFox/-/issues/28)*
+
 **twitter.com**/**x.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for images to appear in DMs, and requires `media.peerconnection.ice.no_host` & `media.peerconnection.ice.relay_only` set to `false` for speaking in Spaces
 
 element.**unredacted.org** - Requires `javascript.options.wasm` set to `true`
