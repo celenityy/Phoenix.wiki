@@ -88,4 +88,6 @@ wallet.**proton.me** - Requires `javascript.options.wasm` set to `true`
 
 element.**unredacted.org** - Requires `javascript.options.wasm` set to `true`
 
+reg.**usps.com** - Requires `javascript.options.wasm` set to `true` for account sign-in *(https://gitlab.com/ironfox-oss/IronFox/-/issues/35)*
+
 app.**watchduty.org** - Requires `webgl.disabled` set to `false` for certain display issues
