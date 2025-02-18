@@ -98,17 +98,6 @@ lockPref("extensions.getAddons.cache.enabled", false);
 ___
 
 ```sh
-lockPref("browser.search.update", false);
-```
-
-**Why?**
-
-* Disable Search Engine Updates
-* Completely harmless & likely actually doing harm, updating search engines is useful & does not have any privacy gain
-
-___
-
-```sh
 defaultPref("browser.tabs.tabmanager.enabled", false);
 defaultPref("services.sync.prefs.sync.browser.tabs.tabmanager.enabled", true);
 ```
