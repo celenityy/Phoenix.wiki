@@ -10,10 +10,7 @@ DuckDuckGo was chosen due to its strong focus on privacy, high quality results, 
 
 * [DuckDuckGo HTML](https://html.duckduckgo.com/html/)
 * [DuckDuckGo Lite](https://lite.duckduckgo.com/lite/)
-* [Ecosia](https://www.ecosia.org/)
 * [Mojeek](https://www.mojeek.com/)
-* [Qwant](https://www.qwant.com/)
-* [Qwant Junior](https://www.qwantjunior.com/)
 * [Startpage](https://www.startpage.com/)
 * [Swisscows](https://swisscows.com/)
 

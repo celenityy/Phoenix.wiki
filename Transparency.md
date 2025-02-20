@@ -68,10 +68,7 @@ See DuckDuckGo's privacy policy [here](https://duckduckgo.com/privacy) for infor
 
 * DuckDuckGo (HTML) - [Privacy Policy](https://duckduckgo.com/privacy)
 * DuckDuckGo (Lite) - [Privacy Policy](https://duckduckgo.com/privacy)
-* Ecosia - [Privacy Policy](https://blog.ecosia.org/privacy/)
 * Mojeek - [Privacy Policy](https://www.mojeek.com/about/privacy/)
-* Qwant - [Privacy Policy](https://about.qwant.com/en/legal/confidentialite/)
-* Qwant Junior - [Privacy Policy](https://about.qwant.com/en/legal/confidentialite/)
 * Startpage - [Privacy Policy](https://www.startpage.com/en/privacy-policy/)
 * Swisscows - [Privacy Policy](https://swisscows.com/privacy)
 
