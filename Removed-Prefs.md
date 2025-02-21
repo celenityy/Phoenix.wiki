@@ -24,6 +24,7 @@ ___
 "hangmonitor.timeout", 0
 "intl.accept_languages", "en-US, en"
 "intl.locale.requested", "en-US"
+"javascript.options.wasm_trustedprincipals", false
 "security.app_menu.recordEventTelemetry", false
 "security.certerrors.recordEventTelemetry", false
 "security.protectionspopup.recordEventTelemetry", false
