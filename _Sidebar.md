@@ -1,0 +1,8 @@
+- [[Home|Home]]
+- [❗ Important](./Important)
+- [⭐ Features](./Features)
+    - [🤖 Android](./Android)
+    - [✨ Extended](./Extended)
+- [🌐 Website Compatibility](./Web-Compat)
+- [🛑 Content Blocking](./Content-Blocking)
+- [🔒 Privacy Notice](./Transparency)
