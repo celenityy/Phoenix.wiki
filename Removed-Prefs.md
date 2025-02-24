@@ -5,6 +5,7 @@ Preferences that were historically included in Phoenix, but no longer are:
 ___
 
 ```sh
+"browser.download.enable_spam_prevention", true
 "browser.firefox-view.search.enabled", false
 "browser.firefox-view.virtual-list.enabled", false
 "browser.newtabpage.activity-stream.feeds.system.topsites", false
@@ -32,8 +33,10 @@ ___
 "webchannel.allowObject.urlWhitelist", ""
 "widget.non-native-theme.enabled", true
 ```
+
 ## Extended
 
 ```sh
+"privacy.antitracking.enableWebcompat", false
 "privacy.resistFingerprinting", true
 ```

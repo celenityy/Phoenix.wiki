@@ -38,6 +38,8 @@ appleid.**apple.com** - Requires `network.http.referer.XOriginPolicy` set to `1`
 
 beta.maps.**apple.com** - Requires `webgl.disabled` set to `false`
 
+**beacondb.net** - Requires `webgl.disabled` set to `false` for the map to display
+
 search.**brave.com** - Requires `javascript.options.wasm` set to `true` for CAPTCHAs, and requires `webgl.disabled` set to `false` for Maps functionality
 
 www.**chipotle.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
@@ -77,6 +79,8 @@ www.**jerseymikes.com** - Requires `network.http.referer.XOriginPolicy` set to `
 www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for account log-in/sign-up
 
 **krunker.io** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`
+
+www.**nytimes.com** - Requires adding `{"firstPartyDomain": "nytimes.com", "overrides": "-JSDateTimeUTC"}` to `privacy.fingerprintingProtection.granularOverrides`
 
 **p-bandai.com** - Requires `javascript.options.wasm` set to `true` for selecting items on the front page
 

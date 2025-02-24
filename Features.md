@@ -86,7 +86,7 @@ Note that this list is not exhaustive...
 - Sets the default network Geolocation provider to [BeaconDB](https://beacondb.net/) *(instead of [Google](https://www.google.com/intl/en/privacy/lsf.html))*
 - Sets the default search engine to [DuckDuckGo](https://duckduckgo.com/) *(instead of Google)*
 - Strips URL tracking parameters using Firefox's built-in [Query Stripping](https://firefox-source-docs.mozilla.org/toolkit/components/antitracking/anti-tracking/query-stripping/index.html) *(with an extended list of parameters to match Brave and LibreWolf)* & [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin)
-- Trims cross-origin referers *(Like Safari)*
+- Trims [cross-origin referers](https://wiki.mozilla.org/Security/Referrer) *(Like Safari)*
 - Uses the proxy (if configured) for remote DNS lookups
 - Warns users when attempting to switch tabs in a window being shared over WebRTC
 - When reporting false positives found in Google Safe Browsing, sends the URL *only* to Google instead of sending the URL to both Google *and* Mozilla + your locale to Mozilla
@@ -179,7 +179,7 @@ It should be noted that Firefox-based web browsers [have security defiencies whe
 - Explicitly excludes JavaScript URLs from Address Bar results
 - Forces [Remote Debugging](https://firefox-source-docs.mozilla.org/devtools/backend/protocol.html) *(if enabled)* to **always** prompt users before connecting
 - Forces [Remote Debugging](https://firefox-source-docs.mozilla.org/devtools/backend/protocol.html) *(if enabled)* to **only** work locally
-- [Hard-fails](https://github.com/arkenfox/user.js/issues/1576) [OCSP]((https://wikipedia.org/wiki/Online_Certificate_Status_Protocol)) revocation checks
+- [Hard-fails](https://github.com/arkenfox/user.js/issues/1576) OCSP revocation checks
 - Limits [add-on scopes](https://archive.is/DYjAM) to *only* allow installation from `profile` & `application` directories
 - Limits the use of [Remote Debugging](https://firefox-source-docs.mozilla.org/devtools/backend/protocol.html) to per-session
 - Only allows installation of [signed](https://support.mozilla.org/kb/add-on-signing-in-firefox) extensions
