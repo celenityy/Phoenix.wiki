@@ -11,6 +11,7 @@ ___
 "browser.newtabpage.activity-stream.feeds.system.topsites", false
 "browser.newtabpage.activity-stream.feeds.topsites", false
 "browser.newtabpage.activity-stream.topSitesRows", 0
+"browser.urlbar.clipboard.featureGate", false
 "browser.urlbar.suggest.topsites", false
 "browser.tabs.firefox-view-newIcon", false
 "browser.tabs.firefox-view-next", false
