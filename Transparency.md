@@ -30,9 +30,9 @@ This functionality can be disabled by setting the value of **`extensions.getAddo
 
 ### uBlock Origin Assets
 
-With Phoenix installed, uBlock Origin may connect to `https://codeberg.org` for updates to [our configuration](https://phoenix.celenity.dev/recommended-extensions). *(Ex. `https://codeberg.org/celenity/Phoenix/raw/commit/.../uBlock/assets.json`)*. This configuration is primarily used for enabling and disabling filterlists in uBlock Origin by default, and for adding non-standard filterlists to uBlock Origin.
+With Phoenix installed, uBlock Origin may connect to `https://codeberg.org/celenity/Phoenix/raw/branch/pages/uBlock/assets.json` for updates to [our configuration](https://phoenix.celenity.dev/recommended-extensions). This configuration is primarily used for enabling and disabling filterlists in uBlock Origin by default, and for adding non-standard filterlists to uBlock Origin.
 
-uBlock Origin may also connect to `https://phoenix.celenity.dev/uBlock/badlists.txt` - which contains a blocklist of filterlists known to cause issues with uBlock Origin, overly generic whitelisting, and whitelists that some invasive services co-erce users to enable.
+uBlock Origin may also connect to `https://codeberg.org/celenity/Phoenix/raw/branch/pages/uBlock/badlists.txt` - which contains a blocklist of filterlists known to cause issues with uBlock Origin, overly generic whitelisting, and whitelists that some invasive services co-erce users to enable.
 
 `assets.json` and `badlists.txt` [are hosted on Codeberg](https://codeberg.org/celenity/Phoenix/src/branch/pages/uBlock); with the exception of your IP address, no sensitive or identifying data is shared to Codeberg. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md).
 
@@ -42,7 +42,7 @@ See more details on other connections uBlock Origin might make [below](#ublock-o
 
 ### Mozilla
 
-While we fully disable telemetry, studies, crash reports, diagnostics, & any other form of data collection that we can from Firefox, we still rely on Mozilla for infrastructure that provides critical functionality. This functionality may include but is not limited to: 
+While we fully disable telemetry, studies, crash reports, diagnostics, & any other form of data collection that we can from Firefox, we still rely on Mozilla for infrastructure that provides critical functionality. This functionality may include but is not limited to:
 
 * **Browser Updates**
 * **Browsing, Downloading, & Updating Extensions & Plug-ins**

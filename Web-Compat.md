@@ -24,9 +24,13 @@ app.**plex.tv** - Requires DRM for playback of certain movies & TV shows provide
 
 www.**pornhub.com** - Requires permission granted to extract *(randomized)* canvas data for thumbnail seeking
 
+**toji.github.io** - Requires `dom.webgpu.enabled` set to `true` for core functionality
+
 **twitter.com**/**x.com** - Requires permission granted to extract *(randomized)* canvas data to add a profile picture
 
 app.**watchduty.org** - Requires permission granted to extract *(randomized)* canvas data for certain display issues
+
+**webgpu.github.io** - Requires `dom.webgpu.enabled` set to `true` for core functionality
 
 www.**youtube.com** - Requires `dom.security.trusted_types.enabled` set to `false` for Picture-in-Picture *(https://bugzilla.mozilla.org/show_bug.cgi?id=1947672)*
 
@@ -80,7 +84,7 @@ www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (o
 
 **krunker.io** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`
 
-www.**nytimes.com** - Requires adding `{"firstPartyDomain": "nytimes.com", "overrides": "-JSDateTimeUTC"}` to `privacy.fingerprintingProtection.granularOverrides`
+www.**nytimes.com** - Requires adding `{"firstPartyDomain": "nytimes.com", "overrides": "-JSDateTimeUTC"}` to `privacy.fingerprintingProtection.granularOverrides` for **Wordle**
 
 **p-bandai.com** - Requires `javascript.options.wasm` set to `true` for selecting items on the front page
 
@@ -90,10 +94,14 @@ wallet.**proton.me** - Requires `javascript.options.wasm` set to `true`
 
 www.**quranbookk.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) *(https://gitlab.com/ironfox-oss/IronFox/-/issues/28)*
 
+**toji.github.io** - Requires `webgl.disabled` set to `false` for core functionality
+
 **twitter.com**/**x.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for images to appear in DMs, and requires `media.peerconnection.ice.no_host` & `media.peerconnection.ice.relay_only` set to `false` for speaking in Spaces
 
 element.**unredacted.org** - Requires `javascript.options.wasm` set to `true`
 
 reg.**usps.com** - Requires `javascript.options.wasm` set to `true` for account sign-in *(https://gitlab.com/ironfox-oss/IronFox/-/issues/35)*
 
-app.**watchduty.org** - Requires `webgl.disabled` set to `false` for certain display issues
+app.**watchduty.org** - Requires `webgl.disabled` set to `false` for core functionality
+
+**webglsamples.org** - Requires `webgl.disabled` set to `false` for core functionality
