@@ -6,7 +6,7 @@ Note that this list is not exhaustive...
 
 **For features specific to `Android` configurations of Phoenix, please see [here](Android.md)**.
 
-## Privacy
+## 🔒 Privacy
 
 - Blocks cookie banners using Firefox's built-in [Cookie Banner Reduction](https://support.mozilla.org/kb/cookie-banner-reduction) & [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin)
 - Blocks known tracking resources using Firefox's built-in [Tracking Protection](https://support.mozilla.org/kb/trackers-and-scripts-firefox-blocks-enhanced-track) *([with the `strict` *(level 2)* list](https://searchfox.org/mozilla-central/source/toolkit/components/nimbus/FeatureManifest.yaml#2804))* & [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin)
@@ -91,11 +91,11 @@ Note that this list is not exhaustive...
 - Warns users when attempting to switch tabs in a window being shared over WebRTC
 - When reporting false positives found in Google Safe Browsing, sends the URL *only* to Google instead of sending the URL to both Google *and* Mozilla + your locale to Mozilla
 
-### Fingerprinting
+### 🫆 Fingerprinting
 
-**Phoenix can not defeat sophisticated fingerprinting. Nothing besides [Tor Browser](https://www.torproject.org/) can. Please use Tor Browser if your [threat model](https://www.privacyguides.org/en/basics/threat-modeling/) calls for it.**
+**⚠️ BEFORE PROCEEDING: Please take a look at Phoenix's [limitations](./Limitations#fingerprinting) when it comes to fingerprinting protection, to better understand what we can/can not protect against**.
 
-**That being said:** In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerprinters Protection (FPP)](https://support.mozilla.org/kb/firefox-protection-against-fingerprinting#w_suspected-fingerprinters). **However:** Phoenix modifies the set of protections *([targets](https://searchfox.org/mozilla-central/source/toolkit/components/resistfingerprinting/RFPTargets.inc))* covered by FPP to match that of [Resist Fingerprinting (RFP)](https://support.mozilla.org/kb/resist-fingerprinting) *(`+AllTargets`)*, **with the following exceptions**:
+In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerprinters Protection (FPP)](https://support.mozilla.org/kb/firefox-protection-against-fingerprinting#w_suspected-fingerprinters). **However:** Phoenix modifies the set of protections *([targets](https://searchfox.org/mozilla-central/source/toolkit/components/resistfingerprinting/RFPTargets.inc))* covered by FPP to match that of [Resist Fingerprinting (RFP)](https://support.mozilla.org/kb/resist-fingerprinting) *(`+AllTargets`)*, **with the following exceptions**:
 
 - Rather than automatically denying prompts for permission to extract canvas data, Phoenix always alerts the user. **Canvas data extraction is still prevented unless the user grants permission** *(`-CanvasExtractionBeforeUserInputIsBlocked`)*
 - CSS [`prefers-color-scheme`](https://developer.mozilla.org/docs/Web/CSS/@media/prefers-color-scheme) is not spoofed, meaning users can enable Dark mode if desired *(`-CSSPrefersColorScheme`)*
@@ -113,11 +113,9 @@ Note that this list is not exhaustive...
 - Enables light mode by default
 - Rounds window sizes
 
-## Security
+## 🛡️ Security
 
-It should be noted that Firefox-based web browsers [have security defiencies when compared to Chromium](https://grapheneos.org/usage#web-browsing). This is *especially* notable on Android, but also applies to desktop *(albeit to a lesser extent)*. Depending on your [threat model](https://www.privacyguides.org/en/basics/threat-modeling/), it may be preferable to use a Chromium-based browser, such as [Cromite](https://github.com/uazo/cromite).
-
-**That being said**, Phoenix:
+**⚠️ BEFORE PROCEEDING: Please take a look at Phoenix's [limitations](./Limitations#security) when it comes to security, so that you can make an informed descision on what is best for you**.
 
 - Alerts users of browser updates as soon as they are available *(instead of waiting 4 days)* via a badge on the hamburger menu
 - Alerts users on major browser upgrades via a pop-up/dialog
@@ -194,7 +192,7 @@ It should be noted that Firefox-based web browsers [have security defiencies whe
 - Upgrades insecure mixed display content on secure websites
 - Warns users for external `mailto:` URLs
 
-## Enhancements
+## 💡 Enhancements
 
 - Adds a curated list of [recommended extensions](https://phoenix.celenity.dev/recommended-extensions) under the `Recommendations` tab in `about:addons`
 - Adds support for syncing more preferences with [Firefox Sync](https://www.mozilla.org/firefox/features/sync/) *(if enabled)*
@@ -282,7 +280,7 @@ It should be noted that Firefox-based web browsers [have security defiencies whe
 - Prevents websites from [dictating whether autofilling credentials is allowed](https://blog.0xbadc0de.be/archives/124)
 - Sets the default time-range when manually clearing browser data to `everything`
 
-## Mozilla
+## 🦖 Mozilla
 
 - Allows extensions to run on specific Mozilla domains by default
 - Clears Firefox's [default top sites](https://searchfox.org/mozilla-central/source/browser/components/topsites/TopSites.sys.mjs#67)

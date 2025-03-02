@@ -1,6 +1,9 @@
 - [[Home|Home]]
 - [❗ Important](./Important)
 - [🌐 Website Compatibility](./Web-Compat)
+- [⚒️ Limitations](./Limitations)
+    - [🫆 Fingerprinting](./Limitations#-fingerprinting)
+    - [🛡️ Security](./Limitations#️-security)
 - [⭐ Features](./Features)
     - [🤖 Android](./Android)
     - [✨ Extended](./Extended)
