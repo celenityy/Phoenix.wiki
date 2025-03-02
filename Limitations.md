@@ -8,7 +8,7 @@ Please take the time to [threat model](https://www.privacyguides.org/en/basics/t
 
 ## 🫆 Fingerprinting
 
-Phoenix can **not** defeat sophisticated fingerprinting. **Nothing besides [Tor Browser](https://www.torproject.org/) can**. Please use Tor Browser if your threat model calls for it *(Ex. whistleblowers, political dissidents, journalists, etc.)*. Phoenix [still takes steps to protect users against fingerprinting](./Features#fingerprinting) *(which we believe are sufficient for most threat models)*, but this is something important to keep in mind.
+Phoenix can **not** defeat sophisticated fingerprinting. **Nothing besides [Tor Browser](https://www.torproject.org/) can**. Please use Tor Browser if your threat model calls for it *(Ex. whistleblowers, political dissidents, journalists, etc.)*. Phoenix [still takes steps to protect users against fingerprinting](./Features#-fingerprinting) *(which we believe are sufficient for most threat models)*, but this is something important to keep in mind.
 
 ## 🛡️ Security
 
