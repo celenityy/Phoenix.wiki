@@ -90,6 +90,8 @@ www.**nytimes.com** - Requires adding `{"firstPartyDomain": "nytimes.com", "over
 
 www.**photopea.com** - Requires `javascript.options.wasm` set to `true`
 
+www.**pogo.com** - Requires `network.http.referer.XOriginPolicy` set to `0` & `webgl.disabled` set to `false`
+
 wallet.**proton.me** - Requires `javascript.options.wasm` set to `true`
 
 www.**quranbookk.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) *(https://gitlab.com/ironfox-oss/IronFox/-/issues/28)*
