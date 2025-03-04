@@ -24,7 +24,7 @@ app.**plex.tv** - Requires DRM for playback of certain movies & TV shows provide
 
 www.**pornhub.com** - Requires permission granted to extract *(randomized)* canvas data for thumbnail seeking
 
-**toji.github.io** - Requires `dom.webgpu.enabled` set to `true` for core functionality
+toji.**github.io** - Requires `dom.webgpu.enabled` set to `true` for core functionality
 
 **twitter.com**/**x.com** - Requires permission granted to extract *(randomized)* canvas data to add a profile picture
 
