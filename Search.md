@@ -11,6 +11,7 @@ DuckDuckGo was chosen due to its strong focus on privacy, high quality results, 
 * [DuckDuckGo HTML](https://html.duckduckgo.com/html/)
 * [DuckDuckGo Lite](https://lite.duckduckgo.com/lite/)
 * [Mojeek](https://www.mojeek.com/)
+* [Mullvad Leta](https://leta.mullvad.net/)
 * [Startpage](https://www.startpage.com/)
 * [Swisscows](https://swisscows.com/)
 
