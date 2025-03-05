@@ -18,7 +18,6 @@ List of features for Phoenix's **Extended** configuration.
 
 **Extended** alters the set of protections *([targets](https://searchfox.org/mozilla-central/source/toolkit/components/resistfingerprinting/RFPTargets.inc))* for [FPP](https://support.mozilla.org/kb/firefox-protection-against-fingerprinting#w_suspected-fingerprinters) from Phoenix's standard config to:
 
-- Spoof the OS in the `HTTP user agent header` (**[temporary](https://codeberg.org/celenity/Phoenix/issues/53)**) *(`+HttpUserAgent`)*
 - Spoof the timezone to `UTC-0` by default *(`+JSDateTimeUTC`)*
 
 To combat fingerprinting, **Extended** also:

@@ -100,7 +100,6 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 - Rather than automatically denying prompts for permission to extract canvas data, Phoenix always alerts the user. **Canvas data extraction is still prevented unless the user grants permission** *(`-CanvasExtractionBeforeUserInputIsBlocked`)*
 - CSS [`prefers-color-scheme`](https://developer.mozilla.org/docs/Web/CSS/@media/prefers-color-scheme) is not spoofed, meaning users can enable Dark mode if desired *(`-CSSPrefersColorScheme`)*
 - Display of content over 60FPS is permitted *(`-FrameRate`)*
-- The OS is not spoofed in the `HTTP user agent header` (**[temporary](https://codeberg.org/celenity/Phoenix/issues/53)**) *(`-HttpUserAgent`)*
 - The timezone is not spoofed to `UTC-0` by default *(`-JSDateTimeUTC`)*
 
 **Additionally**, Phoenix:

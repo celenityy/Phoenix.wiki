@@ -8,7 +8,6 @@ List of features for Phoenix's **Android** configuration.
 
 Phoenix for Android enables a *slightly different* set of protections *([targets](https://searchfox.org/mozilla-central/source/toolkit/components/resistfingerprinting/RFPTargets.inc))* for [FPP](https://support.mozilla.org/kb/firefox-protection-against-fingerprinting#w_suspected-fingerprinters) than Phoenix for desktop. **These differences are as follows:**
 
-- Phoenix for Android spoofs the OS in the `HTTP user agent header` *(`+HttpUserAgent`)* **regardless of configuration**.
 - Phoenix for Android **doesn't** block first-party canvas data extraction *(`-CanvasImageExtractionPrompt`)*, due to prompts unfortunately not being supported on Android. **Third parties are still blocked from extracting canvas data, and canvas data is still randomized when extracted.**
 
 Phoenix for Android **additionally**:
