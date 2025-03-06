@@ -164,7 +164,6 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 - Enables [Post-Quantum Key Agreement](https://ncsa.github.io/pqc/)
 - Enables [protection against CSRF Attacks](https://groups.google.com/a/mozilla.org/g/dev-platform/c/6PZtLH7c6JQ) *(Like Chromium)*
 - Enables Spectre mitigations for isolated content
-- Enables [Trusted Types](https://developer.mozilla.org/docs/Web/API/Trusted_Types_API) *(Like Chromium)*
 - Enforces [prompting the user if a website requests a certificate, rather than automatically selecting one](https://www.stigviewer.com/stig/mozilla_firefox/2023-06-05/finding/V-251547)...
 - Enforces [Strict Certificate Pinning](https://wiki.mozilla.org/SecurityEngineering/Public_Key_Pinning#How_to_use_pinning)
 - Explicitly blocks insecure downloads
