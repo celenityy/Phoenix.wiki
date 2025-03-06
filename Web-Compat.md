@@ -34,8 +34,6 @@ app.**watchduty.org** - Requires permission granted to extract *(randomized)* ca
 
 **webgpu.github.io** - Requires `dom.webgpu.enabled` set to `true` for core functionality
 
-www.**youtube.com** - Requires `dom.security.trusted_types.enabled` set to `false` for Picture-in-Picture *(https://bugzilla.mozilla.org/show_bug.cgi?id=1947672)*
-
 ## Extended:
 
 The following are **only** problems on Phoenix's **Extended** config.
