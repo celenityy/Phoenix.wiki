@@ -22,7 +22,7 @@ wget https://codeberg.org/celenity/Phoenix/raw/branch/pages/windows/phoenix.js
 wget https://codeberg.org/celenity/Phoenix/raw/branch/pages/policies.json
 ```
 
-**4**. Locate your Firefox installation directory. For most Windows users, your installation directory should be located at `C:\Program Files\Mozilla Firefox`, but that might not *always* be the case. An easy way to find it is by navigating to `about:support` in Firefox & checking the directory next to `Application Binary`. For example, I see `C:\Program Files\Mozilla Firefox/firefox.exe` next to `Application Binary`, so this confirms that my installation directory is indeed `C:\Program Files\Mozilla Firefox`.
+**4**. Locate your Firefox installation directory. For most Windows users, your installation directory should be located at `C:\Program Files\Mozilla Firefox`, but that might not *always* be the case. An easy way to find it is by navigating to `about:support` in Firefox & checking the directory next to `Application Binary`. For example, I see `C:\Program Files\Mozilla Firefox\firefox.exe` next to `Application Binary`, so this confirms that my installation directory is indeed `C:\Program Files\Mozilla Firefox`.
 
 **5**. Move `phoenix.cfg` to the **root** of your installation directory. You can either drag and drop it manually, or run the following command, assuming `C:\Program Files\Mozilla Firefox` is your installation directory:
 
