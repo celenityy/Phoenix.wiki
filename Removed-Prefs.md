@@ -31,6 +31,7 @@ ___
 "security.certerrors.recordEventTelemetry", false
 "security.protectionspopup.recordEventTelemetry", false
 "services.sync.prefs.sync.browser.tabs.tabmanager.enabled", true
+"services.sync.prefs.sync.browser.newtabpage.activity-stream.sectionOrder", true
 "webchannel.allowObject.urlWhitelist", ""
 "widget.non-native-theme.enabled", true
 ```
