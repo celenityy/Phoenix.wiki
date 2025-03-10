@@ -82,6 +82,8 @@ www.**ivpn.net** - Requires `network.http.referer.XOriginPolicy` set to `1` (or 
 
 www.**jerseymikes.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment, and requires `webgl.disabled` set to `false` for selecting a store location
 
+**keyoxide.org** - Requires `javascript.options.wasm` set to `true` for verifying certain account proofs - *([ex.](https://keyoxide.org/1bbdc23d1853255d6415d2ec814edf851aab370e))*
+
 www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for account log-in/sign-up
 
 **krunker.io** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`
