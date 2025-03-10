@@ -40,6 +40,8 @@ The following are **only** problems on Phoenix's **Extended** config.
 
 appleid.**apple.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for certain icons to display *(such as the "X" in the top left corner of the box when adding a payment method)*
 
+auth.**ente.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 beta.maps.**apple.com** - Requires `webgl.disabled` set to `false`
 
 **beacondb.net** - Requires `webgl.disabled` set to `false` for the map to display
