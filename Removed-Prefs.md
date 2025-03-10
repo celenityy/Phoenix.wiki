@@ -8,6 +8,7 @@ ___
 "browser.download.enable_spam_prevention", true
 "browser.firefox-view.search.enabled", false
 "browser.firefox-view.virtual-list.enabled", false
+"browser.newtabpage.activity-stream.feeds.places", false
 "browser.newtabpage.activity-stream.feeds.system.topsites", false
 "browser.newtabpage.activity-stream.feeds.topsites", false
 "browser.newtabpage.activity-stream.topSitesRows", 0
