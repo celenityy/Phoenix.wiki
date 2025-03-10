@@ -30,6 +30,8 @@ toji.**github.io** - Requires `dom.webgpu.enabled` set to `true` for core functi
 
 **viliusle.github.io** - Requires permission granted to extract *(randomized)* canvas data for extracting/saving projects *(https://codeberg.org/celenity/Phoenix/issues/68)*
 
+www.**perplexity.ai** - Requires `beacon.enabled` set to `true` for core functionality *(https://gitlab.com/ironfox-oss/IronFox/-/issues/43)*
+
 app.**watchduty.org** - Requires permission granted to extract *(randomized)* canvas data for certain display issues
 
 **webgpu.github.io** - Requires `dom.webgpu.enabled` set to `true` for core functionality
