@@ -14,6 +14,8 @@ www.**coolmathgames.com** - Some games may require permission granted to extract
 
 **favicon.io** - Requires permission granted to extract *(randomized)* canvas data
 
+toji.**github.io** - Requires `dom.webgpu.enabled` set to `true` for core functionality
+
 **gitlab.com** - Requires permission granted to extract *(randomized)* canvas data to add a public avatar
 
 www.**netflix.com** - Requires DRM for video playback
@@ -24,8 +26,6 @@ app.**plex.tv** - Requires DRM for playback of certain movies & TV shows provide
 
 www.**pornhub.com** - Requires permission granted to extract *(randomized)* canvas data for thumbnail seeking
 
-toji.**github.io** - Requires `dom.webgpu.enabled` set to `true` for core functionality
-
 **twitter.com**/**x.com** - Requires permission granted to extract *(randomized)* canvas data to add a profile picture
 
 **viliusle.github.io** - Requires permission granted to extract *(randomized)* canvas data for extracting/saving projects *(https://codeberg.org/celenity/Phoenix/issues/68)*
@@ -35,6 +35,8 @@ www.**perplexity.ai** - Requires `beacon.enabled` set to `true` for core functio
 app.**watchduty.org** - Requires permission granted to extract *(randomized)* canvas data for certain display issues
 
 **webgpu.github.io** - Requires `dom.webgpu.enabled` set to `true` for core functionality
+
+studio.**youtube.com** - Requires permission granted to extract *(randomized)* canvas data to display/add a channel banner under `Customization`
 
 ## Extended:
 
