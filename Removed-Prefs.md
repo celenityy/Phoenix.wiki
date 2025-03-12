@@ -17,6 +17,7 @@ ___
 "browser.tabs.firefox-view-newIcon", false
 "browser.tabs.firefox-view-next", false
 "browser.tabs.tabmanager.enabled", false
+"browser.translations.alwaysTranslateLanguages", "bg,ca,cs,da,de,el,en,es,et,fi,fr,hr,hu,id,it,ja,ko,lv,lt,nl,pl,pt,ro,ru,sk,sl,sr,sv,tr,uk,vi,zh-Hans"
 "dom.enable_web_task_scheduling", true
 "dom.ipc.processHangMonitor", false
 "dom.ipc.reportProcessHangs", false
