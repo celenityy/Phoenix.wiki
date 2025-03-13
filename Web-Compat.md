@@ -18,6 +18,8 @@ toji.**github.io** - Requires `dom.webgpu.enabled` set to `true` for core functi
 
 **gitlab.com** - Requires permission granted to extract *(randomized)* canvas data to add a public avatar
 
+www.**instagram.com** - Requires `network.http.referer.defaultPolicy.trackers` set to `2` for external embeds to display properly *([Ex.](https://www.ndtv.com/entertainment/bharti-singh-and-husband-haarsh-limbachiyaa-announce-pregnancy-see-trending-post-2646359))* - *https://gitlab.com/ironfox-oss/IronFox/-/issues/55*
+
 www.**netflix.com** - Requires DRM for video playback
 
 www.**photopea.com** - Requires permission granted to extract *(randomized)* canvas data
@@ -81,6 +83,8 @@ udbsite.**github.io** - Requires `javascript.options.wasm` set to `true`
 vinmannie.**github.io** - Requires `javascript.options.wasm` set to `true`
 
 amazon-web.**grubhub.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`)
+
+www.**instagram.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for external embeds to display properly *([Ex.](https://www.ndtv.com/entertainment/bharti-singh-and-husband-haarsh-limbachiyaa-announce-pregnancy-see-trending-post-2646359))* - *https://gitlab.com/ironfox-oss/IronFox/-/issues/55*
 
 www.**ivpn.net** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for payment
 
