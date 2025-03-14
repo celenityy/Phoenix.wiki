@@ -66,6 +66,8 @@ www.**crazygames.com** - Requires `javascript.options.wasm` set to `true` & `web
 
 **discord.com** - Requires `media.peerconnection.ice.default_address_only`, `media.peerconnection.ice.no_host`, & `media.peerconnection.ice.relay_only` set to **`false`** for calling
 
+track.**doordash.com** - Requires `webgl.disabled` set to `false` for the map to display
+
 app.**element.io** - Requires `javascript.options.wasm` set to `true`
 
 www.**emulatrix.com** - Requires `webgl.disabled` set to `false`
@@ -75,6 +77,8 @@ www.**emulatrix.com** - Requires `webgl.disabled` set to `false`
 drive.**google.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback
 
 earth.**google.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`
+
+photos.**google.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback
 
 binbashbanana.**github.io** - Requires `javascript.options.wasm` set to `true` 
 
