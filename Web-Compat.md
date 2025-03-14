@@ -108,6 +108,8 @@ www.**nytimes.com** - Requires adding `{"firstPartyDomain": "nytimes.com", "over
 
 www.**photopea.com** - Requires `javascript.options.wasm` set to `true`
 
+www.**pixiv.net** - Requires `network.http.referer.XOriginPolicy` set to `0` for images to display
+
 www.**pogo.com** - Requires `network.http.referer.XOriginPolicy` set to `0`, `webgl.disabled` set to `false`, & adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides`
 
 wallet.**proton.me** - Requires `javascript.options.wasm` set to `true`
