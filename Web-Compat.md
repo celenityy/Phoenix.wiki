@@ -4,6 +4,14 @@ Documenting websites that have issues with Phoenix & why, as well as fixes if ap
 
 Please report any breakage as you encounter it!
 
+___
+
+**Note for users of Android 10 and lower**:
+
+In order to fix display of emojis *(See [here](https://tmh.conlang.org/emoji-language/all-emoji.html) for a testing page)*, you may need to add `-FontVisibilityBaseSystem,-FontVisibilityLangPack` to `privacy.fingerprintingProtection.overrides`
+
+___
+
 www.**amazon.com** *(Prime Video)* - Requires DRM for video playback
 
 search.**brave.com** - Requires permission granted to extract *(randomized)* canvas data for Maps functionality
@@ -27,6 +35,8 @@ www.**netflix.com** - Requires DRM for video playback
 www.**photopea.com** - Requires permission granted to extract *(randomized)* canvas data
 
 app.**plex.tv** - Requires DRM for playback of certain movies & TV shows provided by Plex. Other movies & TV shows provided by Plex may still play, but only at a lower quality. These issues do **not** impact local media
+
+www.**pogo.com** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides` and granting permission to extract *(randomized)* canvas data
 
 www.**pornhub.com** - Requires permission granted to extract *(randomized)* canvas data for thumbnail seeking
 
@@ -112,7 +122,7 @@ www.**photopea.com** - Requires `javascript.options.wasm` set to `true`
 
 www.**pixiv.net** - Requires `network.http.referer.XOriginPolicy` set to `0` for images to display
 
-www.**pogo.com** - Requires `network.http.referer.XOriginPolicy` set to `0`, `webgl.disabled` set to `false`, & adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides`
+www.**pogo.com** - Requires `network.http.referer.XOriginPolicy` set to `0` & `webgl.disabled` set to `false`
 
 wallet.**proton.me** - Requires `javascript.options.wasm` set to `true`
 
