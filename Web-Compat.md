@@ -20,6 +20,8 @@ toji.**github.io** - Requires `dom.webgpu.enabled` set to `true` for core functi
 
 www.**instagram.com** - Requires `network.http.referer.defaultPolicy.trackers` set to `2` for external embeds to display properly *([Ex.](https://www.ndtv.com/entertainment/bharti-singh-and-husband-haarsh-limbachiyaa-announce-pregnancy-see-trending-post-2646359))* - *https://gitlab.com/ironfox-oss/IronFox/-/issues/55*
 
+www.**jerseymikes.com** - Requires permission granted to extract *(randomized)* canvas data for the map to display properly
+
 www.**netflix.com** - Requires DRM for video playback
 
 www.**photopea.com** - Requires permission granted to extract *(randomized)* canvas data
