@@ -135,6 +135,7 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 - Disables Address Bar URL trimming
 - Disables autofill of [form data](https://wiki.mozilla.org/Firefox/Features/Form_Autofill) & [log-in credentials](https://support.mozilla.org/kb/autofill-logins-firefox) by default
 - Disables [automatic installation/enablement of third party extensions in Firefox's `installation` directory](https://support.mozilla.org/kb/deploying-firefox-with-extensions)
+- Disables [Basic authentication over HTTP](https://chromeenterprise.google/policies/#BasicAuthOverHttpEnabled) by default
 - Disables Firefox's [built-in Password Manager](https://support.mozilla.org/kb/manage-your-logins-firefox-password-manager) by default
 - Disables [formless capture of log-in credentials](https://bugzilla.mozilla.org/show_bug.cgi?id=1166947)
 - Disables [GNOME Shell Integration](https://searchfox.org/mozilla-central/source/browser/components/shell/nsGNOMEShellService.cpp)
