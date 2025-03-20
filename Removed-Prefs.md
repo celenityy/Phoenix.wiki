@@ -34,6 +34,7 @@ ___
 "security.protectionspopup.recordEventTelemetry", false
 "services.sync.prefs.sync.browser.tabs.tabmanager.enabled", true
 "services.sync.prefs.sync.browser.newtabpage.activity-stream.sectionOrder", true
+"toolkit.telemetry.pioneer-new-studies-available", false
 "webchannel.allowObject.urlWhitelist", ""
 "widget.non-native-theme.enabled", true
 ```
