@@ -14,7 +14,7 @@ Please report any issues or inaccuracies!
 
 Forks:
 
-* **Result in delayed updates, posing security concerns**
+* **Can result in delayed updates, posing security concerns**
 * **Are usually unnecessary & what they accomplish can generally be accomplished through other means *(ex. configs/policies/user.js files)***
 * **Cause serious harm if simply treated as a hobbyist project** - Remember that your browser is one of the, if not **the**, most security-sensitive components in your life. It **must** be taken seriously!
 
