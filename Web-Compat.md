@@ -58,6 +58,8 @@ The following are **only** problems on Phoenix's **Extended** config.
 
 element.**4d2.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+**agar.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 appleid.**apple.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for certain icons to display *(such as the "X" in the top left corner of the box when adding a payment method)*
 
 beta.maps.**apple.com** - Requires `webgl.disabled` set to `false` for core functionality
