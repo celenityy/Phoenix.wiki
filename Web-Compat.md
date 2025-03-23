@@ -56,51 +56,121 @@ studio.**youtube.com** - Requires permission granted to extract *(randomized)* c
 
 The following are **only** problems on Phoenix's **Extended** config.
 
+element.**4d2.org** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 appleid.**apple.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for certain icons to display *(such as the "X" in the top left corner of the box when adding a payment method)*
 
-auth.**ente.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+beta.maps.**apple.com** - Requires `webgl.disabled` set to `false` for core functionality
 
-beta.maps.**apple.com** - Requires `webgl.disabled` set to `false`
+chat.**archaeo.social** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**arcticfoxes.net** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+**aria.im** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 **beacondb.net** - Requires `webgl.disabled` set to `false` for the map to display
 
+chat.**bark.lgbt** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**bitcoinist.org** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 search.**brave.com** - Requires `javascript.options.wasm` set to `true` for CAPTCHAs, and requires `webgl.disabled` set to `false` for Maps functionality
+
+element.**catgirl.cloud** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**chagai.website** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**chatwave.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 www.**chipotle.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
 
-app.**cinny.in** - Requires `javascript.options.wasm` set to `true`
+app.**cinny.in** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+riot.**club1.fr** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 www.**cnn.com** - Requires `media.autoplay.blocking_policy` set to `0` for video playback - *([Ex.](https://www.cnn.com/2025/03/11/europe/analysis-ukraine-russia-ceasefire-proposal-intl-latam/index.html))* - *https://gitlab.com/ironfox-oss/IronFox/-/issues/57*
+
+talk.**comm.cx** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 www.**coolmathgames.com** - Requires `webgl.disabled` set to `false` for games. Some games may also require `javascript.options.wasm` set to `true` & permission granted to autoplay media
 
 www.**crazygames.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for games. Some games *(Ex. [https://www.crazygames.com/game/tag-2-3-4-players](https://www.crazygames.com/game/tag-2-3-4-players))* may also require `network.http.referer.XOriginPolicy` set to `1` (or `0`)
 
+element.**data.coop** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**debian.social** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+chat.**digitalprivacy.diy** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 **discord.com** - Requires `media.peerconnection.ice.default_address_only`, `media.peerconnection.ice.no_host`, & `media.peerconnection.ice.relay_only` set to **`false`** for calling
 
 track.**doordash.com** - Requires `webgl.disabled` set to `false` for the map to display
 
-app.**element.io** - Requires `javascript.options.wasm` set to `true`
+element.**duesen.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-www.**emulatrix.com** - Requires `webgl.disabled` set to `false`
+app.**element.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-**fandango.com** - Requires `javascript.options.wasm` set to `true` for various functionality *(ex. `Sign-in` & `FanRewards Points`)*
+gnome.**element.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+www.**emulatrix.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
+
+auth.**ente.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**envs.net** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+www.**fandango.com** - Requires `javascript.options.wasm` set to `true` for various functionality *(ex. `Sign-in` & `FanRewards Points`)*
+
+chat.**fedoraproject.org** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**flieger.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+chat.**fox.yt** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**frei.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**freiburg.social** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+chat.**fsfe.org** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**g24.at** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**gemeinsam.jetzt** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+binbashbanana.**github.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+grubbyplaya.**github.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+rb44a.**github.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+toji.**github.io** - Requires `webgl.disabled` set to `false` for core functionality
+
+udbsite.**github.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+vinmannie.**github.io** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
+
+matrix.**glasgow.social** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**gnulinux.club** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 drive.**google.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback
 
-earth.**google.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`
+earth.**google.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
 
 photos.**google.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback
 
-binbashbanana.**github.io** - Requires `javascript.options.wasm` set to `true` 
+element.**grapheneos.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-grubbyplaya.**github.io** - Requires `javascript.options.wasm` set to `true`
+riot.**grin.hu** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-udbsite.**github.io** - Requires `javascript.options.wasm` set to `true`
+amazon-web.**grubhub.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for core functionality
 
-vinmannie.**github.io** - Requires `javascript.options.wasm` set to `true`
+conversation.**hadoly.fr** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-amazon-web.**grubhub.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`)
+element.**hot-chilli.im** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+matrix.**hyteck.de** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**imagisphe.re** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 www.**instagram.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for external embeds to display properly *([Ex.](https://www.ndtv.com/entertainment/bharti-singh-and-husband-haarsh-limbachiyaa-announce-pregnancy-see-trending-post-2646359))* - *https://gitlab.com/ironfox-oss/IronFox/-/issues/55*
 
@@ -108,34 +178,104 @@ www.**ivpn.net** - Requires `network.http.referer.XOriginPolicy` set to `1` (or 
 
 www.**jerseymikes.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment, and requires `webgl.disabled` set to `false` for selecting a store location
 
+webchat.**kde.org** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 **keyoxide.org** - Requires `javascript.options.wasm` set to `true` for verifying certain account proofs - *([ex.](https://keyoxide.org/1bbdc23d1853255d6415d2ec814edf851aab370e))*
+
+element.**kosmikdog.eu** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for account log-in/sign-up
 
-**krunker.io** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false`
+**krunker.io** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
+
+matrix.**libreon.fr** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+chat.**magdeburg.jetzt** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+chat.**mozilla.org** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+**mtrx.nz** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**neat.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+matrix.**nichi.co** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+app.**nitro.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**nope.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+cinny.**norge.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**norge.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+fluffychat.**norge.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+hydrogen.**norge.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 www.**nytimes.com** - Requires adding `{"firstPartyDomain": "nytimes.com", "overrides": "-JSDateTimeUTC"}` to `privacy.fingerprintingProtection.granularOverrides` for **Wordle**
 
+chat.**oblak.be** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 **p-bandai.com** - Requires `javascript.options.wasm` set to `true` for selecting items on the front page
 
-www.**photopea.com** - Requires `javascript.options.wasm` set to `true`
+chat.**pcriot.org** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+cinny.**pendora.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+www.**photopea.com** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 www.**pixiv.net** - Requires `network.http.referer.XOriginPolicy` set to `0` for images to display
 
 www.**pogo.com** - Requires `network.http.referer.XOriginPolicy` set to `0` & `webgl.disabled` set to `false`
 
-wallet.**proton.me** - Requires `javascript.options.wasm` set to `true`
+element.**private.coffee** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+hydrogen.**private.coffee** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+wallet.**proton.me** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+chat.**pub.solar** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 www.**quranbookk.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) *(https://gitlab.com/ironfox-oss/IronFox/-/issues/28)*
 
-**toji.github.io** - Requires `webgl.disabled` set to `false` for core functionality
+**rollenspiel.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+cinny.**rollenspiel.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+chat.**socialnetwork24.com** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+chat.**soziale.cloud** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+chat.**studichat.de** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+web.**synod.im** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+chat.**tchncs.de** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**tedomum.net** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+cinny.**the-apothecary.club** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+schildichat.**the-apothecary.club** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+cinny.**transfem.dev** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+element.**transfem.dev** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 **twitter.com**/**x.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for images to appear in DMs, and requires `media.peerconnection.ice.no_host` & `media.peerconnection.ice.relay_only` set to `false` for speaking in Spaces
 
-element.**unredacted.org** - Requires `javascript.options.wasm` set to `true`
+element.**unredacted.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 reg.**usps.com** - Requires `javascript.options.wasm` set to `true` for account sign-in *(https://gitlab.com/ironfox-oss/IronFox/-/issues/35)*
 
+chat.**utwente.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+**vimm.net** - Requires `javascript.options.wasm` set to `true` for playing games online
+
 app.**watchduty.org** - Requires `webgl.disabled` set to `false` for core functionality
 
+**we2.ee** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 **webglsamples.org** - Requires `webgl.disabled` set to `false` for core functionality
+
+element.**yatrix.org** - Requires `javascript.options.wasm` set to `true` for core functionality
