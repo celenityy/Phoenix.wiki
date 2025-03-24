@@ -140,6 +140,8 @@ element.**gemeinsam.jetzt** - Requires `javascript.options.wasm` set to `true` f
 
 binbashbanana.**github.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+binji.**github.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 grubbyplaya.**github.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 rb44a.**github.io** - Requires `javascript.options.wasm` set to `true` for core functionality
@@ -178,6 +180,8 @@ www.**instagram.com** - Requires `network.http.referer.XOriginPolicy` set to `0`
 
 www.**ivpn.net** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for payment
 
+www.**jamesfmackenzie.com** - Requires `javascript.options.wasm` set to `true` for **[Commander Keen](https://www.jamesfmackenzie.com/chocolatekeen/)**
+
 www.**jerseymikes.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment, and requires `webgl.disabled` set to `false` for selecting a store location
 
 webchat.**kde.org** - Requires `javascript.options.wasm` set to `true` for core functionality
@@ -192,7 +196,11 @@ www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (o
 
 matrix.**libreon.fr** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+web.**libretro.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
+
 chat.**magdeburg.jetzt** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+**mathplayzone.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
 
 chat.**mozilla.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
@@ -272,12 +280,14 @@ reg.**usps.com** - Requires `javascript.options.wasm` set to `true` for account 
 
 chat.**utwente.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-**vimm.net** - Requires `javascript.options.wasm` set to `true` for playing games online
+**vimm.net** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) to download games and load screenshots, and requires `javascript.options.wasm` set to `true` for playing games online
 
 app.**watchduty.org** - Requires `webgl.disabled` set to `false` for core functionality
 
 **we2.ee** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 **webglsamples.org** - Requires `webgl.disabled` set to `false` for core functionality
+
+login.**yahoo.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for core functionality
 
 element.**yatrix.org** - Requires `javascript.options.wasm` set to `true` for core functionality
