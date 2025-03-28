@@ -12,29 +12,29 @@ Privacy Considerations when using Phoenix
 
 ### Search Extensions
 
-Once Phoenix is installed, Firefox might connect to `https://codeberg.org` for installation of our included [search 'extensions'](https://phoenix.celenity.dev/search). For example:
+Once Phoenix is installed, Firefox might connect to `https://gitlab.com` for installation of our included [search 'extensions'](https://phoenix.celenity.dev/search). For example, it might look like:
 
-* `https://codeberg.org/celenity/Phoenix/raw/commit/.../extensions/xpi/search/duckduckgo/duckduckgo-0.0.1.xpi`
+* `https://gitlab.com/celenityy/Phoenix/-/raw/{commit}/extensions/xpi/search/duckduckgo/duckduckgo-{version}.xpi`
 
-These files [are hosted on Codeberg](https://codeberg.org/celenity/Phoenix/src/branch/pages/extensions); with the exception of your IP address, no sensitive or identifying data is shared to Codeberg. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md).
+These files [are hosted on GitLab](https://gitlab.com/celenityy/Phoenix/-/tree/pages/extensions); with the exception of your IP address, no sensitive or identifying data is shared with GitLab. See GitLab's privacy policy [here](https://about.gitlab.com/privacy/).
 
 See more details on Phoenix's included search engines [below](#search).
 
 ### Extension Recommendations
 
-When navigating to the `Recommendations` panel of `about:addons`, Phoenix may connect to `https://phoenix.celenity.dev/extensions/recommendations.json` to update our [list of recommended extension and themes](https://phoenix.celenity.dev/recommended-extensions). This connection is **only** made when navigating to the `Recommendations` panel as described.
+When navigating to the `Recommendations` panel of `about:addons`, Phoenix may connect to `https://gitlab.com/celenityy/Phoenix/-/raw/pages/extensions/recommendations.json` to update our [list of recommended extension and themes](https://phoenix.celenity.dev/recommended-extensions). This connection is **only** made when navigating to the `Recommendations` panel as described.
 
-`recommendations.json` [is hosted on Codeberg](https://codeberg.org/celenity/Phoenix/src/branch/pages/extensions/recommendations.json); with the exception of your IP address, no sensitive or identifying data is shared to Codeberg. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md).
+`recommendations.json` [is hosted on GitLab](https://gitlab.com/celenityy/Phoenix/-/raw/pages/extensions/recommendations.json); with the exception of your IP address, no sensitive or identifying data is shared with GitLab. See GitLab's privacy policy [here](https://about.gitlab.com/privacy/).
 
 This functionality can be disabled by setting the value of **`extensions.getAddons.showPane`** to **`false`** in your `about:config`.
 
 ### uBlock Origin Assets
 
-With Phoenix installed, uBlock Origin may connect to `https://codeberg.org/celenity/Phoenix/raw/branch/pages/uBlock/assets.json` for updates to [our configuration](https://phoenix.celenity.dev/recommended-extensions). This configuration is primarily used for enabling and disabling filterlists in uBlock Origin by default, and for adding non-standard filterlists to uBlock Origin.
+With Phoenix installed, uBlock Origin may connect to `https://gitlab.com/celenityy/Phoenix/-/raw/pages/uBlock/assets.json` for updates to [our configuration](https://phoenix.celenity.dev/content-blocking). This configuration is primarily used for enabling and disabling filterlists in uBlock Origin by default, and for adding non-standard filterlists to uBlock Origin.
 
-uBlock Origin may also connect to `https://codeberg.org/celenity/Phoenix/raw/branch/pages/uBlock/badlists.txt` - which contains a blocklist of filterlists known to cause issues with uBlock Origin, overly generic whitelisting, and whitelists that some invasive services co-erce users to enable.
+uBlock Origin may also connect to `https://gitlab.com/celenityy/Phoenix/-/raw/pages/uBlock/badlists.txt` - which contains a blocklist of filterlists known to cause issues with uBlock Origin, overly generic whitelisting, and whitelists that some invasive services co-erce users to enable.
 
-`assets.json` and `badlists.txt` [are hosted on Codeberg](https://codeberg.org/celenity/Phoenix/src/branch/pages/uBlock); with the exception of your IP address, no sensitive or identifying data is shared to Codeberg. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md).
+`assets.json` and `badlists.txt` [are hosted on GitLab](https://gitlab.com/celenityy/Phoenix/-/tree/pages/uBlock); with the exception of your IP address, no sensitive or identifying data is shared with GitLab. See GitLab's privacy policy [here](https://about.gitlab.com/privacy/).
 
 See more details on other connections uBlock Origin might make [below](#ublock-origin).
 
@@ -120,7 +120,7 @@ Phoenix takes a different approach:
 
 **We completely disable Microsoft Location Services & Google Location Services functionality**.
 
-Geolocation for Windows & Linux users is currently provided by [BeaconDB](https://beacondb.net/). BeaconDB is a privacy-focused free & open location service, created as the spiritual successor to [Mozilla Location Services](https://wikipedia.org/wiki/Mozilla_Location_Service). It should be noted that this support (as well as BeaconDB itself) is **experimental**. Additionally, as BeaconDB is a new service, it may not have coverage for your area. While this is not ideal, we don't have many options unfortunately due to the closure of MLS. I'm not comfortable exposing the location or any sensitive data about my users to Google or Microsoft... so BeaconDB is better than no support at all. Feel free to submit your own data to improve it! See BeaconDB's privacy policy [here](https://beacondb.net/privacy/). Data sent may include nearby access points, cell towers, & the srength of those signals.
+Geolocation for Windows and GNU/Linux users is currently provided by [BeaconDB](https://beacondb.net/). BeaconDB is a privacy-focused free & open location service, created as the spiritual successor to [Mozilla Location Services](https://wikipedia.org/wiki/Mozilla_Location_Service). It should be noted that this support (as well as BeaconDB itself) is **experimental**. Additionally, as BeaconDB is a new service, it may not have coverage for your area. While this is not ideal, we don't have many options unfortunately due to the closure of MLS. I'm not comfortable exposing the location or any sensitive data about my users to Google or Microsoft... so BeaconDB is better than no support at all. Feel free to submit your own data to improve it! See BeaconDB's privacy policy [here](https://beacondb.net/privacy/). Data sent may include nearby access points, cell towers, & the srength of those signals.
 
 On macOS, by default, if enabled on the system, we use Apple's Location Services for geolocation, with BeaconDB acting as a fallback if Apple's services are unavailable. This provides macOS users with a more reliable & accurate geolocation service, but without compromising their privacy to ex. Google or Microsoft. See Apple's privacy policy [here](https://www.apple.com/legal/privacy/data/en/location-services/) to learn more about what data is shared & how this data is processed. You can also check out [Apple's Whitepaper](https://www.apple.com/privacy/docs/Location_Services_White_Paper_Nov_2019.pdf) for more details on how their Location Services are designed.
 
@@ -130,7 +130,6 @@ Out of the box, Phoenix includes the [uBlock Origin](https://github.com/gorhill/
 
 * AdGuard - [Privacy Policy](https://adguard.com/privacy.html)
 * Cloudflare - [Privacy Policy](https://www.cloudflare.com/privacypolicy/)
-* Codeberg - [Privacy Policy](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md)
 * [Fanboy](https://fanboy.co.nz)
 * GitHub - [Privacy Policy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)
 * GitLab - [Privacy Policy](https://about.gitlab.com/privacy/)
@@ -141,16 +140,16 @@ Out of the box, Phoenix includes the [uBlock Origin](https://github.com/gorhill/
 
 **No sensitive information is sent to any of these providers besides your IP address!**
 
-Note that all of this applies to any standard installation of uBlock Origin *(besides Codeberg)*.
+Note that all of this also applies to any standard installation of uBlock Origin.
 
 ### Misc.
 
-Phoenix currently receives updates via your operating system's package manager. On macOS, this is via [our own Homebrew Tap Repository](https://codeberg.org/celenity/tap). On Arch Linux, this is via the [AUR](https://aur.archlinux.org/packages/phoenix-arch). On Debian/Ubuntu & derivatives, this is via [our OBS repository](https://build.opensuse.org/project/show/home:celenity). On Fedora Linux, this is done via [our COPR repository](https://copr.fedorainfracloud.org/coprs/celenity/copr).
+Phoenix currently receives updates via your operating system's package manager. On macOS, this is via [our own Homebrew Tap Repository](https://gitlab.com/celenityy/tap). On Arch Linux, this is via the [AUR](https://aur.archlinux.org/packages/phoenix-arch). On Debian/Ubuntu & derivatives, this is via [our OBS repository](https://build.opensuse.org/project/show/home:celenity). On Fedora Linux, this is done via [our COPR repository](https://copr.fedorainfracloud.org/coprs/celenity/copr).
 
-No sensitive data is shared with Codeberg, Arch Linux, makedeb, or the Fedora Project besides your IP address. See Codeberg's privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md), Arch's [here](https://terms.archlinux.org/docs/privacy-policy/), & Fedora's [here](https://docs.fedoraproject.org/en-US/legal/privacy/).
+No sensitive data is shared with GitLab, Arch Linux, makedeb, or the Fedora Project besides your IP address. See GitLab's privacy policy [here](https://about.gitlab.com/privacy/), Arch Linux's privacy policy [here](https://terms.archlinux.org/docs/privacy-policy/), and Fedora's privacy policy [here](https://docs.fedoraproject.org/en-US/legal/privacy/).
 
 To disable this functionality, you may install Phoenix [manually](https://phoenix.celenity.dev/#manual-mode-not-recommended).
 
 #### OCSP Checks
 
-Phoenix may additionally connect to various 3rd party OCSP servers for revocation checks when a domain doesn't support CRLite and doesn't enable stapling. No sensitive information is shared in these cases besides your IP address. This is similar behavior to Standard Firefox *(though connections are made even less in our case due to our use of CRLite)*, and can be disabled via the `Security` section in `about:preferences#privacy`, **though disabling this is NOT recommended**.
+Phoenix may additionally connect to various 3rd party OCSP servers for revocation checks when a domain doesn't support CRLite and doesn't enable stapling. No sensitive information is shared in these cases besides your IP address. This is similar behavior to Standard Firefox *(though connections are made even less in our case due to our use of CRLite)*, and can be disabled from the `Security` section in `about:preferences#privacy`, **though disabling this is NOT recommended**.

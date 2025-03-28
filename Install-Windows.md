@@ -4,22 +4,22 @@ While Phoenix isn't yet *officially* supported on Windows, you *can* do a manual
 
 ___
 
-**1**. Download `phoenix.cfg` from [here](https://codeberg.org/celenity/Phoenix/raw/branch/pages/configs/phoenix.cfg). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
+**1**. Download `phoenix.cfg` from [here](https://gitlab.com/celenityy/Phoenix/-/raw/pages/configs/phoenix.cfg). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
 
 ```sh
-wget https://codeberg.org/celenity/Phoenix/raw/branch/pages/configs/phoenix.cfg
+wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/configs/phoenix.cfg
 ```
 
-**2**. Download `phoenix.js` from [here](https://codeberg.org/celenity/Phoenix/raw/branch/pages/windows/phoenix.js). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
+**2**. Download `phoenix.js` from [here](https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/phoenix.js). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
 
 ```sh
-wget https://codeberg.org/celenity/Phoenix/raw/branch/pages/windows/phoenix.js
+wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/phoenix.js
 ```
 
-**3**. Download `policies.json` from [here](https://codeberg.org/celenity/Phoenix/raw/branch/pages/policies.json). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
+**3**. Download `policies.json` from [here](https://gitlab.com/celenityy/Phoenix/-/raw/pages/policies.json). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
 
 ```sh
-wget https://codeberg.org/celenity/Phoenix/raw/branch/pages/policies.json
+wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/policies.json
 ```
 
 **4**. Locate your Firefox installation directory. For most Windows users, your installation directory should be located at `C:\Program Files\Mozilla Firefox`, but that might not *always* be the case. An easy way to find it is by navigating to `about:support` in Firefox & checking the directory next to `Application Binary`. For example, I see `C:\Program Files\Mozilla Firefox\firefox.exe` next to `Application Binary`, so this confirms that my installation directory is indeed `C:\Program Files\Mozilla Firefox`.
@@ -60,12 +60,12 @@ Congratulations, you're done. Enjoy Phoenix, and be sure to keep up with updates
 
 If you would like to use Phoenix **Extended**, or one of our **specialized configs**, you'll need to follow these steps.
 
-**1**. Download the `.cfg` file of your choice from [here](https://codeberg.org/celenity/Phoenix/src/branch/pages/configs). For this example, we'll use `youtube.cfg`. **Simply replace mentions of `youtube.cfg` below with the configuration you would like to use.** For Phoenix **Extended**, use **`hardened.cfg`**.
+**1**. Download the `.cfg` file of your choice from [here](https://gitlab.com/celenityy/Phoenix/-/tree/pages/configs). For this example, we'll use `youtube.cfg`. **Simply replace mentions of `youtube.cfg` below with the configuration you would like to use.** For Phoenix **Extended**, use **`hardened.cfg`**.
 
 You can right click and select `Save page as` from your browser on the `.cfg` file, or you can run the following command in the **Windows Terminal**:
 
 ```sh
-wget https://codeberg.org/celenity/Phoenix/raw/branch/pages/configs/youtube.cfg
+wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/configs/youtube.cfg
 ```
 
 **2**. Store the `.cfg` file you just downloaded somewhere safe that you can remember. For this example, we'll keep it simple and say I chose to save `youtube.cfg` at `~/youtube.cfg`. **Replace mentions of `~/youtube.cfg` below with the actual location of your file.**
@@ -76,12 +76,12 @@ You can either drag and drop the file manually, or run the command below:
 cp youtube.cfg ~/youtube.cfg
 ```
 
-**3**. Download the `user.js` file located [here](https://codeberg.org/celenity/Phoenix/raw/branch/pages/user.js).
+**3**. Download the `user.js` file located [here](https://gitlab.com/celenityy/Phoenix/-/raw/pages/user.js).
 
 You can right click and select `Save page as` from your browser on the `user.js` file, or you can run the following command in your terminal:
 
 ```sh
-wget https://codeberg.org/celenity/Phoenix/raw/branch/pages/user.js
+wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/user.js
 ```
 
 **4**. Edit the `user.js` file you just downloaded, and replace **file://`put_your_cfg_file_location_here`** with the location of your `.cfg` file from Step 2.
