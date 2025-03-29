@@ -44,4 +44,5 @@ ___
 ```sh
 "privacy.antitracking.enableWebcompat", false
 "privacy.resistFingerprinting", true
+"webgl.disabled", true
 ```
