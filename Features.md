@@ -101,6 +101,7 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 - CSS [`prefers-color-scheme`](https://developer.mozilla.org/docs/Web/CSS/@media/prefers-color-scheme) is not spoofed, meaning users can enable Dark mode if desired *(`-CSSPrefersColorScheme`)*
 - Display of content over 60FPS is permitted *(`-FrameRate`)*
 - The timezone is not spoofed to `UTC-0` by default *(`-JSDateTimeUTC`)*
+- The locale reported by the [Internationalization API](https://hacks.mozilla.org/2014/12/introducing-the-javascript-internationalization-api/) is not spoofed to `en-US` by default *(`-JSLocale`)*
 
 **Additionally**, Phoenix:
 
