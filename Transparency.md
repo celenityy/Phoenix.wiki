@@ -97,11 +97,12 @@ Quad9 was chosen as our default resolver due to their strict privacy policy, str
 
 Additionally, **Quad9 provides real-time protection against malicious domains.** This provides our users with enhanced protection & online safety.
 
-We additionally include the following carefully chosen DNS providers as built-in options to choose from:
+**In addition to Quad9**, we also include the following carefully considered DNS providers as built-in options to choose from:
 
+* **AdGuard** - [Privacy Policy](https://adguard.com/privacy.html)
+* **Cloudflare** - [`Unfiltered` privacy policy](https://developers.cloudflare.com/1.1.1.1/privacy/cloudflare-resolver-firefox/), [`Malware Protection` & `Adult Content/Malware Protection` privacy policy](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/)
 * **DNS0** - [Privacy Policy](https://www.dns0.eu/privacy)
 * **Mullvad** - [Privacy Policy](https://mullvad.net/help/privacy-policy)
-* **AdGuard** - [Privacy Policy](https://adguard.com/privacy.html)
 * **Wikimedia** - [Privacy Policy](https://meta.wikimedia.org/wiki/Wikimedia_DNS#Privacy_policy)
 
 You can disable this functionality or change providers via the `DNS over HTTPS` section found at `about:preferences#privacy`.
