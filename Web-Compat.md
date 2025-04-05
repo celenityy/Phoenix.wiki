@@ -60,7 +60,7 @@ element.**4d2.org** - Requires `javascript.options.wasm` set to `true` for core 
 
 **agar.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-appleid.**apple.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for certain icons to display *(such as the "X" in the top left corner of the box when adding a payment method)*
+appleid.**apple.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for certain icons to display *(such as the "X" in the top left corner of the box when adding a payment method)*
 
 beta.maps.**apple.com** - Requires `webgl.disabled` set to `false` for core functionality
 
@@ -69,6 +69,8 @@ chat.**archaeo.social** - Requires `javascript.options.wasm` set to `true` for c
 element.**arcticfoxes.net** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 **aria.im** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+**batcave.biz** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for core functionality *(https://codeberg.org/celenity/Phoenix/issues/90)*
 
 **beacondb.net** - Requires `webgl.disabled` set to `false` for the map to display
 
@@ -96,7 +98,7 @@ talk.**comm.cx** - Requires `javascript.options.wasm` set to `true` for core fun
 
 www.**coolmathgames.com** - Requires `webgl.disabled` set to `false` for games. Some games may also require `javascript.options.wasm` set to `true` & permission granted to autoplay media
 
-www.**crazygames.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for games. Some games *(Ex. [https://www.crazygames.com/game/tag-2-3-4-players](https://www.crazygames.com/game/tag-2-3-4-players))* may also require `network.http.referer.XOriginPolicy` set to `1` (or `0`)
+www.**crazygames.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for games. Some games *(Ex. [https://www.crazygames.com/game/tag-2-3-4-players](https://www.crazygames.com/game/tag-2-3-4-players))* may also require `network.http.referer.XOriginPolicy` set to `1` *(or `0`)*
 
 element.**data.coop** - Requires `javascript.options.wasm` set to `true` for core functionality
 
@@ -166,7 +168,7 @@ element.**grapheneos.org** - Requires `javascript.options.wasm` set to `true` fo
 
 riot.**grin.hu** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-amazon-web.**grubhub.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for core functionality
+amazon-web.**grubhub.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for core functionality
 
 conversation.**hadoly.fr** - Requires `javascript.options.wasm` set to `true` for core functionality
 
@@ -178,7 +180,7 @@ element.**imagisphe.re** - Requires `javascript.options.wasm` set to `true` for 
 
 www.**instagram.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for external embeds to display properly *([Ex.](https://www.ndtv.com/entertainment/bharti-singh-and-husband-haarsh-limbachiyaa-announce-pregnancy-see-trending-post-2646359))* - *https://gitlab.com/ironfox-oss/IronFox/-/issues/55*
 
-www.**ivpn.net** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for payment
+www.**ivpn.net** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for payment
 
 www.**jamesfmackenzie.com** - Requires `javascript.options.wasm` set to `true` for **[Commander Keen](https://www.jamesfmackenzie.com/chocolatekeen/)**
 
@@ -190,7 +192,7 @@ webchat.**kde.org** - Requires `javascript.options.wasm` set to `true` for core 
 
 element.**kosmikdog.eu** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for account log-in/sign-up
+www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for account log-in/sign-up
 
 **krunker.io** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
 
@@ -246,7 +248,7 @@ wallet.**proton.me** - Requires `javascript.options.wasm` set to `true` for core
 
 chat.**pub.solar** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-www.**quranbookk.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) *(https://gitlab.com/ironfox-oss/IronFox/-/issues/28)*
+www.**quranbookk.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* *(https://gitlab.com/ironfox-oss/IronFox/-/issues/28)*
 
 **rollenspiel.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
 
@@ -272,7 +274,7 @@ cinny.**transfem.dev** - Requires `javascript.options.wasm` set to `true` for co
 
 element.**transfem.dev** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-**twitter.com**/**x.com** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) for images to appear in DMs, and requires `media.peerconnection.ice.no_host` & `media.peerconnection.ice.relay_only` set to `false` for speaking in Spaces
+**twitter.com**/**x.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for images to appear in DMs, and requires `media.peerconnection.ice.no_host` & `media.peerconnection.ice.relay_only` set to `false` for speaking in Spaces
 
 element.**unredacted.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
@@ -280,7 +282,7 @@ reg.**usps.com** - Requires `javascript.options.wasm` set to `true` for account 
 
 chat.**utwente.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-**vimm.net** - Requires `network.http.referer.XOriginPolicy` set to `1` (or `0`) to download games and load screenshots, and requires `javascript.options.wasm` set to `true` for playing games online
+**vimm.net** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* to download games and load screenshots, and requires `javascript.options.wasm` set to `true` for playing games online
 
 app.**watchduty.org** - Requires `webgl.disabled` set to `false` for core functionality
 
