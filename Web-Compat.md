@@ -90,6 +90,8 @@ www.**chipotle.com** - Requires `network.http.referer.XOriginPolicy` set to `0` 
 
 app.**cinny.in** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+**cloutgist.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for URL shortening *(https://codeberg.org/celenity/Phoenix/issues/91)*
+
 riot.**club1.fr** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 www.**cnn.com** - Requires `media.autoplay.blocking_policy` set to `0` for video playback - *([Ex.](https://www.cnn.com/2025/03/11/europe/analysis-ukraine-russia-ceasefire-proposal-intl-latam/index.html))* - *https://gitlab.com/ironfox-oss/IronFox/-/issues/57*
