@@ -86,6 +86,8 @@ element.**chagai.website** - Requires `javascript.options.wasm` set to `true` fo
 
 element.**chatwave.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+www.**chess.com** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 www.**chipotle.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
 
 app.**cinny.in** - Requires `javascript.options.wasm` set to `true` for core functionality
