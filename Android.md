@@ -14,10 +14,6 @@ Phoenix for Android **additionally**:
 
 - Enables [dynamic rounding of content dimensions](https://bugzilla.mozilla.org/show_bug.cgi?id=1407366) **regardless of configuration**
 
-## Security
-
-- Phoenix for Android does *not* disable the JIT-hybrid Baseline Interpreter *(javascript.options.blinterp)* due to [severe performance issues experienced by some users](https://gitlab.com/ironfox-oss/IronFox/-/issues/18). **Note that JIT is still disabled on [various other levels](https://firefox-source-docs.mozilla.org/js/index.html#javascript-jits).** Users with higher-end devices are recommended to disable this setting if possible to match Phoenix on desktop.
-
 ## Enhancements
 
 * Phoenix for Android includes its own set of granular overrides to unbreak websites with [FPP](https://support.mozilla.org/kb/firefox-protection-against-fingerprinting#w_suspected-fingerprinters) *(via `privacy.fingerprintingProtection.granularOverrides`)* by default.
