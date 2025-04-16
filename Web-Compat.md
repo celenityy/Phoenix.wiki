@@ -208,6 +208,8 @@ chat.**magdeburg.jetzt** - Requires `javascript.options.wasm` set to `true` for 
 
 **mathplayzone.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
 
+**moviezapiya.fun** - Requires `javascript.options.wasm` set to `true` for core functionality - *https://codeberg.org/celenity/Phoenix/issues/95*
+
 chat.**mozilla.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 **mtrx.nz** - Requires `javascript.options.wasm` set to `true` for core functionality
