@@ -24,6 +24,7 @@ ___
 "dom.push.connection.enabled", false
 "dom.push.serverURL", ""
 "dom.push.userAgentID", ""
+"geo.wifi.scan", false
 "hangmonitor.timeout", 0
 "intl.accept_languages", "en-US, en"
 "intl.locale.requested", "en-US"
