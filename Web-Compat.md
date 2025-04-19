@@ -46,8 +46,6 @@ www.**pornhub.com** - Requires permission granted to extract *(randomized)* canv
 
 **viliusle.github.io** - Requires permission granted to extract *(randomized)* canvas data for extracting/saving projects *(https://codeberg.org/celenity/Phoenix/issues/68)*
 
-www.**perplexity.ai** - Requires `beacon.enabled` set to `true` for core functionality *(https://gitlab.com/ironfox-oss/IronFox/-/issues/43)*
-
 app.**watchduty.org** - Requires permission granted to extract *(randomized)* canvas data for certain display issues
 
 **webgpu.github.io** - Requires `dom.webgpu.enabled` set to `true` for core functionality
@@ -64,8 +62,6 @@ element.**4d2.org** - Requires `javascript.options.wasm` set to `true` for core 
 
 appleid.**apple.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for certain icons to display *(such as the "X" in the top left corner of the box when adding a payment method)*
 
-beta.maps.**apple.com** - Requires `webgl.disabled` set to `false` for core functionality
-
 chat.**archaeo.social** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 element.**arcticfoxes.net** - Requires `javascript.options.wasm` set to `true` for core functionality
@@ -74,13 +70,11 @@ element.**arcticfoxes.net** - Requires `javascript.options.wasm` set to `true` f
 
 **batcave.biz** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for core functionality *(https://codeberg.org/celenity/Phoenix/issues/90)*
 
-**beacondb.net** - Requires `webgl.disabled` set to `false` for the map to display
-
 chat.**bark.lgbt** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 element.**bitcoinist.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-search.**brave.com** - Requires `javascript.options.wasm` set to `true` for CAPTCHAs, and requires `webgl.disabled` set to `false` for Maps functionality
+search.**brave.com** - Requires `javascript.options.wasm` set to `true` for CAPTCHAs
 
 element.**catgirl.cloud** - Requires `javascript.options.wasm` set to `true` for core functionality
 
@@ -102,9 +96,9 @@ www.**cnn.com** - Requires `media.autoplay.blocking_policy` set to `0` for video
 
 talk.**comm.cx** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-www.**coolmathgames.com** - Requires `webgl.disabled` set to `false` for games. Some games may also require `javascript.options.wasm` set to `true` & permission granted to autoplay media
+www.**coolmathgames.com** - Certain games require `javascript.options.wasm` set to `true` & permission granted to autoplay media
 
-www.**crazygames.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for games. Some games *(Ex. [https://www.crazygames.com/game/tag-2-3-4-players](https://www.crazygames.com/game/tag-2-3-4-players))* may also require `network.http.referer.XOriginPolicy` set to `1` *(or `0`)*
+www.**crazygames.com** - Requires `javascript.options.wasm` set to `true` for games. Some games *(Ex. [https://www.crazygames.com/game/tag-2-3-4-players](https://www.crazygames.com/game/tag-2-3-4-players))* may also require `network.http.referer.XOriginPolicy` set to `1` *(or `0`)*
 
 element.**data.coop** - Requires `javascript.options.wasm` set to `true` for core functionality
 
@@ -114,15 +108,13 @@ chat.**digitalprivacy.diy** - Requires `javascript.options.wasm` set to `true` f
 
 **discord.com** - Requires `media.peerconnection.ice.default_address_only`, `media.peerconnection.ice.no_host`, & `media.peerconnection.ice.relay_only` set to **`false`** for calling
 
-track.**doordash.com** - Requires `webgl.disabled` set to `false` for the map to display
-
 element.**duesen.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 app.**element.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 gnome.**element.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-www.**emulatrix.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
+www.**emulatrix.com** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 auth.**ente.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
@@ -154,11 +146,9 @@ grubbyplaya.**github.io** - Requires `javascript.options.wasm` set to `true` for
 
 rb44a.**github.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-toji.**github.io** - Requires `webgl.disabled` set to `false` for core functionality
-
 udbsite.**github.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-vinmannie.**github.io** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
+vinmannie.**github.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 matrix.**glasgow.social** - Requires `javascript.options.wasm` set to `true` for core functionality
 
@@ -166,7 +156,7 @@ element.**gnulinux.club** - Requires `javascript.options.wasm` set to `true` for
 
 drive.**google.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback
 
-earth.**google.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
+earth.**google.com** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 photos.**google.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback
 
@@ -190,7 +180,7 @@ www.**ivpn.net** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or
 
 www.**jamesfmackenzie.com** - Requires `javascript.options.wasm` set to `true` for **[Commander Keen](https://www.jamesfmackenzie.com/chocolatekeen/)**
 
-www.**jerseymikes.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment, and requires `webgl.disabled` set to `false` for selecting a store location
+www.**jerseymikes.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
 
 webchat.**kde.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
@@ -200,15 +190,15 @@ element.**kosmikdog.eu** - Requires `javascript.options.wasm` set to `true` for 
 
 www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for account log-in/sign-up
 
-**krunker.io** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
+**krunker.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 matrix.**libreon.fr** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-web.**libretro.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
+web.**libretro.com** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 chat.**magdeburg.jetzt** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-**mathplayzone.com** - Requires `javascript.options.wasm` set to `true` & `webgl.disabled` set to `false` for core functionality
+**mathplayzone.com** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 **moviezapiya.fun** - Requires `javascript.options.wasm` set to `true` for core functionality - *https://codeberg.org/celenity/Phoenix/issues/95*
 
@@ -246,7 +236,7 @@ www.**photopea.com** - Requires `javascript.options.wasm` set to `true` for core
 
 www.**pixiv.net** - Requires `network.http.referer.XOriginPolicy` set to `0` for images to display
 
-www.**pogo.com** - Requires `network.http.referer.XOriginPolicy` set to `0` & `webgl.disabled` set to `false`
+www.**pogo.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for games
 
 element.**private.coffee** - Requires `javascript.options.wasm` set to `true` for core functionality
 
@@ -292,11 +282,7 @@ chat.**utwente.io** - Requires `javascript.options.wasm` set to `true` for core 
 
 **vimm.net** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* to download games and load screenshots, and requires `javascript.options.wasm` set to `true` for playing games online
 
-app.**watchduty.org** - Requires `webgl.disabled` set to `false` for core functionality
-
 **we2.ee** - Requires `javascript.options.wasm` set to `true` for core functionality
-
-**webglsamples.org** - Requires `webgl.disabled` set to `false` for core functionality
 
 login.**yahoo.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for core functionality
 
