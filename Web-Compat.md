@@ -110,6 +110,8 @@ chat.**digitalprivacy.diy** - Requires `javascript.options.wasm` set to `true` f
 
 element.**duesen.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+www.**duolingo.com** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 app.**element.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 gnome.**element.io** - Requires `javascript.options.wasm` set to `true` for core functionality
@@ -281,6 +283,8 @@ reg.**usps.com** - Requires `javascript.options.wasm` set to `true` for account 
 chat.**utwente.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 **vimm.net** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* to download games and load screenshots, and requires `javascript.options.wasm` set to `true` for playing games online
+
+**vizzy.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 **we2.ee** - Requires `javascript.options.wasm` set to `true` for core functionality
 
