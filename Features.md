@@ -196,7 +196,7 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 
 - Adds a curated list of [recommended extensions](https://phoenix.celenity.dev/recommended-extensions) under the `Recommendations` tab in `about:addons`
 - Adds support for syncing more preferences with [Firefox Sync](https://www.mozilla.org/firefox/features/sync/) *(if enabled)*
-- Adds [various privacy-respecting search engines](https://phoenix.celenity.dev/search) - `DuckDuckGo HTML`, `DuckDuckGo Lite`, `Ecosia`, `Mojeek`, `Qwant`, `Qwant Junior`, `Startpage`, and `Swisscows`
+- Adds [various privacy-respecting search engines](https://phoenix.celenity.dev/search) - `DuckDuckGo HTML`, `DuckDuckGo Lite`, `Mojeek`, `Mullvad Leta`, and `Startpage`
 - Allows configuring settings related to [AI](https://support.mozilla.org/kb/ai-chatbot#w_learn-about-chatbot-providers) in [Firefox Labs](https://support.mozilla.org/kb/firefox-labs-explore-experimental-features-firefox) *(`about:preferences#experimental`)*
 - Allows `LocalCDN` *(if installed)* to run on [quarantined domains](https://support.mozilla.org/kb/quarantined-domains) by default
 - Allows `Mullvad Browser Extension` *(if installed)* to run on [quarantined domains](https://support.mozilla.org/kb/quarantined-domains) by default

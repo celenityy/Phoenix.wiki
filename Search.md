@@ -13,7 +13,6 @@ DuckDuckGo was chosen due to its strong focus on privacy, high quality results, 
 * [Mojeek](https://www.mojeek.com/)
 * [Mullvad Leta](https://leta.mullvad.net/)
 * [Startpage](https://www.startpage.com/)
-* [Swisscows](https://swisscows.com/)
 
 Phoenix also gives you the option to use no search engine at all!
 

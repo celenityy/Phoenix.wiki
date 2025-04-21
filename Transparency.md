@@ -71,7 +71,6 @@ See DuckDuckGo's privacy policy [here](https://duckduckgo.com/privacy) for infor
 * Mojeek - [Privacy Policy](https://www.mojeek.com/about/privacy/)
 * Mullvad Leta - [Privacy Policy](https://mullvad.net/help/privacy-policy)
 * Startpage - [Privacy Policy](https://www.startpage.com/en/privacy-policy/)
-* Swisscows - [Privacy Policy](https://swisscows.com/privacy)
 
 Phoenix even gives you the option to use no search engine at all!
 
