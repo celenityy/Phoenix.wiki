@@ -14,6 +14,8 @@ ___
 
 www.**amazon.com** *(Prime Video)* - Requires DRM for video playback
 
+**anicrush.to** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides` and granting `megacloud.blog` permission to extract *(randomized)* canvas data for video playback
+
 **aniwatchtv.to** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides` and granting `megacloud.blog` permission to extract *(randomized)* canvas data for video playback
 
 **arc018.to** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides` and granting `megacloud.store` permission to extract *(randomized)* canvas data for video playback
@@ -63,6 +65,8 @@ The following are **only** problems on Phoenix's **Extended** config.
 element.**4d2.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 **agar.io** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+**anicrush.to** - Requires `javascript.options.wasm` set to `true` & `network.http.referer.XOriginPolicy` set to `0` for video playback
 
 **aniwatchtv.to** - Requires `javascript.options.wasm` set to `true` & `network.http.referer.XOriginPolicy` set to `0` for video playback
 
