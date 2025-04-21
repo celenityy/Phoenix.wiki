@@ -14,6 +14,8 @@ ___
 
 www.**amazon.com** *(Prime Video)* - Requires DRM for video playback
 
+**aniwatchtv.to** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides` and granting `megacloud.blog` permission to extract *(randomized)* canvas data for video playback
+
 **arc018.to** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides` and granting `megacloud.store` permission to extract *(randomized)* canvas data for video playback
 
 search.**brave.com** - Requires permission granted to extract *(randomized)* canvas data for Maps functionality
@@ -27,6 +29,8 @@ www.**coolmathgames.com** - Some games may require permission granted to extract
 toji.**github.io** - Requires `dom.webgpu.enabled` set to `true` for core functionality
 
 **gitlab.com** - Requires permission granted to extract *(randomized)* canvas data to add a public avatar
+
+**hianimez.to** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides` and granting `megacloud.blog` permission to extract *(randomized)* canvas data for video playback
 
 www.**instagram.com** - Requires `network.http.referer.defaultPolicy.trackers` set to `2` for external embeds to display properly *([Ex.](https://www.ndtv.com/entertainment/bharti-singh-and-husband-haarsh-limbachiyaa-announce-pregnancy-see-trending-post-2646359))* - *https://gitlab.com/ironfox-oss/IronFox/-/issues/55*
 
@@ -60,7 +64,11 @@ element.**4d2.org** - Requires `javascript.options.wasm` set to `true` for core 
 
 **agar.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+**aniwatchtv.to** - Requires `javascript.options.wasm` set to `true` & `network.http.referer.XOriginPolicy` set to `0` for video playback
+
 appleid.**apple.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for certain icons to display *(such as the "X" in the top left corner of the box when adding a payment method)*
+
+**arc018.to** - Requires `javascript.options.wasm` set to `true` & `network.http.referer.XOriginPolicy` set to `0` for video playback
 
 chat.**archaeo.social** - Requires `javascript.options.wasm` set to `true` for core functionality
 
@@ -170,6 +178,8 @@ amazon-web.**grubhub.com** - Requires `network.http.referer.XOriginPolicy` set t
 
 conversation.**hadoly.fr** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+**hianimez.to** - Requires `javascript.options.wasm` set to `true` & `network.http.referer.XOriginPolicy` set to `0` for video playback
+
 element.**hot-chilli.im** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 matrix.**hyteck.de** - Requires `javascript.options.wasm` set to `true` for core functionality
@@ -275,6 +285,8 @@ cinny.**transfem.dev** - Requires `javascript.options.wasm` set to `true` for co
 element.**transfem.dev** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 **twitter.com**/**x.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for images to appear in DMs, and requires `media.peerconnection.ice.no_host` & `media.peerconnection.ice.relay_only` set to `false` for speaking in Spaces
+
+**uflix.cc** - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback
 
 element.**unredacted.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
