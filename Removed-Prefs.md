@@ -43,6 +43,7 @@ ___
 ## Extended
 
 ```sh
+"media.autoplay.blocking_policy", 2
 "privacy.antitracking.enableWebcompat", false
 "privacy.resistFingerprinting", true
 "webgl.disabled", true
