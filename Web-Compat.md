@@ -48,6 +48,8 @@ www.**pogo.com** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` 
 
 www.**pornhub.com** - Requires permission granted to extract *(randomized)* canvas data for thumbnail seeking
 
+**threejs.org** - Requires `dom.webgpu.enabled` set to `true` for core functionality
+
 **twitter.com**/**x.com** - Requires permission granted to extract *(randomized)* canvas data to add a profile picture
 
 **viliusle.github.io** - Requires permission granted to extract *(randomized)* canvas data for extracting/saving projects *(https://codeberg.org/celenity/Phoenix/issues/68)*
