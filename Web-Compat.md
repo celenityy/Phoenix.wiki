@@ -266,6 +266,8 @@ www.**pixiv.net** - Requires `network.http.referer.XOriginPolicy` set to `0` for
 
 www.**pogo.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for games
 
+**poki.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for games - *([ex.](https://poki.com/en/g/subway-surfers))*
+
 element.**private.coffee** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 hydrogen.**private.coffee** - Requires `javascript.options.wasm` set to `true` for core functionality
