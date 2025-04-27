@@ -266,7 +266,7 @@ www.**pixiv.net** - Requires `network.http.referer.XOriginPolicy` set to `0` for
 
 www.**pogo.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for games
 
-**poki.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for games - *([ex.](https://poki.com/en/g/subway-surfers))*
+**poki.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for games - *([ex.](https://poki.com/en/g/subway-surfers))* + some games may also require setting `javascript.options.wasm` to `true` - *([ex.](https://poki.com/en/g/red-ball-4))*
 
 element.**private.coffee** - Requires `javascript.options.wasm` set to `true` for core functionality
 
