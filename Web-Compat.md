@@ -298,6 +298,8 @@ element.**unredacted.org** - Requires `javascript.options.wasm` set to `true` fo
 
 reg.**usps.com** - Requires `javascript.options.wasm` set to `true` for account sign-in *(https://gitlab.com/ironfox-oss/IronFox/-/issues/35)*
 
+tools.**usps.com** - Requires `javascript.options.wasm` set to `true` for page to load *(https://github.com/webcompat/web-bugs/issues/149837)*
+
 chat.**utwente.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 **vimm.net** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* to download games and load screenshots, and requires `javascript.options.wasm` set to `true` for playing games online
