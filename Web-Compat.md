@@ -138,6 +138,8 @@ element.**envs.net** - Requires `javascript.options.wasm` set to `true` for core
 
 www.**fandango.com** - Requires `javascript.options.wasm` set to `true` for various functionality *(ex. `Sign-in` & `FanRewards Points`)*
 
+www.**farming-simulator.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for images to display in the `ModHub` *(https://github.com/webcompat/web-bugs/issues/151669)*
+
 chat.**fedoraproject.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 element.**flieger.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
@@ -296,9 +298,9 @@ element.**transfem.dev** - Requires `javascript.options.wasm` set to `true` for 
 
 element.**unredacted.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-reg.**usps.com** - Requires `javascript.options.wasm` set to `true` for account sign-in *(https://gitlab.com/ironfox-oss/IronFox/-/issues/35)*
+reg.**usps.com** - Requires `javascript.options.wasm` set to `true` for account sign-in - *(https://gitlab.com/ironfox-oss/IronFox/-/issues/35)*
 
-tools.**usps.com** - Requires `javascript.options.wasm` set to `true` for page to load *(https://github.com/webcompat/web-bugs/issues/149837)*
+tools.**usps.com** - Requires `javascript.options.wasm` set to `true` for page to load - *(https://github.com/webcompat/web-bugs/issues/149837)*
 
 chat.**utwente.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
