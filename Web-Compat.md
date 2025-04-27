@@ -126,6 +126,8 @@ element.**duesen.chat** - Requires `javascript.options.wasm` set to `true` for c
 
 www.**duolingo.com** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+www.**eenadu.net** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for core functionality - *(https://github.com/webcompat/web-bugs/issues/149964)*
+
 app.**element.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 gnome.**element.io** - Requires `javascript.options.wasm` set to `true` for core functionality
