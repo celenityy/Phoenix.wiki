@@ -214,6 +214,8 @@ www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(
 
 **krunker.io** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+**leptos.dev** - Requires `javascript.options.wasm` set to `true` for the counter button - *(https://github.com/webcompat/web-bugs/issues/150255)*
+
 matrix.**libreon.fr** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 web.**libretro.com** - Requires `javascript.options.wasm` set to `true` for core functionality
