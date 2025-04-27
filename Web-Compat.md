@@ -188,6 +188,8 @@ conversation.**hadoly.fr** - Requires `javascript.options.wasm` set to `true` fo
 
 **hianimez.to** - Requires `javascript.options.wasm` set to `true` & `network.http.referer.XOriginPolicy` set to `0` for video playback
 
+webapp.**hongkongpost.hk** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* to [enter a tracking number](https://webapp.hongkongpost.hk/en/mail_tracking/index.html) - *(https://github.com/webcompat/web-bugs/issues/150611)*
+
 element.**hot-chilli.im** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 matrix.**hyteck.de** - Requires `javascript.options.wasm` set to `true` for core functionality
