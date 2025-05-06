@@ -288,6 +288,8 @@ chat.**socialnetwork24.com** - Requires `javascript.options.wasm` set to `true` 
 
 chat.**soziale.cloud** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+**sportal.bg** - Requires `network.http.referer.XOriginPolicy` set to `0` for comments *(https://gitlab.com/ironfox-oss/IronFox/-/issues/92)* - *([ex.](https://sportal.bg/news-2025050418545143780))*
+
 chat.**studichat.de** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 web.**synod.im** - Requires `javascript.options.wasm` set to `true` for core functionality
