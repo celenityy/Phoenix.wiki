@@ -278,6 +278,8 @@ chat.**pub.solar** - Requires `javascript.options.wasm` set to `true` for core f
 
 www.**quranbookk.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* *(https://gitlab.com/ironfox-oss/IronFox/-/issues/28)*
 
+app.**raindrop.io** - Requires `network.http.referer.XOriginPolicy` set to `0` for web previews *(https://codeberg.org/celenity/Phoenix/issues/106)*
+
 **rollenspiel.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 cinny.**rollenspiel.chat** - Requires `javascript.options.wasm` set to `true` for core functionality
