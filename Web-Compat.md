@@ -138,6 +138,8 @@ auth.**ente.io** - Requires `javascript.options.wasm` set to `true` for core fun
 
 element.**envs.net** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+www.**epicgames.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for account sign-in
+
 play.**fancade.com** - Requires `javascript.options.wasm` set to `true` for core functionality *(https://github.com/webcompat/web-bugs/issues/149972)*
 
 www.**fandango.com** - Requires `javascript.options.wasm` set to `true` for various functionality *(ex. `Sign-in` & `FanRewards Points`)*
