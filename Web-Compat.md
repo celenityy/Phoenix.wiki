@@ -48,6 +48,8 @@ www.**pogo.com** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` 
 
 www.**pornhub.com** - Requires permission granted to extract *(randomized)* canvas data for thumbnail seeking
 
+open.**spotify.com** - Requires DRM for audio playback *(https://codeberg.org/celenity/Phoenix/issues/108)*
+
 **threejs.org** - Requires `dom.webgpu.enabled` set to `true` for core functionality
 
 **twitter.com**/**x.com** - Requires permission granted to extract *(randomized)* canvas data to add a profile picture
