@@ -146,6 +146,8 @@ play.**fancade.com** - Requires `javascript.options.wasm` set to `true` for core
 
 www.**fandango.com** - Requires `javascript.options.wasm` set to `true` for various functionality *(ex. `Sign-in` & `FanRewards Points`)*
 
+m.**fanfox.net** - Requires `network.http.referer.XOriginPolicy` set to `0` for images/manga to display *([Ex.](https://m.fanfox.net/manga/spy_x_family/c070/1.html))*
+
 www.**farming-simulator.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for images to display in the `ModHub` *(https://github.com/webcompat/web-bugs/issues/151669)*
 
 chat.**fedoraproject.org** - Requires `javascript.options.wasm` set to `true` for core functionality
