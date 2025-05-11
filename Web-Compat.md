@@ -44,8 +44,6 @@ www.**photopea.com** - Requires permission granted to extract *(randomized)* can
 
 app.**plex.tv** - Requires DRM for playback of certain movies & TV shows provided by Plex. Other movies & TV shows provided by Plex may still play, but only at a lower quality. These issues do **not** impact local media
 
-www.**pogo.com** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides` and granting `pogospike.com` permission to extract *(randomized)* canvas data
-
 www.**pornhub.com** - Requires permission granted to extract *(randomized)* canvas data for thumbnail seeking
 
 open.**spotify.com** - Requires DRM for audio playback *(https://codeberg.org/celenity/Phoenix/issues/108)*
