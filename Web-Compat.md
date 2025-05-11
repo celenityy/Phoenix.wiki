@@ -14,12 +14,6 @@ ___
 
 www.**amazon.com** *(Prime Video)* - Requires DRM for video playback
 
-**anicrush.to** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides` and granting `megacloud.blog` permission to extract *(randomized)* canvas data for video playback
-
-**aniwatchtv.to** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides` and granting `megacloud.blog` permission to extract *(randomized)* canvas data for video playback
-
-**arc018.to** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides` and granting `megacloud.store` permission to extract *(randomized)* canvas data for video playback
-
 search.**brave.com** - Requires permission granted to extract *(randomized)* canvas data for Maps functionality
 
 **bsky.app** - Requires permission granted to extract *(randomized)* canvas data to add a profile picture
@@ -31,8 +25,6 @@ www.**coolmathgames.com** - Some games may require permission granted to extract
 toji.**github.io** - Requires `dom.webgpu.enabled` set to `true` for core functionality
 
 **gitlab.com** - Requires permission granted to extract *(randomized)* canvas data to add a public avatar
-
-**hianimez.to** - Requires adding `-CanvasExtractionFromThirdPartiesIsBlocked` to `privacy.fingerprintingProtection.overrides` and granting `megacloud.blog` permission to extract *(randomized)* canvas data for video playback
 
 www.**instagram.com** - Requires `network.http.referer.defaultPolicy.trackers` set to `2` for external embeds to display properly *([Ex.](https://www.ndtv.com/entertainment/bharti-singh-and-husband-haarsh-limbachiyaa-announce-pregnancy-see-trending-post-2646359))* - *https://gitlab.com/ironfox-oss/IronFox/-/issues/55*
 
