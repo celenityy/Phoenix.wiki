@@ -252,6 +252,8 @@ chat.**oblak.be** - Requires `javascript.options.wasm` set to `true` for core fu
 
 **p-bandai.com** - Requires `javascript.options.wasm` set to `true` for selecting items on the front page
 
+www.**panerabread.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* to place online orders
+
 chat.**pcriot.org** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 cinny.**pendora.io** - Requires `javascript.options.wasm` set to `true` for core functionality
