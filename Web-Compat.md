@@ -250,6 +250,8 @@ www.**nytimes.com** - Requires adding `{"firstPartyDomain": "nytimes.com", "over
 
 chat.**oblak.be** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+www.**oretibole.xyz** - Requires `network.http.referer.XOriginPolicy` set to `0` for videos from `xhamster.com` to play
+
 **p-bandai.com** - Requires `javascript.options.wasm` set to `true` for selecting items on the front page
 
 www.**panerabread.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* to place online orders
