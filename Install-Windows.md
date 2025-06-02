@@ -10,10 +10,10 @@ ___
 wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/phoenix.cfg
 ```
 
-**2**. Download `phoenix.js` from [here](https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/phoenix.js). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
+**2**. Download `phoenix.js` from [here](https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/defaults/pref/phoenix.js). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
 
 ```sh
-wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/phoenix.js
+wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/defaults/pref/phoenix.js
 ```
 
 **3**. Download `policies.json` from [here](https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/distribution/policies.json). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
