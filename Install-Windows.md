@@ -4,10 +4,10 @@ While Phoenix isn't yet *officially* supported on Windows, you *can* do a manual
 
 ___
 
-**1**. Download `phoenix.cfg` from [here](https://gitlab.com/celenityy/Phoenix/-/raw/pages/configs/phoenix.cfg). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
+**1**. Download `phoenix.cfg` from [here](https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/phoenix.cfg). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
 
 ```sh
-wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/configs/phoenix.cfg
+wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/phoenix.cfg
 ```
 
 **2**. Download `phoenix.js` from [here](https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/phoenix.js). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
@@ -16,10 +16,10 @@ wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/configs/phoenix.cfg
 wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/phoenix.js
 ```
 
-**3**. Download `policies.json` from [here](https://gitlab.com/celenityy/Phoenix/-/raw/pages/policies.json). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
+**3**. Download `policies.json` from [here](https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/distribution/policies.json). You can right click and select `Save page as` from your browser, or you can run the following command in the **Windows Terminal**:
 
 ```sh
-wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/policies.json
+wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/distribution/policies.json
 ```
 
 **4**. Locate your Firefox installation directory. For most Windows users, your installation directory should be located at `C:\Program Files\Mozilla Firefox`, but that might not *always* be the case. An easy way to find it is by navigating to `about:support` in Firefox & checking the directory next to `Application Binary`. For example, I see `C:\Program Files\Mozilla Firefox\firefox.exe` next to `Application Binary`, so this confirms that my installation directory is indeed `C:\Program Files\Mozilla Firefox`.
@@ -39,7 +39,7 @@ mkdir -p C:\'Program Files'\'Mozilla Firefox'\defaults\pref
 **7**. Move `phoenix.js` to the `pref` folder that you just created. Assuming your installation directory is `C:\Program Files\Mozilla Firefox`, you can run the following command:
 
 ```sh
-cp phoenix-desktop.js C:\'Program Files'\'Mozilla Firefox'\defaults\pref\phoenix.js
+cp phoenix.js C:\'Program Files'\'Mozilla Firefox'\defaults\pref\phoenix.js
 ```
 
 **8**. If it does not already exist, in the **root** of your installation directory, create a `distribution` directory. You can do this manually through your file explorer, or assuming `C:\Program Files\Mozilla Firefox` is your installation directory, you can run the following command:
@@ -60,12 +60,12 @@ Congratulations, you're done. Enjoy Phoenix, and be sure to keep up with updates
 
 If you would like to use Phoenix **Extended**, or one of our **specialized configs**, you'll need to follow these steps.
 
-**1**. Download the `.cfg` file of your choice from [here](https://gitlab.com/celenityy/Phoenix/-/tree/pages/configs). For this example, we'll use `youtube.cfg`. **Simply replace mentions of `youtube.cfg` below with the configuration you would like to use.** For Phoenix **Extended**, use **`hardened.cfg`**.
+**1**. Download the `.cfg` file of your choice from [here](https://gitlab.com/celenityy/Phoenix/-/tree/pages/windows/configs). For this example, we'll use `youtube.cfg`. **Simply replace mentions of `youtube.cfg` below with the configuration you would like to use.** For Phoenix **Extended**, use **`hardened.cfg`**.
 
 You can right click and select `Save page as` from your browser on the `.cfg` file, or you can run the following command in the **Windows Terminal**:
 
 ```sh
-wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/configs/youtube.cfg
+wget https://gitlab.com/celenityy/Phoenix/-/raw/pages/windows/configs/youtube.cfg
 ```
 
 **2**. Store the `.cfg` file you just downloaded somewhere safe that you can remember. For this example, we'll keep it simple and say I chose to save `youtube.cfg` at `~/youtube.cfg`. **Replace mentions of `~/youtube.cfg` below with the actual location of your file.**
