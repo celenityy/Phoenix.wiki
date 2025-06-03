@@ -276,6 +276,8 @@ element.**private.coffee** - Requires `javascript.options.wasm` set to `true` fo
 
 hydrogen.**private.coffee** - Requires `javascript.options.wasm` set to `true` for core functionality
 
+pass.**proton.me** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 wallet.**proton.me** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 chat.**pub.solar** - Requires `javascript.options.wasm` set to `true` for core functionality
