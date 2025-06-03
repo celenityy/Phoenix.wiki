@@ -100,6 +100,8 @@ riot.**club1.fr** - Requires `javascript.options.wasm` set to `true` for core fu
 
 www.**cnn.com** - Requires `media.autoplay.blocking_policy` set to `0` for video playback - *([Ex.](https://www.cnn.com/2025/03/11/europe/analysis-ukraine-russia-ceasefire-proposal-intl-latam/index.html))* - *https://gitlab.com/ironfox-oss/IronFox/-/issues/57*
 
+**comick.io** -  Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* to display `Updates`/certain content *(https://codeberg.org/celenity/Phoenix/issues/135)*
+
 talk.**comm.cx** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 www.**coolmathgames.com** - Certain games require `javascript.options.wasm` set to `true` & permission granted to autoplay media
