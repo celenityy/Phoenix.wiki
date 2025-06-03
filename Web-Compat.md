@@ -62,6 +62,8 @@ element.**4d2.org** - Requires `javascript.options.wasm` set to `true` for core 
 
 **anicrush.to** - Requires `javascript.options.wasm` set to `true` & `network.http.referer.XOriginPolicy` set to `0` for video playback
 
+**animepahe.ru** - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback *(https://gitlab.com/celenityy/Phoenix/-/issues/2)*
+
 **aniwatchtv.to** - Requires `javascript.options.wasm` set to `true` & `network.http.referer.XOriginPolicy` set to `0` for video playback
 
 appleid.**apple.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for certain icons to display *(such as the "X" in the top left corner of the box when adding a payment method)*
