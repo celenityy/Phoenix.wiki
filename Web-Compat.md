@@ -1,6 +1,6 @@
 # 🌐 Website Compatibility
 
-Documenting websites that have issues with Phoenix & why, as well as fixes if applicable
+Documenting websites (and extensions) that have issues with Phoenix & why, as well as fixes if applicable
 
 Please report any breakage as you encounter it!
 
@@ -11,6 +11,14 @@ ___
 In order to fix display of emojis *(See [here](https://tmh.conlang.org/emoji-language/all-emoji.html) for a testing page)*, you may need to add `-FontVisibilityBaseSystem,-FontVisibilityLangPack` to `privacy.fingerprintingProtection.overrides`
 
 ___
+
+**Extensions**:
+
+**[Proton Pass](https://addons.mozilla.org/firefox/addon/proton-pass/)** - Requires `extensions.webextensions.base-content-security-policy.v3` set to `script-src 'self' 'wasm-unsafe-eval'; upgrade-insecure-requests;` for password generation and buttons to work properly *(https://codeberg.org/celenity/Phoenix/issues/133)*
+
+___
+
+**Websites**:
 
 www.**amazon.com** *(Prime Video)* - Requires DRM for video playback
 
