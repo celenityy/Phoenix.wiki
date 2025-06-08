@@ -40,6 +40,8 @@ www.**jerseymikes.com** - Requires permission granted to extract *(randomized)* 
 
 www.**netflix.com** - Requires DRM for video playback
 
+accounts.**nintendo.com** - Requires setting `security.ssl3.ecdhe_ecdsa_aes_128_sha` & `security.ssl3.ecdhe_ecdsa_aes_256_sha` to `true` for standard sign-in *(via `E-mail address/Sign-in ID` and `Password`)* - *https://bugzilla.mozilla.org/show_bug.cgi?id=1970984*
+
 www.**photopea.com** - Requires permission granted to extract *(randomized)* canvas data
 
 app.**plex.tv** - Requires DRM for playback of certain movies & TV shows provided by Plex. Other movies & TV shows provided by Plex may still play, but only at a lower quality. These issues do **not** impact local media
