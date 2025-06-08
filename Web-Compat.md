@@ -20,6 +20,8 @@ ___
 
 **Websites**:
 
+demo.**actualbudget.org** - Requires `dom.postMessage.sharedArrayBuffer.withCOOP_COEP` set to `true` for core functionality - *https://codeberg.org/celenity/Phoenix/issues/139*
+
 www.**amazon.com** *(Prime Video)* - Requires DRM for video playback
 
 search.**brave.com** - Requires permission granted to extract *(randomized)* canvas data for Maps functionality
@@ -27,6 +29,8 @@ search.**brave.com** - Requires permission granted to extract *(randomized)* can
 **bsky.app** - Requires permission granted to extract *(randomized)* canvas data to add a profile picture
 
 www.**coolmathgames.com** - Some games may require permission granted to extract *(randomized)* canvas data
+
+**eden.net.nz** - The `SharedArrayBuffer` test *(`https://eden.net.nz/test/sab.html`)* requires `dom.postMessage.sharedArrayBuffer.withCOOP_COEP` set to `true` - *https://codeberg.org/celenity/Phoenix/issues/139*
 
 **favicon.io** - Requires permission granted to extract *(randomized)* canvas data
 
