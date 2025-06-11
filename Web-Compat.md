@@ -92,6 +92,8 @@ element.**arcticfoxes.net** - Requires `javascript.options.wasm` set to `true` f
 
 **batcave.biz** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for core functionality *(https://codeberg.org/celenity/Phoenix/issues/90)*
 
+**cakepay.com** *(Vercel Security)* - Requires `javascript.options.wasm` set to `true` for core functionality *https://codeberg.org/celenity/Phoenix/issues/143*
+
 chat.**bark.lgbt** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 element.**bitcoinist.org** - Requires `javascript.options.wasm` set to `true` for core functionality
