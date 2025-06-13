@@ -212,9 +212,9 @@ webapp.**hongkongpost.hk** - Requires `network.http.referer.XOriginPolicy` set t
 
 element.**hot-chilli.im** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-account.**hoyoverse.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for log-in - *(https://codeberg.org/celenity/Phoenix/issues/138)*
+**hoyolab.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for log-in - *(https://codeberg.org/celenity/Phoenix/issues/138)*
 
-genshin.**hoyoverse.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for log-in - *(https://codeberg.org/celenity/Phoenix/issues/138)*
+**hoyoverse.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for log-in - *(https://codeberg.org/celenity/Phoenix/issues/138)*
 
 matrix.**hyteck.de** - Requires `javascript.options.wasm` set to `true` for core functionality
 
