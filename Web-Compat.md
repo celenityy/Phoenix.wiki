@@ -232,6 +232,8 @@ webchat.**kde.org** - Requires `javascript.options.wasm` set to `true` for core 
 
 **keyoxide.org** - Requires `javascript.options.wasm` set to `true` for verifying certain account proofs - *([ex.](https://keyoxide.org/1bbdc23d1853255d6415d2ec814edf851aab370e))*
 
+**kick.com** - Requires `javascript.options.wasm` set to `true` for core functionality
+
 element.**kosmikdog.eu** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 www.**kraken.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for account log-in/sign-up
