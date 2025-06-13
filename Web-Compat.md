@@ -355,3 +355,5 @@ chat.**utwente.io** - Requires `javascript.options.wasm` set to `true` for core 
 login.**yahoo.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for core functionality
 
 element.**yatrix.org** - Requires `javascript.options.wasm` set to `true` for core functionality
+
+**zombs.io** - Requires `javascript.options.wasm` set to `true` for core functionality
