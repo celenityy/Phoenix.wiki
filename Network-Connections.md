@@ -98,6 +98,23 @@ Note that disabling this feature is **NOT** recommended.
 
 You can also disable DNS over HTTPS entirely by setting `network.trr.mode` to `5` in your [`about:config`](about:config), **or** on **Desktop**, you can select `Off` from the same page you just navigated to at [`about:preferences#privacy`](about:preferences#privacy); though disabling DNS over HTTPS is **NOT** recommended.
 
+### [Online Certificate Status Protocol (OCSP) Checks](https://wikipedia.org/wiki/Online_Certificate_Status_Protocol)
+
+- `http://ocsp.digicert.com/` - *[Privacy policy](https://privacy.digicert.com/policies/)*
+- `http://ocsp.globalsign.com/*` - *[Privacy policy](https://www.globalsign.com/repository/globalsign-privacy-policy.pdf)*
+- `http://r10.o.lencr.org/` - *[Privacy policy](https://letsencrypt.org/privacy/)*
+- `http://r11.o.lencr.org/` - *[Privacy policy](https://letsencrypt.org/privacy/)*
+
+You may also notice connections to other parties as part of this functionality *(as specified by website operators)*, but the above are known to result from default connections.
+
+**Purpose**: Validates HTTPS certificates.
+
+**Type(s) of data shared**: User Agent, public IP address.
+
+**How often the connection occurs**: Every time you connect to a server that doesn't support [CRLite](https://blog.mozilla.org/security/2020/01/09/crlite-part-1-all-web-pki-revocations-compressed/) or [OCSP stapling](https://wikipedia.org/wiki/OCSP_stapling).
+
+**Control**: This functionality can be disabled by setting `security.OCSP.enabled` to `0` in your [`about:config`](about:config), **or** on **Desktop**, you can navigate to [`about:preferences#privacy`](about:preferences#privacy), scroll to the `Security` section, and uncheck the box to the left of `Query OCSP responder servers to confirm the current validity of certificates` *(under `Certificates`)*; though it is **NOT** recommended to disable this feature.
+
 ### [Push Service](https://mozilla-push-service.readthedocs.io/en/latest/)
 
 - `wss://push.services.mozilla.com/`
@@ -122,6 +139,10 @@ Note that disabling this feature is **NOT** recommended.
 - `https://firefox.settings.services.mozilla.com/v1/buckets/blocklists/collections/*`
 - `https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/*`
 - `https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/changeset?_expected=*`
+- `https://firefox.settings.services.mozilla.com/v1/buckets/security-state/collections/*`
+- `https://firefox-settings-attachments.cdn.mozilla.net/bundles/security-state--intermediates.zip`
+- `https://firefox-settings-attachments.cdn.mozilla.net/bundles/startup.json.mozlz4`
+- `https://firefox-settings-attachments.cdn.mozilla.net/security-state-staging/cert-revocations/*`
 
 **Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
 
@@ -210,7 +231,7 @@ Note that disabling Safe Browsing is **NOT** recommended.
 
 ## Additional
 
-These connections are **NOT** made by default, and result from optional functionality.
+The following are **optional**, **non-standard** connections your browser with Phoenix might make, depending on the features you decide to use.
 
 ### [Firefox Sync](https://www.mozilla.org/firefox/features/sync/)
 
@@ -267,3 +288,31 @@ You can also change the network geolocation provider if desired by setting the v
 **How often the connection occurs**: When/if you select the option to `Check for Updates` *(Found when selecting the gear to the right of `Manage Your Extensions`)* from [`about:addons`](about:addons) within your web browser.
 
 **Control**: You can avoid manually checking for updates, if desired.
+
+### [New Tab Wallpapers](https://support.mozilla.org/kb/customize-your-wallpapers) *(**DESKTOP**)*
+
+- `https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/newtab-wallpapers-v2/*`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Downloads wallpapers for Firefox Home *([`about:home`](about:home))*.
+
+**Type(s) of data shared**: User Agent, public IP address.
+
+**How often the connection occurs**: Every browser launch, and upon setting the `browser.newtabpage.activity-stream.newtabWallpapers.v2.enabled` preference in your [`about:config`](about:config) to `true`.
+
+**Control**: You can avoid setting `browser.newtabpage.activity-stream.newtabWallpapers.v2.enabled` to `true` in your [`about:config`](about:config), or set it to `false` if you previously enabled it.
+
+### [Weather](https://support.mozilla.org/kb/how-it-works-firefox-weather) *(**DESKTOP**)*
+
+- `https://merino.services.mozilla.com/api/v1/suggest?q=*&providers=accuweather&request_type=weather&sid=*`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Displays weather updates on Firefox Home *([`about:home`](about:home))*.
+
+**Type(s) of data shared**: User Agent, public IP address.
+
+**How often the connection occurs**: Every browser launch, and upon setting the `browser.newtabpage.activity-stream.showWeather` preference in your [`about:config`](about:config) to `true`, **or** upon enabling `Weather` on your [`about:home`](about:home) or [`about:preferences#home`](about:preferences#home).
+
+**Control**: You can avoid setting `browser.newtabpage.activity-stream.showWeather` to `true` in your [`about:config`](about:config), or set it to `false` if you previously enabled it. **Or** you can toggle `Weather` to `false` by selecting the gear on the bottom right on your [`about:home`](about:home), **or** you can uncheck the box to the left of `Weather` at [`about:preferences#home`](about:preferences#home).
