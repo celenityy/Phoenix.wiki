@@ -130,7 +130,7 @@ You may also notice connections to other parties as part of this functionality *
 **Control**: You can disable this functionality by setting the following preferences in your `about:config`:
 
 - `dom.push.connection.enabled` -> `false`
-- `dom.push.userAgentID` -> ``
+- `dom.push.userAgentID` -> ` `
 
 Note that disabling this feature is **NOT** recommended.
 
@@ -155,7 +155,7 @@ Note that disabling this feature is **NOT** recommended.
 **Control**: You can disable this functionality by setting the following preferences in your [`about:config`](about:config):
 
 - `services.settings.poll_interval` -> `999999999`
-- `services.settings.server` -> ``
+- `services.settings.server` -> ` `
 
 Note that disabling this feature is **NOT** recommended.
 
