@@ -10,7 +10,7 @@ These connections are made **by default**, out of the box.
 
 ### [Add-on Updates](https://blog.mozilla.org/addons/how-to-turn-off-add-on-updates/)
 
-- `https://versioncheck-bg.addons.mozilla.org/update/VersionCheck.php?reqVersion=2&...`
+- `https://versioncheck-bg.addons.mozilla.org/update/VersionCheck.php?reqVersion=2&*`
 
 **Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
 
@@ -20,13 +20,13 @@ These connections are made **by default**, out of the box.
 
 **How often the connection occurs**: Hourly *(`extensions.update.interval`)*.
 
-**Control**: You can disable this functionality by setting `extensions.update.autoUpdateDefault` to `false` in your [`about:config`](about:config), **or** on **Desktop**, you can disable it by navigating to [`about:addons`](about:addons) within your web browser, selecting the gear to the right of `Manage Your Extensions`, and unselecting `Update Add-ons Automatically`.
+**Control**: You can disable this functionality by setting `extensions.update.autoUpdateDefault` to `false` in your [`about:config`](about:config), **or** on **Desktop**, you can disable it by navigating to [`about:addons`](about:addons), selecting the gear to the right of `Manage Your Extensions`, and unselecting `Update Add-ons Automatically`.
 
 Note that disabling this feature is **NOT** recommended.
 
 ### [Application Update Service](https://firefox-source-docs.mozilla.org/toolkit/mozapps/update/docs/InAppUpdateProcess.html) *(**DESKTOP**)*
 
-- `https://aus5.mozilla.org/update/6/Firefox/...`
+- `https://aus5.mozilla.org/update/6/Firefox/*`
 
 **Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
 
@@ -49,7 +49,7 @@ Note that disabling this feature is **NOT** recommended.
 
 ### [Autograph](https://github.com/mozilla-services/autograph)
 
-- `https://content-signature-2.cdn.mozilla.net/g/chains/...`
+- `https://content-signature-2.cdn.mozilla.net/g/chains/*`
 
 **Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
 
@@ -73,9 +73,9 @@ Note that disabling this feature is **NOT** recommended.
 
 **How often the connection occurs**: Every time you connect to a domain.
 
-**Control**: You can change DNS providers by navigating by setting the value of `network.trr.custom_uri` & `network.trr.uri` in your [`about:config`](about:config) to your preferred provider.
+**Control**: You can change DNS providers by setting the values of `network.trr.custom_uri` & `network.trr.uri` in your [`about:config`](about:config) to your preferred provider's URL.
 
-**Or** on **Desktop**, you can change DNS providers by navigating to [`about:preferences#privacy`](about:preferences#privacy) within your web browser, and scrolling to the bottom, where you'll find the `DNS over HTTPS` section. Under `Max Protection` -> `Choose provider:`, you can either select one of our presets:
+**Or** on **Desktop**, you can change DNS providers by navigating to [`about:preferences#privacy`](about:preferences#privacy) and scrolling to the bottom, where you'll find the `DNS over HTTPS` section. Under `Max Protection` -> `Choose provider:`, you can either select one of our presets:
 
 - **DNS0 (ZERO)** - `https://zero.dns0.eu` - *[Privacy policy](https://www.dns0.eu/privacy)*
 - **DNS0** - `https://dns0.eu` - *[Privacy policy](https://www.dns0.eu/privacy)*
@@ -119,9 +119,9 @@ Note that disabling this feature is **NOT** recommended.
 
 ### [Remote Settings](https://remote-settings.readthedocs.io/en/latest/)
 
-- `https://firefox.settings.services.mozilla.com/v1/buckets/blocklists/collections/...`
-- `https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/...`
-- `https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/changeset?_expected=...`
+- `https://firefox.settings.services.mozilla.com/v1/buckets/blocklists/collections/*`
+- `https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/*`
+- `https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/changeset?_expected=*`
 
 **Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
 
@@ -140,8 +140,8 @@ Note that disabling this feature is **NOT** recommended.
 
 ### [Safe Browsing](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work)
 
-- `https://safebrowsing.ironfoxoss.org/v4/fullHashes:find?$ct=application/x-protobuf&...`
-- `https://safebrowsing.ironfoxoss.org/v4/threatListUpdates:fetch?$ct=application/x-protobuf&...`
+- `https://safebrowsing.ironfoxoss.org/v4/fullHashes:find?$ct=application/x-protobuf&*`
+- `https://safebrowsing.ironfoxoss.org/v4/threatListUpdates:fetch?$ct=application/x-protobuf&*`
 
 **Operator**: [IronFox OSS](https://ironfoxoss.org/) - *[Privacy policy](https://codeberg.org/celenity/Phoenix/wiki/Transparency#google-safe-browsing)*
 
@@ -156,15 +156,18 @@ Note that disabling this feature is **NOT** recommended.
 - `browser.safebrowsing.provider.google4.gethashURL` -> `https://safebrowsing.googleapis.com/v4/fullHashes:find?$ct=application/x-protobuf&key=%GOOGLE_SAFEBROWSING_API_KEY%&$httpMethod=POST` - *[Privacy policy](https://policies.google.com/privacy)*
 - `browser.safebrowsing.provider.google4.updateURL` -> `https://safebrowsing.googleapis.com/v4/threatListUpdates:fetch?$ct=application/x-protobuf&key=%GOOGLE_SAFEBROWSING_API_KEY%&$httpMethod=POST` - *[Privacy policy](https://policies.google.com/privacy)*
 
-**Or** on **Desktop**, you can disable Safe Browsing by navigating to [`about:preferences#privacy`](about:preferences#privacy) within your web browser, scrolling to the `Security` section, and unchecking the box to the left of `Block dangerous and deceptive content` *(under `Deceptive Content and Dangerous Software Protection`)*, **or** by setting `browser.safebrowsing.malware.enabled` & `browser.safebrowsing.phishing.enabled` to `false` in your [`about:config`](about:config). On **Android**, you can disable Safe Browsing by instead setting `browser.safebrowsing.features.malware.update` & `browser.safebrowsing.features.phishing.update` to `false` in your [`about:config`](about:config).
+**Or**:
+
+- On **Desktop**, you can disable Safe Browsing by navigating to [`about:preferences#privacy`](about:preferences#privacy) within your web browser, scrolling to the `Security` section, and unchecking the box to the left of `Block dangerous and deceptive content` *(under `Deceptive Content and Dangerous Software Protection`)*, **or** by setting `browser.safebrowsing.malware.enabled` & `browser.safebrowsing.phishing.enabled` to `false` in your [`about:config`](about:config).
+- On **Android**, you can disable Safe Browsing by setting `browser.safebrowsing.features.malware.update` & `browser.safebrowsing.features.phishing.update` to `false` in your [`about:config`](about:config).
 
 Note that disabling Safe Browsing is **NOT** recommended.
 
 ### [System Add-on Updates](https://firefox-source-docs.mozilla.org/toolkit/mozapps/extensions/addon-manager/SystemAddons.html#system-add-on-updates)
 
-- `https://archive.mozilla.org/pub/system-addons/...`
-- `https://aus5.mozilla.org/update/3/GMP/...`
-- `https://aus5.mozilla.org/update/3/SystemAddons/...`
+- `https://archive.mozilla.org/pub/system-addons/*`
+- `https://aus5.mozilla.org/update/3/GMP/*`
+- `https://aus5.mozilla.org/update/3/SystemAddons/*`
 
 **Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
 
@@ -178,24 +181,24 @@ Note that disabling Safe Browsing is **NOT** recommended.
 
 ### [uBlock Origin](Content-Blocking.md)
 
-- `https://cdn.jsdelivr.net/gh/uBlockOrigin/uAssetsCDN@main/...` - *[Privacy Policy](https://www.jsdelivr.com/terms/privacy-policy)*
-- `https://cdn.statically.io/gh/uBlockOrigin/uAssetsCDN/main/...` - *[Privacy Policy](https://statically.io/policies/privacy/)*
-- `https://filters.adtidy.org/extension/ublock/filters/...` - *[Privacy Policy](https://adguard.com/privacy.html)*
-- `https://gitlab.com/celenityy/BadBlock/-/raw/...` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
-- `https://gitlab.com/celenityy/Phoenix/-/raw/...` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
-- `https://gitlab.com/DandelionSprout/adfilt/-/raw/master/...` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
-- `https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/...` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
+- `https://cdn.jsdelivr.net/gh/uBlockOrigin/uAssetsCDN@main/*` - *[Privacy Policy](https://www.jsdelivr.com/terms/privacy-policy)*
+- `https://cdn.statically.io/gh/uBlockOrigin/uAssetsCDN/main/*` - *[Privacy Policy](https://statically.io/policies/privacy/)*
+- `https://filters.adtidy.org/extension/ublock/filters/*` - *[Privacy Policy](https://adguard.com/privacy.html)*
+- `https://gitlab.com/celenityy/BadBlock/-/raw/*` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
+- `https://gitlab.com/celenityy/Phoenix/-/raw/*` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
+- `https://gitlab.com/DandelionSprout/adfilt/-/raw/master/*` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
+- `https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/*` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
 - `https://malware-filter.gitlab.io/urlhaus-filter/urlhaus-filter-ag-online.txt` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
 - `https://malware-filter.pages.dev/urlhaus-filter-ag-online.txt` - *[Privacy Policy](https://www.cloudflare.com/privacypolicy/)*
 - `https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext`
 - `https://publicsuffix.org/list/public_suffix_list.dat` - *[Privacy policy](https://www.mozilla.org/privacy/)*
 - `https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist-basic.txt` - *[Privacy Policy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)*
-- `https://raw.githubusercontent.com/yokoffing/filterlists/main/...` - *[Privacy Policy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)*
-- `https://secure.fanboy.co.nz/...`
+- `https://raw.githubusercontent.com/yokoffing/filterlists/main/*` - *[Privacy Policy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)*
+- `https://secure.fanboy.co.nz/*`
 - `https://someonewhocares.org/hosts/hosts`
-- `https://ublockorigin.github.io/uAssets/...` - *[Privacy Policy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)*
-- `https://ublockorigin.github.io/uAssetsCDN/...` - *[Privacy Policy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)*
-- `https://ublockorigin.pages.dev/...` - *[Privacy Policy](https://www.cloudflare.com/privacypolicy/)*
+- `https://ublockorigin.github.io/uAssets/*` - *[Privacy Policy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)*
+- `https://ublockorigin.github.io/uAssetsCDN/*` - *[Privacy Policy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)*
+- `https://ublockorigin.pages.dev/*` - *[Privacy Policy](https://www.cloudflare.com/privacypolicy/)*
 
 **Purpose**: Downloads and updates for filterlists and other resources in uBlock Origin.
 
@@ -212,14 +215,12 @@ These connections are **NOT** made by default, and result from optional function
 ### [Firefox Sync](https://www.mozilla.org/firefox/features/sync/)
 
 - `https://api.accounts.firefox.com/v1/account/attached_clients`
-- `https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=...`
+- `https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=*`
 - `https://profile.accounts.firefox.com/v1/avatar/b`
 - `https://profile.accounts.firefox.com/v1/profile`
-- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/.../info/collections`
-- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/.../info/configuration`
-- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/.../storage/clients?batch=true&commit=true`
-- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/.../storage/clients?full=1&limit=1000`
-- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/.../storage/tabs?batch=true&commit=true`
+- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/*/info/collections`
+- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/*/info/configuration`
+- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/*/storage/*`
 - `https://token.services.mozilla.com/1.0/sync/1.5`
 
 **Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
@@ -244,11 +245,14 @@ If preferred, you can also [self-host](https://blog.diego.dev/posts/firefox-sync
 
 **Type(s) of data shared**: Strength and general information of nearby cellular towards and Wi-Fi networks *(if available/supported)*, User Agent, public IP address.
 
-**How often the connection occurs**: When/if you grant a website permission to access your location.
+**How often the connection occurs**:
+
+- **Windows**: When/if you grant a website permission to access your location.
+- **non-Windows**: When/if you grant a website permission to access your location **and** if your system's geolocation provider is unavailable.
 
 **Control**: You can simply choose not to grant websites permission to access your location, **or** you can disable the network geolocation provider entirely by setting `geo.provider.use_mls` to `false` in your [`about:config`](about:config); though doing so **WILL** break geolocation on **Windows**, and may cause issues with geolocation on other platforms if OS geolocation provider is unavailable.
 
-You can also change the network geolocation provider if desired by setting the value of `geo.provider.network.url` to your desired URL in the [`about:config`](about:config).
+You can also change the network geolocation provider if desired by setting the value of `geo.provider.network.url` to your preferred URL in the [`about:config`](about:config).
 
 ### *Manual* Add-on Updates *(**DESKTOP**)*
 
@@ -262,4 +266,4 @@ You can also change the network geolocation provider if desired by setting the v
 
 **How often the connection occurs**: When/if you select the option to `Check for Updates` *(Found when selecting the gear to the right of `Manage Your Extensions`)* from [`about:addons`](about:addons) within your web browser.
 
-**Control**: Don't manually check for updates if preferred.
+**Control**: You can avoid manually checking for updates, if desired.
