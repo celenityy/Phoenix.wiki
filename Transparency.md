@@ -1,5 +1,7 @@
 # 🔒 Privacy Notice
 
+*Also see [Network Connections](Network-Connections.md) for more details*.
+
 Privacy Considerations when using Phoenix
 
 **1.** Phoenix does not collect any data of any kind. It is impossible for us to even if we wanted to, due to the nature of this project.
@@ -9,24 +11,6 @@ Privacy Considerations when using Phoenix
 **3.** Phoenix will **never** expose your data to 3rd parties without clear user consent unless explicitly outlined here or elsewhere.
 
 ## 1st Party
-
-### Search Extensions
-
-Once Phoenix is installed, Firefox might connect to `https://gitlab.com` for installation of our included [search 'extensions'](https://phoenix.celenity.dev/search). For example, it might look like:
-
-* `https://gitlab.com/celenityy/Phoenix/-/raw/{commit}/extensions/xpi/search/duckduckgo/duckduckgo-{version}.xpi`
-
-These files [are hosted on GitLab](https://gitlab.com/celenityy/Phoenix/-/tree/pages/extensions); with the exception of your IP address, no sensitive or identifying data is shared with GitLab. See GitLab's privacy policy [here](https://about.gitlab.com/privacy/).
-
-See more details on Phoenix's included search engines [below](#search).
-
-### Extension Recommendations
-
-When navigating to the `Recommendations` panel of `about:addons`, Phoenix may connect to `https://gitlab.com/celenityy/Phoenix/-/raw/pages/extensions/recommendations.json` to update our [list of recommended extension and themes](https://phoenix.celenity.dev/recommended-extensions). This connection is **only** made when navigating to the `Recommendations` panel as described.
-
-`recommendations.json` [is hosted on GitLab](https://gitlab.com/celenityy/Phoenix/-/raw/pages/extensions/recommendations.json); with the exception of your IP address, no sensitive or identifying data is shared with GitLab. See GitLab's privacy policy [here](https://about.gitlab.com/privacy/).
-
-This functionality can be disabled by setting the value of **`extensions.getAddons.showPane`** to **`false`** in your `about:config`.
 
 ### uBlock Origin Assets
 
@@ -74,7 +58,7 @@ See DuckDuckGo's privacy policy [here](https://duckduckgo.com/privacy) for infor
 
 Phoenix even gives you the option to use no search engine at all!
 
-It should also be noted that Phoenix disables 'search suggestions', meaning that **the only data sent to your search engine of choice is explicitly what you choose to send it.**
+It should also be noted that Phoenix disables "search suggestions" by default, meaning that **the only data sent to your search engine of choice is explicitly what you choose to send it.**
 
 ### Google Safe Browsing
 

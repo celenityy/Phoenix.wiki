@@ -1,0 +1,265 @@
+# 🛜 Network Connections
+
+This page serves to document connections commonly made by your browser with Phoenix installed. It will explain the purpose of each connection, what data is shared, and how to disable *(or override if applicable)* the connection if desired.
+
+Please also see [Transparency](Transparency.md) for more details.
+
+## Default
+
+These connections are made **by default**, out of the box.
+
+### [Add-on Updates](https://blog.mozilla.org/addons/how-to-turn-off-add-on-updates/)
+
+- `https://versioncheck-bg.addons.mozilla.org/update/VersionCheck.php?reqVersion=2&...`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Downloads updates for installed extensions and themes.
+
+**Type(s) of data shared**: Identifiers of installed add-ons, Current versions of installed add-ons, Browser version, User Agent, public IP address.
+
+**How often the connection occurs**: Hourly *(`extensions.update.interval`)*.
+
+**Control**: You can disable this functionality by setting `extensions.update.autoUpdateDefault` to `false` in your [`about:config`](about:config), **or** on **Desktop**, you can disable it by navigating to [`about:addons`](about:addons) within your web browser, selecting the gear to the right of `Manage Your Extensions`, and unselecting `Update Add-ons Automatically`.
+
+Note that disabling this feature is **NOT** recommended.
+
+### [Application Update Service](https://firefox-source-docs.mozilla.org/toolkit/mozapps/update/docs/InAppUpdateProcess.html) *(**DESKTOP**)*
+
+- `https://aus5.mozilla.org/update/6/Firefox/...`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Downloads application updates, and language packs.
+
+**Type(s) of data shared**: Browser version, locale, OS, OS version, User Agent, public IP address.
+
+**How often the connection occurs**: Hourly *(`app.update.background.interval` & `app.update.interval`)*.
+
+**Control**: You can disable this functionality by setting the following preferences in your [`about:config`](about:config):
+
+- `app.update.auto` -> `false`
+- `app.update.background.enabled` -> `false`
+- `app.update.langpack.enabled` -> `false`
+- `app.update.interval` -> `999999999`
+- **Windows**: `app.update.BITS.enabled` -> `false`
+- **non-Windows**: `app.update.service.enabled` -> `false`
+
+Note that disabling this feature is **NOT** recommended.
+
+### [Autograph](https://github.com/mozilla-services/autograph)
+
+- `https://content-signature-2.cdn.mozilla.net/g/chains/...`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Provides signing/verification for various functionality, including: [content signatures](https://github.com/mozilla-services/autograph/blob/main/signer/contentsignaturepki/README.md), extension signing *([1](https://github.com/mozilla-services/autograph/blob/main/signer/xpi/README.md), [2](https://wiki.mozilla.org/Add-ons/Extension_Signing))*, and [application updates](https://github.com/mozilla-services/autograph/blob/main/signer/mar/README.md) *(**Desktop**)*.
+
+**Type(s) of data shared**: User Agent, public IP address.
+
+**How often the connection occurs**: Every browser launch, and periodically after.
+
+**Control**: This request can be disabled by appending `,content-signature-2.cdn.mozilla.net` to the value of `network.dns.localDomains` in your [`about:config`](about:config), or by blocking it on the network level; though it is **NOT** recommended to disable or block this connection.
+
+### [DNS over HTTPS](https://wikipedia.org/wiki/DNS_over_HTTPS)
+
+- `https://dns.quad9.net/dns-query`
+
+**Operator**: [Quad9](https://quad9.net/) - *[Privacy policy](https://quad9.net/privacy/policy/)*
+
+**Purpose**: Provides encrypted domain name resolution.
+
+**Type(s) of data shared**: Domain names of servers you connect to, User Agent, public IP address.
+
+**How often the connection occurs**: Every time you connect to a domain.
+
+**Control**: You can change DNS providers by navigating by setting the value of `network.trr.custom_uri` & `network.trr.uri` in your [`about:config`](about:config) to your preferred provider.
+
+**Or** on **Desktop**, you can change DNS providers by navigating to [`about:preferences#privacy`](about:preferences#privacy) within your web browser, and scrolling to the bottom, where you'll find the `DNS over HTTPS` section. Under `Max Protection` -> `Choose provider:`, you can either select one of our presets:
+
+- **DNS0 (ZERO)** - `https://zero.dns0.eu` - *[Privacy policy](https://www.dns0.eu/privacy)*
+- **DNS0** - `https://dns0.eu` - *[Privacy policy](https://www.dns0.eu/privacy)*
+- **Mullvad (Base)** - `https://base.dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
+- **AdGuard (Public)** - `https://dns.adguard-dns.com/dns-query` - *[Privacy policy](https://adguard.com/privacy.html)*
+- **Mullvad - Unfiltered** - `https://dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
+- **Wikimedia - Unfiltered** - `https://wikimedia-dns.org/dns-query` - *[Privacy policy](https://meta.wikimedia.org/wiki/Wikimedia_DNS#Privacy_policy)*
+- **NextDNS (Public) - Unfiltered** - `https://firefox.dns.nextdns.io/` - *[Privacy policy](https://nextdns.io/privacy)*
+- **AdGuard (Public) - Unfiltered** - `https://unfiltered.adguard-dns.com/dns-query` - *[Privacy policy](https://adguard.com/privacy.html)*
+- **DNS0 - Kids** - `https://kids.dns0.eu` - *[Privacy policy](https://www.dns0.eu/privacy)*
+- **Mullvad (Family)** - `https://family.dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
+- **AdGuard (Public) - Family Protection** - `https://family.adguard-dns.com/dns-query` - *[Privacy policy](https://adguard.com/privacy.html)*
+- **Mullvad (Extended)** - `https://extended.dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
+- **Mullvad (All)** - `https://all.dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
+- **Cloudflare - Malware Protection** - `https://security.cloudflare-dns.com/dns-query` - *[Privacy policy](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/)*
+- **Cloudflare - Unfiltered** - `https://mozilla.cloudflare-dns.com/dns-query` - *[Privacy policy](https://developers.cloudflare.com/1.1.1.1/privacy/cloudflare-resolver-firefox/)*
+- **Cloudflare - Adult Content/Malware Protection** - `https://family.cloudflare-dns.com/dns-query` - *[Privacy policy](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/)*
+
+**Or** you can add your own provider by selecting `Custom`, and entering your desired URL.
+
+You can also disable DNS over HTTPS entirely by setting `network.trr.mode` to `5` in your [`about:config`](about:config), **or** on **Desktop**, you can select `Off` from the same page you just navigated to at [`about:preferences#privacy`](about:preferences#privacy); though disabling DNS over HTTPS is **NOT** recommended.
+
+### [Push Service](https://mozilla-push-service.readthedocs.io/en/latest/)
+
+- `wss://push.services.mozilla.com/`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Provides support for [web push notifications](https://support.mozilla.org/kb/push-notifications-firefox) and [Remote Settings](https://searchfox.org/mozilla-central/rev/97feebcab27f1a92e70ceacaa77211e9eaba0e6e/services/settings/remote-settings.sys.mjs#593-609).
+
+**Type(s) of data shared**: Random identifier *(`dom.push.userAgentID`)*, User Agent, public IP address.
+
+**How often the connection occurs**: Every browser launch, and periodically after.
+
+**Control**: You can disable this functionality by setting the following preferences in your `about:config`:
+
+- `dom.push.connection.enabled` -> `false`
+- `dom.push.userAgentID` -> ``
+
+Note that disabling this feature is **NOT** recommended.
+
+### [Remote Settings](https://remote-settings.readthedocs.io/en/latest/)
+
+- `https://firefox.settings.services.mozilla.com/v1/buckets/blocklists/collections/...`
+- `https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/...`
+- `https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/changeset?_expected=...`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Downloads configurations and databases for [various functionality](https://mozilla-services.github.io/remote-settings-permissions/), including: [Add-on blocklists](https://firefox.settings.services.mozilla.com/v1/buckets/blocklists/collections/addons-bloomfilters/changeset?_expected=0), [Certificate Revocations](https://firefox.settings.services.mozilla.com/v1/buckets/security-state/collections/cert-revocations/changeset?_expected=0), [Certificate Transparency logs](https://firefox.settings.services.mozilla.com/v1/buckets/security-state/collections/ct-logs/changeset?_expected=0), [Intermediate Certificates](https://firefox.settings.services.mozilla.com/v1/buckets/security-state/collections/intermediates/changeset?_expected=0), [Tracking Protection lists](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/tracking-protection-lists/changeset?_expected=0), [Translation models](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-models/changeset?_expected=0), etc.
+
+**Type(s) of data shared**: User Agent, public IP address.
+
+**How often the connection occurs**: Hourly *(`services.settings.poll_interval`)*.
+
+**Control**: You can disable this functionality by setting the following preferences in your [`about:config`](about:config):
+
+- `services.settings.poll_interval` -> `999999999`
+- `services.settings.server` -> ``
+
+Note that disabling this feature is **NOT** recommended.
+
+### [Safe Browsing](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work)
+
+- `https://safebrowsing.ironfoxoss.org/v4/fullHashes:find?$ct=application/x-protobuf&...`
+- `https://safebrowsing.ironfoxoss.org/v4/threatListUpdates:fetch?$ct=application/x-protobuf&...`
+
+**Operator**: [IronFox OSS](https://ironfoxoss.org/) - *[Privacy policy](https://codeberg.org/celenity/Phoenix/wiki/Transparency#google-safe-browsing)*
+
+**Purpose**: Provides real-time protection against malware and phishing *([Proxies `https://safebrowsing.googleapis.com`](https://gitlab.com/ironfox-oss/safebrowsing-proxy))*.
+
+**Type(s) of data shared**: [Partial URL hashes upon potential matches](https://feeding.cloud.geek.nz/posts/how-safe-browsing-works-in-firefox/), User Agent, public IP address.
+
+**How often the connection occurs**: Every browser launch, and every 30 minutes after.
+
+**Control**: You can use Google's standard, unproxied Safe Browsing endpoint by setting the following preferences in your [`about:config`](about:config):
+
+- `browser.safebrowsing.provider.google4.gethashURL` -> `https://safebrowsing.googleapis.com/v4/fullHashes:find?$ct=application/x-protobuf&key=%GOOGLE_SAFEBROWSING_API_KEY%&$httpMethod=POST` - *[Privacy policy](https://policies.google.com/privacy)*
+- `browser.safebrowsing.provider.google4.updateURL` -> `https://safebrowsing.googleapis.com/v4/threatListUpdates:fetch?$ct=application/x-protobuf&key=%GOOGLE_SAFEBROWSING_API_KEY%&$httpMethod=POST` - *[Privacy policy](https://policies.google.com/privacy)*
+
+**Or** on **Desktop**, you can disable Safe Browsing by navigating to [`about:preferences#privacy`](about:preferences#privacy) within your web browser, scrolling to the `Security` section, and unchecking the box to the left of `Block dangerous and deceptive content` *(under `Deceptive Content and Dangerous Software Protection`)*, **or** by setting `browser.safebrowsing.malware.enabled` & `browser.safebrowsing.phishing.enabled` to `false` in your [`about:config`](about:config). On **Android**, you can disable Safe Browsing by instead setting `browser.safebrowsing.features.malware.update` & `browser.safebrowsing.features.phishing.update` to `false` in your [`about:config`](about:config).
+
+Note that disabling Safe Browsing is **NOT** recommended.
+
+### [System Add-on Updates](https://firefox-source-docs.mozilla.org/toolkit/mozapps/extensions/addon-manager/SystemAddons.html#system-add-on-updates)
+
+- `https://archive.mozilla.org/pub/system-addons/...`
+- `https://aus5.mozilla.org/update/3/GMP/...`
+- `https://aus5.mozilla.org/update/3/SystemAddons/...`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Downloads and updates [system add-ons](https://firefox-source-docs.mozilla.org/toolkit/mozapps/extensions/addon-manager/SystemAddons.html).
+
+**Type(s) of data shared**: Browser version, locale, OS, OS version, User Agent, public IP address.
+
+**How often the connection occurs**: Hourly.
+
+**Control**: You can disable this functionality by setting `extensions.systemAddon.update.enabled` & `media.gmp-manager.updateEnabled` to `false` in your [`about:config`](about:config); though this is **NOT** recommended.
+
+### [uBlock Origin](Content-Blocking.md)
+
+- `https://cdn.jsdelivr.net/gh/uBlockOrigin/uAssetsCDN@main/...` - *[Privacy Policy](https://www.jsdelivr.com/terms/privacy-policy)*
+- `https://cdn.statically.io/gh/uBlockOrigin/uAssetsCDN/main/...` - *[Privacy Policy](https://statically.io/policies/privacy/)*
+- `https://filters.adtidy.org/extension/ublock/filters/...` - *[Privacy Policy](https://adguard.com/privacy.html)*
+- `https://gitlab.com/celenityy/BadBlock/-/raw/...` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
+- `https://gitlab.com/celenityy/Phoenix/-/raw/...` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
+- `https://gitlab.com/DandelionSprout/adfilt/-/raw/master/...` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
+- `https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/...` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
+- `https://malware-filter.gitlab.io/urlhaus-filter/urlhaus-filter-ag-online.txt` - *[Privacy Policy](https://about.gitlab.com/privacy/)*
+- `https://malware-filter.pages.dev/urlhaus-filter-ag-online.txt` - *[Privacy Policy](https://www.cloudflare.com/privacypolicy/)*
+- `https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext`
+- `https://publicsuffix.org/list/public_suffix_list.dat` - *[Privacy policy](https://www.mozilla.org/privacy/)*
+- `https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist-basic.txt` - *[Privacy Policy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)*
+- `https://raw.githubusercontent.com/yokoffing/filterlists/main/...` - *[Privacy Policy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)*
+- `https://secure.fanboy.co.nz/...`
+- `https://someonewhocares.org/hosts/hosts`
+- `https://ublockorigin.github.io/uAssets/...` - *[Privacy Policy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)*
+- `https://ublockorigin.github.io/uAssetsCDN/...` - *[Privacy Policy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)*
+- `https://ublockorigin.pages.dev/...` - *[Privacy Policy](https://www.cloudflare.com/privacypolicy/)*
+
+**Purpose**: Downloads and updates for filterlists and other resources in uBlock Origin.
+
+**Type(s) of data shared**: User Agent, public IP address.
+
+**How often the connection occurs**: Periodically.
+
+**Control**: You can disable uBlock Origin from [`about:addons`](about:addons) within your web browser; though doing so is **NOT** recommended.
+
+## Additional
+
+These connections are **NOT** made by default, and result from optional functionality.
+
+### [Firefox Sync](https://www.mozilla.org/firefox/features/sync/)
+
+- `https://api.accounts.firefox.com/v1/account/attached_clients`
+- `https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=...`
+- `https://profile.accounts.firefox.com/v1/avatar/b`
+- `https://profile.accounts.firefox.com/v1/profile`
+- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/.../info/collections`
+- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/.../info/configuration`
+- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/.../storage/clients?batch=true&commit=true`
+- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/.../storage/clients?full=1&limit=1000`
+- `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/.../storage/tabs?batch=true&commit=true`
+- `https://token.services.mozilla.com/1.0/sync/1.5`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Syncs user data.
+
+**Type(s) of data shared**: Types of data specified at [`about:preferences#sync`](about:preferences#sync) *([in encrypted form]((https://hacks.mozilla.org/2018/11/firefox-sync-privacy/))*, User Agent, public IP address.
+
+**How often the connection occurs**: Every browser launch, periodically after, and upon selecting `Sync now` at [`about:preferences#sync`](about:preferences#sync) .
+
+**Control**: You can choose to not use Firefox Sync, **or** on **Desktop**, you can sign-out if you've already set it up from [`about:preferences#sync`](about:preferences#sync). On **Desktop**, you can **also** disable Firefox Sync entirely by setting `identity.fxaccounts.enabled` to `false` in your [`about:config`](about:config).
+
+If preferred, you can also [self-host](https://blog.diego.dev/posts/firefox-sync-server/) Firefox Sync.
+
+### [Geolocation](https://support.mozilla.org/kb/does-firefox-share-my-location-websites)
+
+- `https://api.beacondb.net/v1/geolocate`
+
+**Operator**: [BeaconDB](https://beacondb.net/) - *[Privacy policy](https://beacondb.net/privacy/)*
+
+**Purpose**: Provides geolocation for **Windows**, and serves as a fallback when the system's geolocation provider is unavailable for other platforms.
+
+**Type(s) of data shared**: Strength and general information of nearby cellular towards and Wi-Fi networks *(if available/supported)*, User Agent, public IP address.
+
+**How often the connection occurs**: When/if you grant a website permission to access your location.
+
+**Control**: You can simply choose not to grant websites permission to access your location, **or** you can disable the network geolocation provider entirely by setting `geo.provider.use_mls` to `false` in your [`about:config`](about:config); though doing so **WILL** break geolocation on **Windows**, and may cause issues with geolocation on other platforms if OS geolocation provider is unavailable.
+
+You can also change the network geolocation provider if desired by setting the value of `geo.provider.network.url` to your desired URL in the [`about:config`](about:config).
+
+### *Manual* Add-on Updates *(**DESKTOP**)*
+
+- `https://versioncheck.addons.mozilla.org/update/VersionCheck.php?reqVersion=2&...`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Downloads updates for installed extensions and themes.
+
+**Type(s) of data shared**: Identifiers of installed add-ons, Current versions of installed add-ons, Browser version, User Agent, public IP address.
+
+**How often the connection occurs**: When/if you select the option to `Check for Updates` *(Found when selecting the gear to the right of `Manage Your Extensions`)* from [`about:addons`](about:addons) within your web browser.
+
+**Control**: Don't manually check for updates if preferred.

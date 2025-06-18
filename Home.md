@@ -22,3 +22,4 @@ ___
 - [🤔 Why Firefox?](./Why-Firefox)
 - [🔨 Build](./Build)
 - [🔒 Privacy Notice](./Transparency)
+- [🛜 Network Connections](./Network-Connections)
