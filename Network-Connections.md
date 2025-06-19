@@ -187,14 +187,11 @@ Note that disabling this functionality is **NOT** recommended.
 
 **How often the connection occurs**: Every browser launch, and every 30 minutes after.
 
-**Control**: You can use Google's standard, unproxied Safe Browsing endpoint by setting the following preferences in your [`about:config`](about:config):
+**Control**: You can use Google's standard, unproxied Safe Browsing endpoint instead of the IronFox proxy if preferred, by setting `browser.safebrowsing.provider.google4.lists` to match the value of `browser.safebrowsing.provider.google4.lists.default` in your [`about:config`](about:config).
 
-- `browser.safebrowsing.provider.google4.gethashURL` -> `https://safebrowsing.googleapis.com/v4/fullHashes:find?$ct=application/x-protobuf&key=%GOOGLE_SAFEBROWSING_API_KEY%&$httpMethod=POST` - *[Privacy policy](https://policies.google.com/privacy)*
-- `browser.safebrowsing.provider.google4.updateURL` -> `https://safebrowsing.googleapis.com/v4/threatListUpdates:fetch?$ct=application/x-protobuf&key=%GOOGLE_SAFEBROWSING_API_KEY%&$httpMethod=POST` - *[Privacy policy](https://policies.google.com/privacy)*
+**Or**, to disable Safe Browsing entirely:
 
-**Or**:
-
-- On **Desktop**, you can disable Safe Browsing by navigating to [`about:preferences#privacy`](about:preferences#privacy) within your web browser, scrolling to the `Security` section, and unchecking the box to the left of `Block dangerous and deceptive content` *(under `Deceptive Content and Dangerous Software Protection`)*, **or** by setting `browser.safebrowsing.malware.enabled` & `browser.safebrowsing.phishing.enabled` to `false` in your [`about:config`](about:config).
+- On **Desktop**, you can disable Safe Browsing by navigating to [`about:preferences#privacy`](about:preferences#privacy), scrolling down to the `Security` section, and unchecking the box to the left of `Block dangerous and deceptive content` *(under `Deceptive Content and Dangerous Software Protection`)*, **or** you can set `browser.safebrowsing.malware.enabled` & `browser.safebrowsing.phishing.enabled` to `false` in your [`about:config`](about:config).
 - On **Android**, you can disable Safe Browsing by setting `browser.safebrowsing.features.malware.update` & `browser.safebrowsing.features.phishing.update` to `false` in your [`about:config`](about:config).
 
 Note that disabling Safe Browsing is **NOT** recommended.
