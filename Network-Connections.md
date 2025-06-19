@@ -22,7 +22,7 @@ If you install add-ons from outside of the AMO *(`addons.mozilla.org`)*, you may
 
 **How often the connection occurs**: Hourly *(`extensions.update.interval`)*.
 
-**Control**: You can disable add-on updates globally by setting `extensions.update.autoUpdateDefault` to `false` in your [`about:config`](about:config), **or** on **Desktop**, you can disable add-on updates by navigating to [`about:addons`](about:addons), selecting the gear to the right of `Manage Your Extensions`, and unselecting `Update Add-ons Automatically`.
+**Control**: You can disable add-on updates globally by setting `extensions.update.enabled` to `false` in your [`about:config`](about:config).
 
 You can also disable updates for individual add-ons by setting `extensions.{GUID}.update.enabled` to `false` in your [`about:config`](about:config), replacing `{GUID}` with the ID of your desired add-on *(IDs of your installed extensions can be found at [`about:support`](about:support))*. **For example**: if I wanted to disable updates for uBlock Origin, I would set `extensions.uBlock0@raymondhill.net.update.enabled` to `false`. **Or** on **Desktop**, you can disable updates for individual add-ons by navigating to [`about:addons`](about:addons), selecting your desired add-on, and selecting `Off` to the right of `Allow automatic updates`.
 
@@ -63,7 +63,7 @@ Note that disabling this feature is **NOT** recommended.
 
 **How often the connection occurs**: Every browser launch, and periodically after.
 
-**Control**: This request can be disabled by appending `,content-signature-2.cdn.mozilla.net` to the value of `network.dns.localDomains` in your [`about:config`](about:config), or by blocking it on the network level; though it is **NOT** recommended to disable or block this connection.
+**Control**: This request can be disabled by appending `,content-signature-2.cdn.mozilla.net` to the value of `network.dns.localDomains` in your [`about:config`](about:config) *(or by blocking `content-signature-2.cdn.mozilla.net` on the network level)*; though it is **NOT** recommended to disable or block this connection.
 
 ### [DNS over HTTPS](https://wikipedia.org/wiki/DNS_over_HTTPS)
 
@@ -156,12 +156,23 @@ Note that disabling this feature is **NOT** recommended.
 
 **How often the connection occurs**: Hourly *(`services.settings.poll_interval`)*.
 
-**Control**: You can disable this functionality by setting the following preferences in your [`about:config`](about:config):
+**Control**: This functionality can be disabled globally by setting the following preferences in your [`about:config`](about:config):
 
 - `services.settings.poll_interval` -> `999999999`
 - `services.settings.server` -> ` `
 
-Note that disabling this feature is **NOT** recommended.
+You'll **also** need to append `,firefox.settings.services.mozilla.com,firefox-settings-attachments.cdn.mozilla.net` to the value of `network.dns.localDomains` in your [`about:config`](about:config) *(or you can block `firefox.settings.services.mozilla.com` & `firefox-settings-attachments.cdn.mozilla.net` on the network level)*; though it is **NOT** recommended to disable or block this functionality.
+
+You can also disable certain individual parts of this functionality if desired by setting the following preferences in your [`about:config`](about:config):
+
+- **[Add-on blocklists](https://support.mozilla.org/kb/add-ons-cause-issues-are-on-blocklist)**: `extensions.blocklist.enabled` -> `false`
+- **[CRLite](https://blog.mozilla.org/security/2020/01/09/crlite-part-1-all-web-pki-revocations-compressed/) filters**: `security.remote_settings.crlite_filters.enabled` -> `false`
+- **Fingerprinting Protection Overrides**: `privacy.fingerprintingProtection.remoteOverrides.enabled` -> `false` *(Note that the overrides may still be fetched with this pref disabled; your browser will just ignore them)*
+- **[Intermediate certificate](https://support.globalsign.com/ca-certificates/intermediate-certificates/overview-intermediate-certificates) downloads**: `security.remote_settings.intermediates.enabled` -> `false`
+- **[Restricted domain](https://support.mozilla.org/kb/quarantined-domains)** lists: `extensions.remoteSettings.disabled` -> `true`
+- **[Tracking blocklists](https://support.mozilla.org/kb/trackers-and-scripts-firefox-blocks-enhanced-track)**: `browser.safebrowsing.provider.mozilla.lists` -> `disabled`
+
+Note that disabling this functionality is **NOT** recommended.
 
 ### [Safe Browsing](https://support.mozilla.org/kb/how-does-phishing-and-malware-protection-work)
 
