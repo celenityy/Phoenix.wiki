@@ -12,6 +12,8 @@ These connections are made **by default**, out of the box.
 
 - `https://versioncheck-bg.addons.mozilla.org/update/VersionCheck.php?reqVersion=2&*`
 
+If you install add-ons from outside of the AMO *(`addons.mozilla.org`)*, you may notice additional connections to other servers as part of this functionality *(as specified by the extension(s) you install)*.
+
 **Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
 
 **Purpose**: Downloads updates for installed extensions and themes.
@@ -20,9 +22,11 @@ These connections are made **by default**, out of the box.
 
 **How often the connection occurs**: Hourly *(`extensions.update.interval`)*.
 
-**Control**: You can disable this functionality by setting `extensions.update.autoUpdateDefault` to `false` in your [`about:config`](about:config), **or** on **Desktop**, you can disable it by navigating to [`about:addons`](about:addons), selecting the gear to the right of `Manage Your Extensions`, and unselecting `Update Add-ons Automatically`.
+**Control**: You can disable add-on updates globally by setting `extensions.update.autoUpdateDefault` to `false` in your [`about:config`](about:config), **or** on **Desktop**, you can disable add-on updates by navigating to [`about:addons`](about:addons), selecting the gear to the right of `Manage Your Extensions`, and unselecting `Update Add-ons Automatically`.
 
-Note that disabling this feature is **NOT** recommended.
+You can also disable updates for individual add-ons by setting `extensions.{GUID}.update.enabled` to `false` in your [`about:config`](about:config), replacing `{GUID}` with the ID of your desired add-on *(IDs of your installed extensions can be found at [`about:support`](about:support))*. **For example**: if I wanted to disable updates for uBlock Origin, I would set `extensions.uBlock0@raymondhill.net.update.enabled` to `false`. **Or** on **Desktop**, you can disable updates for individual add-ons by navigating to [`about:addons`](about:addons), selecting your desired add-on, and selecting `Off` to the right of `Allow automatic updates`.
+
+Note that disabling add-on updates is **NOT** recommended.
 
 ### [Application Update Service](https://firefox-source-docs.mozilla.org/toolkit/mozapps/update/docs/InAppUpdateProcess.html) *(**DESKTOP**)*
 
@@ -105,7 +109,7 @@ You can also disable DNS over HTTPS entirely by setting `network.trr.mode` to `5
 - `http://r10.o.lencr.org/` - *[Privacy policy](https://letsencrypt.org/privacy/)*
 - `http://r11.o.lencr.org/` - *[Privacy policy](https://letsencrypt.org/privacy/)*
 
-You may also notice connections to other parties as part of this functionality *(as specified by website operators)*, but the above are known to result from default connections.
+You may also notice connections to additional servers as part of this functionality *(as specified by website operators)*, but the above specifically are known to result from default connections.
 
 **Purpose**: Validates HTTPS certificates.
 
@@ -233,6 +237,22 @@ Note that disabling Safe Browsing is **NOT** recommended.
 
 The following are **optional**, **non-standard** connections your browser with Phoenix might make, depending on the features you decide to use.
 
+### [Android debugging](https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/index.html#connecting-to-a-remote-device) *(**DESKTOP**)*
+
+- `https://ftp.mozilla.org/pub/labs/devtools/adb-extension/*`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Installs the `Firefox DevTools ADB Extension` to provide support for debugging Firefox-based Android web browsers.
+
+**Type(s) of data shared**: OS, User Agent, public IP address.
+
+**How often the connection occurs**: When/if you select the option to `Enable USB Devices` *(under `Connect a Device`)* from [`about:debugging#/setup`](about:debugging#/setup), and hourly *(`extensions.update.interval`)* after.
+
+**Control**: You can choose to not install the `Firefox DevTools ADB Extension` by not selecting the option to `Enable USB Devices`.
+
+You can also disable updates for the `Firefox DevTools ADB Extension` by setting `extensions.adb@mozilla.org.update.enabled` to `false` in your [`about:config`](about:config), **or**, you can disable updates for the for the `Firefox DevTools ADB Extension` by navigating to [`about:addons`](about:addons), selecting `Firefox DevTools ADB Extension`, and selecting `Off` to the right of `Allow automatic updates`. Note that disabling updates for the `Firefox DevTools ADB Extension` is **NOT** recommended.
+
 ### [Firefox Sync](https://www.mozilla.org/firefox/features/sync/)
 
 - `https://api.accounts.firefox.com/v1/account/attached_clients`
@@ -285,7 +305,7 @@ You can also change the network geolocation provider if desired by setting the v
 
 **Type(s) of data shared**: Identifiers of installed add-ons, Current versions of installed add-ons, Browser version, User Agent, public IP address.
 
-**How often the connection occurs**: When/if you select the option to `Check for Updates` *(Found when selecting the gear to the right of `Manage Your Extensions`)* from [`about:addons`](about:addons) within your web browser.
+**How often the connection occurs**: When/if you select the option to `Check for Updates` *(Found when selecting the gear to the right of `Manage Your Extensions`)* from [`about:addons`](about:addons).
 
 **Control**: You can avoid manually checking for updates, if desired.
 
@@ -299,7 +319,7 @@ You can also change the network geolocation provider if desired by setting the v
 
 **Type(s) of data shared**: User Agent, public IP address.
 
-**How often the connection occurs**: Every browser launch, and upon setting the `browser.newtabpage.activity-stream.newtabWallpapers.v2.enabled` preference in your [`about:config`](about:config) to `true`.
+**How often the connection occurs**: Upon setting the `browser.newtabpage.activity-stream.newtabWallpapers.v2.enabled` preference in your [`about:config`](about:config) to `true`, and every browser launch after.
 
 **Control**: You can avoid setting `browser.newtabpage.activity-stream.newtabWallpapers.v2.enabled` to `true` in your [`about:config`](about:config), or set it to `false` if you previously enabled it.
 
@@ -313,6 +333,6 @@ You can also change the network geolocation provider if desired by setting the v
 
 **Type(s) of data shared**: User Agent, public IP address.
 
-**How often the connection occurs**: Every browser launch, and upon setting the `browser.newtabpage.activity-stream.showWeather` preference in your [`about:config`](about:config) to `true`, **or** upon enabling `Weather` on your [`about:home`](about:home) or [`about:preferences#home`](about:preferences#home).
+**How often the connection occurs**: Upon setting the `browser.newtabpage.activity-stream.showWeather` preference in your [`about:config`](about:config) to `true`, **or** upon enabling `Weather` on your [`about:home`](about:home) or [`about:preferences#home`](about:preferences#home), and every browser launch after.
 
 **Control**: You can avoid setting `browser.newtabpage.activity-stream.showWeather` to `true` in your [`about:config`](about:config), or set it to `false` if you previously enabled it. **Or** you can toggle `Weather` to `false` by selecting the gear on the bottom right on your [`about:home`](about:home), **or** you can uncheck the box to the left of `Weather` at [`about:preferences#home`](about:preferences#home).
