@@ -169,7 +169,7 @@ You can also disable certain individual parts of this functionality if desired b
 - **[CRLite](https://blog.mozilla.org/security/2020/01/09/crlite-part-1-all-web-pki-revocations-compressed/) filters**: `security.remote_settings.crlite_filters.enabled` -> `false`
 - **Fingerprinting Protection Overrides**: `privacy.fingerprintingProtection.remoteOverrides.enabled` -> `false` *(Note that the overrides may still be fetched with this pref disabled; your browser will just ignore them)*
 - **[Intermediate certificate](https://support.globalsign.com/ca-certificates/intermediate-certificates/overview-intermediate-certificates) downloads**: `security.remote_settings.intermediates.enabled` -> `false`
-- **[Restricted domain](https://support.mozilla.org/kb/quarantined-domains)** lists: `extensions.remoteSettings.disabled` -> `true`
+- **[Restricted domain](https://support.mozilla.org/kb/quarantined-domains) lists**: `extensions.remoteSettings.disabled` -> `true`
 - **[Tracking blocklists](https://support.mozilla.org/kb/trackers-and-scripts-firefox-blocks-enhanced-track)**: `browser.safebrowsing.provider.mozilla.lists` -> `disabled`
 
 Note that disabling this functionality is **NOT** recommended.
