@@ -187,7 +187,7 @@ Note that disabling this functionality is **NOT** recommended.
 
 **How often the connection occurs**: Every browser launch, and every 30 minutes after.
 
-**Control**: You can use Google's standard, unproxied Safe Browsing endpoint instead of the IronFox proxy if preferred, by setting `browser.safebrowsing.provider.google4.lists` to match the value of `browser.safebrowsing.provider.google4.lists.default` in your [`about:config`](about:config).
+**Control**: You can use Google's standard, unproxied Safe Browsing endpoint instead of the IronFox proxy if preferred, by setting `browser.safebrowsing.provider.google4.lists` to **match** the value of `browser.safebrowsing.provider.google4.lists.default` in your [`about:config`](about:config).
 
 **Or**, to disable Safe Browsing entirely:
 
