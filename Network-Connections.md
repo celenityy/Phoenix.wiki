@@ -36,7 +36,7 @@ Note that disabling add-on updates is **NOT** recommended.
 
 **Purpose**: Downloads application updates, and language packs.
 
-**Type(s) of data shared**: Browser version, locale, OS, OS version, User Agent, public IP address.
+**Type(s) of data shared**: Browser version, locale, OS, OS architecture, OS version, User Agent, public IP address.
 
 **How often the connection occurs**: Hourly *(`app.update.background.interval` & `app.update.interval`)*.
 
@@ -102,6 +102,21 @@ Note that disabling this feature is **NOT** recommended.
 
 You can also disable DNS over HTTPS entirely by setting `network.trr.mode` to `5` in your [`about:config`](about:config), **or** on **Desktop**, you can select `Off` from the same page you just navigated to at [`about:preferences#privacy`](about:preferences#privacy); though disabling DNS over HTTPS is **NOT** recommended.
 
+### Initial add-on installation *(**DESKTOP**)*
+
+- `https://addons.mozilla.org/firefox/downloads/latest/@testpilot-containers/latest.xpi`
+- `https://addons.mozilla.org/firefox/downloads/latest/uBlock0@raymondhill.net/latest.xpi`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Downloads and installs the [Firefox Multi-Account Containers](https://addons.mozilla.org/addon/multi-account-containers/) and [uBlock Origin](https://addons.mozilla.org/addon/ublock-origin/) extensions.
+
+**Type(s) of data shared**: User Agent, public IP address.
+
+**How often the connection occurs**: Once, on initial set-up.
+
+**Control**: This request can be disabled by appending `,addons.mozilla.org` to the value of `network.dns.localDomains` in your [`about:config`](about:config) *(or by blocking `addons.mozilla.org` on the network level)*; though it is **NOT** recommended to disable or block this connection.
+
 ### [Online Certificate Status Protocol (OCSP) Checks](https://wikipedia.org/wiki/Online_Certificate_Status_Protocol)
 
 - `http://ocsp.digicert.com/` - *[Privacy policy](https://privacy.digicert.com/policies/)*
@@ -146,6 +161,7 @@ Note that disabling this feature is **NOT** recommended.
 - `https://firefox.settings.services.mozilla.com/v1/buckets/security-state/collections/*`
 - `https://firefox-settings-attachments.cdn.mozilla.net/bundles/security-state--intermediates.zip`
 - `https://firefox-settings-attachments.cdn.mozilla.net/bundles/startup.json.mozlz4`
+- `https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/tracking-protection-lists/*`
 - `https://firefox-settings-attachments.cdn.mozilla.net/security-state-staging/cert-revocations/*`
 
 **Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
@@ -199,18 +215,17 @@ Note that disabling Safe Browsing is **NOT** recommended.
 ### [System Add-on Updates](https://firefox-source-docs.mozilla.org/toolkit/mozapps/extensions/addon-manager/SystemAddons.html#system-add-on-updates)
 
 - `https://archive.mozilla.org/pub/system-addons/*`
-- `https://aus5.mozilla.org/update/3/GMP/*`
 - `https://aus5.mozilla.org/update/3/SystemAddons/*`
 
 **Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
 
 **Purpose**: Downloads and updates [system add-ons](https://firefox-source-docs.mozilla.org/toolkit/mozapps/extensions/addon-manager/SystemAddons.html).
 
-**Type(s) of data shared**: Browser version, locale, OS, OS version, User Agent, public IP address.
+**Type(s) of data shared**: Browser version, locale, OS, OS architecture, OS version, User Agent, public IP address.
 
 **How often the connection occurs**: Hourly.
 
-**Control**: You can disable this functionality by setting `extensions.systemAddon.update.enabled` & `media.gmp-manager.updateEnabled` to `false` in your [`about:config`](about:config); though this is **NOT** recommended.
+**Control**: You can disable this functionality by setting `extensions.systemAddon.update.enabled` to `false` in your [`about:config`](about:config); though this is **NOT** recommended.
 
 ### [uBlock Origin](Content-Blocking.md)
 
@@ -253,7 +268,7 @@ The following are **optional**, **non-standard** connections your browser with P
 
 **Purpose**: Installs the `Firefox DevTools ADB Extension` to provide support for debugging Firefox-based Android web browsers.
 
-**Type(s) of data shared**: OS, User Agent, public IP address.
+**Type(s) of data shared**: OS, OS architecture, User Agent, public IP address.
 
 **How often the connection occurs**: When/if you select the option to `Enable USB Devices` *(under `Connect a Device`)* from [`about:debugging#/setup`](about:debugging#/setup), and hourly *(`extensions.update.interval`)* after.
 
@@ -330,6 +345,20 @@ You can also change the network geolocation provider if desired by setting the v
 **How often the connection occurs**: Upon setting the `browser.newtabpage.activity-stream.newtabWallpapers.v2.enabled` preference in your [`about:config`](about:config) to `true`, and every browser launch after.
 
 **Control**: You can avoid setting `browser.newtabpage.activity-stream.newtabWallpapers.v2.enabled` to `true` in your [`about:config`](about:config), or set it to `false` if you previously enabled it.
+
+### [Password Breach Alerts](https://support.mozilla.org/kb/firefox-password-manager-alerts-breached-websites) *(**DESKTOP**)*
+
+- `https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/fxmonitor-breaches/changeset?_expected=...`
+
+**Operator**: [Mozilla](https://www.mozilla.org/) - *[Privacy policy](https://www.mozilla.org/privacy/)*
+
+**Purpose**: Downloads [information regarding data breaches](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/fxmonitor-breaches/changeset?_expected=0) to notify users if their information has been compromised.
+
+**Type(s) of data shared**: User Agent, public IP address.
+
+**How often the connection occurs**: Periodically if the Password Manager is enabled, which is done by checking the box to the left of `Ask to save passwords` *(under the `Passwords` section)* at [`about:preferences#privacy`](about:preferences#privacy), **or** by setting `signon.rememberSignons` to `true` in your [`about:config`](about:config).
+
+**Control**: You can disable this functionality by unchecking the box to the left of `Show alerts about passwords for breached websites` *(under the `Passwords` section)* at [`about:preferences#privacy`](about:preferences#privacy), **or** by setting `signon.management.page.breach-alerts.enabled` to `false` in your [`about:config`](about:config).
 
 ### [Weather](https://support.mozilla.org/kb/how-it-works-firefox-weather) *(**DESKTOP**)*
 
