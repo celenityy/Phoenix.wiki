@@ -12,25 +12,24 @@ You can configure DNS over HTTPS from the UI under the **`DNS over HTTPS`** sect
 
 ## about:config
 
-**To change providers**: set the values of **`network.trr.custom_uri`** & **`network.trr.uri`** to the URL of your preferred provider.
+**To change providers**: set the values of **`network.trr.uri`** to the URL of your preferred provider.
 
 Example: `https://dns.quad9.net/dns-query`.
 
-**To disable DNS over HTTPS entirely**: set the value of **`network.trr.mode`** to **`5`**.
+**To use your system's DNS resolver instead** *and only use DoH if supported by your resolver)*: set the value of **`network.trr.mode`** to **`0`**.
 
 ## user.js
 
 **To change providers**: Add the following to your `user.js` file, **replacing `https://dns.quad9.net/dns-query` with the URL of your preferred provider**:
 
 ```sh
-user_pref("network.trr.custom_uri", "https://dns.quad9.net/dns-query");
 user_pref("network.trr.uri", "https://dns.quad9.net/dns-query");
 ```
 
-**To disable DNS over HTTPS entirely**: Add the following to your `user.js` file:
+**To use your system's DNS resolver instead** *and only use DoH if supported by your resolver)*: Add the following to your `user.js` file:
 
 ```sh
-user_pref("network.trr.mode", 5);
+user_pref("network.trr.mode", 0);
 ```
 
 ## Bootstrap
