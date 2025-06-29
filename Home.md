@@ -16,8 +16,6 @@ ___
 - [🫂 Comparison Table](./Comparison)
 - [➕ Extensions](./Extensions)
 - [🛑 Content Blocking](./Content-Blocking)
-- [🔎 Search](./Search)
-- [⭐ Recommended Extensions](./Recommended-Extensions)
 - [💀 Removed Preferences](./Removed-Prefs)
 - [🤔 Why Firefox?](./Why-Firefox)
 - [🔨 Build](./Build)
