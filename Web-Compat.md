@@ -108,6 +108,8 @@ www.**chess.com** - Requires `javascript.options.wasm` set to `true` for core fu
 
 www.**chipotle.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
 
+www.**cineby.app** - Requires `javascript.options.wasm` set to `true` and `network.http.referer.XOriginPolicy` set to `0` for video playback *(https://codeberg.org/celenity/Phoenix/issues/156)*
+
 app.**cinny.in** - Requires `javascript.options.wasm` set to `true` for core functionality
 
 **cloutgist.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for URL shortening *(https://codeberg.org/celenity/Phoenix/issues/91)*
