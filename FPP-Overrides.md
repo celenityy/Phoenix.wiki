@@ -42,7 +42,6 @@ This page is meant to serve as a reference and document the FPP overrides we set
 // Bahn Experte (bahn.expert) - Disables timezone spoofing (-JSDateTimeUTC) by default - https://codeberg.org/celenity/Phoenix/issues/157
 // Bluesky (bsky.app) - Allows (randomized) first party canvas data extraction (-CanvasExtractionBeforeUserInputIsBlocked & -CanvasImageExtractionPrompt) - Breaks uploading profile pictures... - In third party contexts: Enables timezone spoofing (+JSDateTimeUTC) as it doesn't need access, and spoofs CSS `prefers-color-scheme` (+CSSPrefersColorScheme)
 // Brave Search (brave.com) - Allows (randomized) first party canvas data extraction (-CanvasExtractionBeforeUserInputIsBlocked & -CanvasImageExtractionPrompt) - Causes display issues on Maps
-// Cake Pay (cakepay.com) - Disables spoofing WebGL renderer info (-WebGLRenderInfo) - https://codeberg.org/celenity/Phoenix/issues/143, + blocks (randomized) canvas data extraction before user input (+CanvasExtractionBeforeUserInputIsBlocked & +CanvasImageExtractionPrompt), as it doesn't need access and attempts to prompt users for it on desktop...
 // Chipotle (chipotle.com) - Disables timezone spoofing (-JSDateTimeUTC) for order confirmation/estimated arrival times
 // Cinny (cinny.in) - Disables timezone spoofing (-JSDateTimeUTC)
 // Cinny (pendora.io) - Disables timezone spoofing (-JSDateTimeUTC)
@@ -112,7 +111,6 @@ This page is meant to serve as a reference and document the FPP overrides we set
 // Pogo (pogospike.com) - Allows canvas data extraction (-CanvasExtractionBeforeUserInputIsBlocked & -CanvasImageExtractionPrompt) - Fixes display issues (ex. https://www.pogo.com/games/word-whomp/play)
 // Pornhub (pornhub.com) - Allows (randomized) first and third party canvas data extraction (-CanvasExtractionBeforeUserInputIsBlocked, -CanvasExtractionFromThirdPartiesIsBlocked, & -CanvasImageExtractionPrompt) - Breaks thumbnail seeking
 // Proton Mail (proton.me) - Disables timezone spoofing (-JSDateTimeUTC)
-// PSA Bypass Link (moviezapiya.fun) - Disables spoofing WebGL renderer info (-WebGLRenderInfo) - https://codeberg.org/celenity/Phoenix/issues/95, + enables timezone spoofing (+JSDateTimeUTC) as it doesn't need access
 // Reddit (redd.it) - In third party contexts: Enables timezone spoofing (+JSDateTimeUTC) as it doesn't need access, and spoofs CSS `prefers-color-scheme` (+CSSPrefersColorScheme)
 // Reddit (reddit.com) - Blocks (randomized) canvas data extraction before user input (+CanvasExtractionBeforeUserInputIsBlocked & +CanvasImageExtractionPrompt), as it doesn't need access and attempts to prompt users for it on desktop... - In third party contexts: Enables timezone spoofing (+JSDateTimeUTC) as it doesn't need access, and spoofs CSS `prefers-color-scheme` (+CSSPrefersColorScheme)
 // Reddit (redditmedia.com) - Blocks (randomized) canvas data extraction before user input (+CanvasExtractionBeforeUserInputIsBlocked & +CanvasImageExtractionPrompt), as it doesn't need access and attempts to prompt users for it on desktop... - In third party contexts: Enables timezone spoofing (+JSDateTimeUTC) as it doesn't need access, and spoofs CSS `prefers-color-scheme` (+CSSPrefersColorScheme)
@@ -181,7 +179,6 @@ This page is meant to serve as a reference and document the FPP overrides we set
 // Bahn Experte (bahn.expert) - Disables timezone spoofing (-JSDateTimeUTC) by default - https://codeberg.org/celenity/Phoenix/issues/157
 // Barnes & Noble (barnesandnoble.com) - Disables spoofing screen coordinates (-ScreenRect) for account sign-in
 // Bluesky (bsky.app) - In third party contexts: Enables timezone spoofing (+JSDateTimeUTC) as it doesn't need access, and spoofs CSS `prefers-color-scheme` (+CSSPrefersColorScheme)
-// Cake Pay (cakepay.com) - Disables spoofing WebGL renderer info (-WebGLRenderInfo) - https://codeberg.org/celenity/Phoenix/issues/143, + blocks (randomized) canvas data extraction before user input (+CanvasExtractionBeforeUserInputIsBlocked), as it doesn't need access and attempts to prompt users for it..
 // Chipotle (chipotle.com) - Disables timezone spoofing (-JSDateTimeUTC) for order confirmation/estimated arrival times
 // Cinny (cinny.in) - Disables timezone spoofing (-JSDateTimeUTC)
 // Cinny (pendora.io) - Disables timezone spoofing (-JSDateTimeUTC)
@@ -240,7 +237,6 @@ This page is meant to serve as a reference and document the FPP overrides we set
 // Pogo (pogo.com) - Allows `pogospike.com` to prompt for permission to extract canvas data (-CanvasExtractionFromThirdPartiesIsBlocked) - Fixes display issues (ex. https://www.pogo.com/games/word-whomp/play)
 // Pornhub (pornhub.com) - Allows to prompt for permission to extract canvas data (-CanvasExtractionFromThirdPartiesIsBlocked) in third party contexts - Breaks thumbnail seeking
 // Proton Mail (proton.me) - Disables timezone spoofing (-JSDateTimeUTC)
-// PSA Bypass Link (moviezapiya.fun) - Disables spoofing WebGL renderer info (-WebGLRenderInfo) - https://codeberg.org/celenity/Phoenix/issues/95, + enables timezone spoofing (+JSDateTimeUTC) as it doesn't need access
 // Reddit (redd.it) - In third party contexts: Enables timezone spoofing (+JSDateTimeUTC) as it doesn't need access, and spoofs CSS `prefers-color-scheme` (+CSSPrefersColorScheme)
 // Reddit (reddit.com) - Blocks (randomized) canvas data extraction before user input (+CanvasExtractionBeforeUserInputIsBlocked), as it doesn't need access and attempts to prompt users for it on desktop... - In third party contexts: Enables timezone spoofing (+JSDateTimeUTC) as it doesn't need access, and spoofs CSS `prefers-color-scheme` (+CSSPrefersColorScheme)
 // Reddit (redditmedia.com) - Blocks (randomized) canvas data extraction before user input (+CanvasExtractionBeforeUserInputIsBlocked), as it doesn't need access and attempts to prompt users for it on desktop... - In third party contexts: Enables timezone spoofing (+JSDateTimeUTC) as it doesn't need access, and spoofs CSS `prefers-color-scheme` (+CSSPrefersColorScheme)
