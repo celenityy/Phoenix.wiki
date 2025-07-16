@@ -55,7 +55,7 @@ Note that this list is not exhaustive...
 - Enables global toggles for controlling the camera/microphone in WebRTC
 - Enables [SmartBlock](https://blog.mozilla.org/security/2021/03/23/introducing-smartblock/), with support for embeds/placeholders to make certain resources click to load
 - Enables [State Partitioning](https://developer.mozilla.org/docs/Web/Privacy/State_Partitioning)
-- Enables [Strict Enhanced Tracking Protection *(ETP Strict)*](https://support.mozilla.org/kb/enhanced-tracking-protection-firefox-desktop?as=u#w_strict-enhanced-tracking-protection)
+- Enables [Strict Enhanced Tracking Protection *(ETP Strict)*](https://support.mozilla.org/kb/enhanced-tracking-protection-firefox-desktop#w_strict-enhanced-tracking-protection)
 - Enables [Total Cookie Protection (dFPI)](https://blog.mozilla.org/security/2021/02/23/total-cookie-protection/)
 - Explicitly disables [EDNS Client Subnet (ECS)](https://wikipedia.org/wiki/EDNS_Client_Subnet) for [DNS over HTTPS](https://support.mozilla.org/kb/dns-over-https)
 - Explicitly disables [Hyperlink Auditing *(Click Tracking)*](https://www.bleepingcomputer.com/news/software/major-browsers-to-prevent-disabling-of-click-tracking-privacy-risk/)
