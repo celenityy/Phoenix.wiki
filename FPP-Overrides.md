@@ -45,7 +45,6 @@ This page is meant to serve as a reference and document the FPP overrides we set
 // Chipotle (chipotle.com) - Disables timezone spoofing (-JSDateTimeUTC) for order confirmation/estimated arrival times
 // Cinny (cinny.in) - Disables timezone spoofing (-JSDateTimeUTC)
 // Cinny (pendora.io) - Disables timezone spoofing (-JSDateTimeUTC)
-// Cinny/Element (transfem.dev) - Disables timezone spoofing (-JSDateTimeUTC)
 // Cinny/SchildiChat (the-apothecary.club) - Disables timezone spoofing (-JSDateTimeUTC)
 // City Barbeque (citybbq.com) - Disables timezone spoofing (-JSDateTimeUTC) for estimated delivery times
 // Cloudflare (cloudflare.com) - Blocks (randomized) canvas data extraction before user input (+CanvasExtractionBeforeUserInputIsBlocked & +CanvasImageExtractionPrompt), as it doesn't need access and attempts to prompt users for it on desktop..., + enables timezone spoofing (+JSDateTimeUTC) as it doesn't need access - and additionally, in third party contexts: spoofs CSS `prefers-color-scheme` (+CSSPrefersColorScheme), and spoofs frame rate (+FrameRate)
@@ -182,7 +181,6 @@ This page is meant to serve as a reference and document the FPP overrides we set
 // Chipotle (chipotle.com) - Disables timezone spoofing (-JSDateTimeUTC) for order confirmation/estimated arrival times
 // Cinny (cinny.in) - Disables timezone spoofing (-JSDateTimeUTC)
 // Cinny (pendora.io) - Disables timezone spoofing (-JSDateTimeUTC)
-// Cinny/Element (transfem.dev) - Disables timezone spoofing (-JSDateTimeUTC)
 // Cinny/SchildiChat (the-apothecary.club) - Disables timezone spoofing (-JSDateTimeUTC)
 // City Barbeque (citybbq.com) - Disables timezone spoofing (-JSDateTimeUTC) for estimated delivery times
 // Cloudflare (cloudflare.com) - Blocks canvas data extraction before user input (+CanvasExtractionBeforeUserInputIsBlocked), to prevent it from prompting users despite not needing the permission..., + enables timezone spoofing (+JSDateTimeUTC) as it doesn't need access- and additionally, in third party contexts: spoofs CSS `prefers-color-scheme` (+CSSPrefersColorScheme) & spoofs frame rate (+FrameRate)
