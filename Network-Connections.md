@@ -81,22 +81,19 @@ Note that disabling this feature is **NOT** recommended.
 
 **Or** on **Desktop**, you can change DNS providers by navigating to [`about:preferences#privacy`](about:preferences#privacy) and scrolling to the bottom, where you'll find the `DNS over HTTPS` section. Under `Max Protection` -> `Choose provider:`, you can either select one of our presets:
 
-- **DNS0 (ZERO)** - `https://zero.dns0.eu` - *[Privacy policy](https://www.dns0.eu/privacy)*
+- **AdGuard** - `https://dns.adguard-dns.com/dns-query` - *[Privacy policy](https://adguard.com/privacy.html)*
+- **AdGuard (Unfiltered)** - `https://unfiltered.adguard-dns.com/dns-query` - *[Privacy policy](https://adguard.com/privacy.html)*
+- **Cloudflare** - `https://mozilla.cloudflare-dns.com/dns-query` - *[Privacy policy](https://developers.cloudflare.com/1.1.1.1/privacy/cloudflare-resolver-firefox/)*
+- **Cloudflare (Malware Protection)** - `https://security.cloudflare-dns.com/dns-query` - *[Privacy policy](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/)*
 - **DNS0** - `https://dns0.eu` - *[Privacy policy](https://www.dns0.eu/privacy)*
+- **DNS0 (ZERO)** - `https://zero.dns0.eu` - *[Privacy policy](https://www.dns0.eu/privacy)*
+- **DNS4EU (Ad Blocking)** - `https://noads.joindns4.eu/dns-query` - *[Privacy policy](https://www.joindns4.eu/privacy-policy)*
+- **DNS4EU (Protective)** - `https://protective.joindns4.eu/dns-query` - *[Privacy policy](https://www.joindns4.eu/privacy-policy)*
+- **DNS4EU (Unfiltered)** - `https://unfiltered.joindns4.eu/dns-query` - *[Privacy policy](https://www.joindns4.eu/privacy-policy)*
 - **Mullvad (Base)** - `https://base.dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
-- **AdGuard (Public)** - `https://dns.adguard-dns.com/dns-query` - *[Privacy policy](https://adguard.com/privacy.html)*
-- **Mullvad - Unfiltered** - `https://dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
-- **Wikimedia - Unfiltered** - `https://wikimedia-dns.org/dns-query` - *[Privacy policy](https://meta.wikimedia.org/wiki/Wikimedia_DNS#Privacy_policy)*
-- **NextDNS (Public) - Unfiltered** - `https://firefox.dns.nextdns.io/` - *[Privacy policy](https://nextdns.io/privacy)*
-- **AdGuard (Public) - Unfiltered** - `https://unfiltered.adguard-dns.com/dns-query` - *[Privacy policy](https://adguard.com/privacy.html)*
-- **DNS0 - Kids** - `https://kids.dns0.eu` - *[Privacy policy](https://www.dns0.eu/privacy)*
-- **Mullvad (Family)** - `https://family.dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
-- **AdGuard (Public) - Family Protection** - `https://family.adguard-dns.com/dns-query` - *[Privacy policy](https://adguard.com/privacy.html)*
-- **Mullvad (Extended)** - `https://extended.dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
-- **Mullvad (All)** - `https://all.dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
-- **Cloudflare - Malware Protection** - `https://security.cloudflare-dns.com/dns-query` - *[Privacy policy](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/)*
-- **Cloudflare - Unfiltered** - `https://mozilla.cloudflare-dns.com/dns-query` - *[Privacy policy](https://developers.cloudflare.com/1.1.1.1/privacy/cloudflare-resolver-firefox/)*
-- **Cloudflare - Adult Content/Malware Protection** - `https://family.cloudflare-dns.com/dns-query` - *[Privacy policy](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/)*
+- **Mullvad (Unfiltered)** - `https://dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
+- **NextDNS** - `https://firefox.dns.nextdns.io/` - *[Privacy policy](https://nextdns.io/privacy)*
+- **Wikimedia** - `https://wikimedia-dns.org/dns-query` - *[Privacy policy](https://meta.wikimedia.org/wiki/Wikimedia_DNS#Privacy_policy)*
 
 **Or** you can add your own provider by selecting `Custom`, and entering your desired URL.
 
@@ -146,7 +143,7 @@ You may also notice connections to additional servers as part of this functional
 
 **How often the connection occurs**: Every browser launch, and periodically after.
 
-**Control**: You can disable this functionality by setting the following preferences in your `about:config`:
+**Control**: You can disable this functionality by setting the following preferences in your [`about:config`](about:config):
 
 - `dom.push.connection.enabled` -> `false`
 - `dom.push.userAgentID` -> ` `
@@ -177,7 +174,7 @@ Note that disabling this feature is **NOT** recommended.
 - `services.settings.poll_interval` -> `999999999`
 - `services.settings.server` -> ` `
 
-You'll **also** need to append `,firefox.settings.services.mozilla.com,firefox-settings-attachments.cdn.mozilla.net` to the value of `network.dns.localDomains` in your [`about:config`](about:config) *(or you can block `firefox.settings.services.mozilla.com` & `firefox-settings-attachments.cdn.mozilla.net` on the network level)*; though it is **NOT** recommended to disable or block this functionality.
+You'll **also** need to append `,firefox.settings.services.mozilla.com,firefox-settings-attachments.cdn.mozilla.net` to the value of `network.dns.localDomains` in your [`about:config`](about:config) *(or you can block `firefox.settings.services.mozilla.com` and `firefox-settings-attachments.cdn.mozilla.net` on the network level)*; though it is **NOT** recommended to disable or block this functionality.
 
 You can also disable certain individual parts of this functionality if desired by setting the following preferences in your [`about:config`](about:config):
 
@@ -185,7 +182,6 @@ You can also disable certain individual parts of this functionality if desired b
 - **[CRLite](https://blog.mozilla.org/security/2020/01/09/crlite-part-1-all-web-pki-revocations-compressed/) filters**: `security.remote_settings.crlite_filters.enabled` -> `false`
 - **Fingerprinting Protection Overrides**: `privacy.fingerprintingProtection.remoteOverrides.enabled` -> `false` *(Note that the overrides may still be fetched with this pref disabled; your browser will just ignore them)*
 - **[Intermediate certificate](https://support.globalsign.com/ca-certificates/intermediate-certificates/overview-intermediate-certificates) downloads**: `security.remote_settings.intermediates.enabled` -> `false`
-- **[Restricted domain](https://support.mozilla.org/kb/quarantined-domains) lists**: `extensions.remoteSettings.disabled` -> `true`
 - **[Tracking blocklists](https://support.mozilla.org/kb/trackers-and-scripts-firefox-blocks-enhanced-track)**: `browser.safebrowsing.provider.mozilla.lists` -> `disabled`
 
 Note that disabling this functionality is **NOT** recommended.
