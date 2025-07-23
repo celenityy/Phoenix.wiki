@@ -34,7 +34,7 @@ Note that this list is not exhaustive...
 - Disables [interaction measurements](https://searchfox.org/mozilla-central/source/browser/components/places/Interactions.sys.mjs)
 - Disables [LaterRun](https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues/41568)
 - Disables [Link Prefetching](https://developer.mozilla.org/docs/Glossary/Prefetch)
-- Disables logging [domains blocked as part of Firefox's Enhanced Tracking Protection](https://support.mozilla.org/kb/enhanced-tracking-protection-firefox-desktop?as=u#w_what-enhanced-tracking-protection-blocks) in `about:protections`
+- Disables logging [domains blocked as part of Firefox's Enhanced Tracking Protection](https://support.mozilla.org/kb/enhanced-tracking-protection-firefox-desktop#w_what-enhanced-tracking-protection-blocks) in `about:protections`
 - Disables Menu & Toolbar speculative connections
 - Disables [Network Connectivity Checks](https://bugzilla.mozilla.org/1460537)
 - Disables the Network Predictor
@@ -55,7 +55,7 @@ Note that this list is not exhaustive...
 - Enables global toggles for controlling the camera/microphone in WebRTC
 - Enables [SmartBlock](https://blog.mozilla.org/security/2021/03/23/introducing-smartblock/), with support for embeds/placeholders to make certain resources click to load
 - Enables [State Partitioning](https://developer.mozilla.org/docs/Web/Privacy/State_Partitioning)
-- Enables [Strict Enhanced Tracking Protection *(ETP Strict)*](https://support.mozilla.org/kb/enhanced-tracking-protection-firefox-desktop?as=u#w_strict-enhanced-tracking-protection)
+- Enables [Strict Enhanced Tracking Protection *(ETP Strict)*](https://support.mozilla.org/kb/enhanced-tracking-protection-firefox-desktop#w_strict-enhanced-tracking-protection)
 - Enables [Total Cookie Protection (dFPI)](https://blog.mozilla.org/security/2021/02/23/total-cookie-protection/)
 - Explicitly disables [EDNS Client Subnet (ECS)](https://wikipedia.org/wiki/EDNS_Client_Subnet) for [DNS over HTTPS](https://support.mozilla.org/kb/dns-over-https)
 - Explicitly disables [Hyperlink Auditing *(Click Tracking)*](https://www.bleepingcomputer.com/news/software/major-browsers-to-prevent-disabling-of-click-tracking-privacy-risk/)
@@ -157,7 +157,7 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 - Enables [Certificate Transparency](https://wiki.mozilla.org/SecurityEngineering/Certificate_Transparency)
 - Enables the `credentialless` Cross-Origin-Embedder-Policy (COEP) header
 - Enables [CRLite](https://blog.mozilla.org/security/2020/01/09/crlite-part-1-all-web-pki-revocations-compressed/) revocation checks *([without deferral to OCSP](https://bugzilla.mozilla.org/buglist.cgi?bug_id=1429800,1670985,1753071))*
-- Enables [DNS over HTTPS](https://support.mozilla.org/kb/dns-over-https) with [Max Protection](https://support.mozilla.org/kb/dns-over-https?as=u#w_max-protection) *(without fallback)* by default, via [Quad9](https://quad9.net/)
+- Enables [DNS over HTTPS](https://support.mozilla.org/kb/dns-over-https) with [Max Protection](https://support.mozilla.org/kb/dns-over-https#w_max-protection) *(without fallback)* by default, via [Quad9](https://quad9.net/)
 - Enables an [enhanced blocklist of malicious/undesirable extensions](https://codeberg.org/celenity/Phoenix/src/branch/pages/build/policies/blocklist-spec.json) *(in addition to [Mozilla's Add-on Blocklist](https://support.mozilla.org/kb/add-ons-cause-issues-are-on-blocklist))*
 - Explicitly enables [Fission](https://wiki.mozilla.org/Project_Fission) *(Per-site process isolation)*
 - Enables [GPU sandboxing](https://www.ghacks.net/2023/01/17/firefox-110-will-launch-with-gpu-sandboxing-on-windows/)

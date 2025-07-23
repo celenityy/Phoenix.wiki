@@ -228,6 +228,8 @@ www.**ivpn.net** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or
 
 www.**jamesfmackenzie.com** - Requires `javascript.options.wasm` set to `true` for **[Commander Keen](https://www.jamesfmackenzie.com/chocolatekeen/)**
 
+www.**jasonhealth.com**- Requires `network.http.referer.XOriginPolicy` set to `0` for search - *(https://gitlab.com/celenityy/Phoenix/-/issues/3)*
+
 www.**jerseymikes.com** - Requires `network.http.referer.XOriginPolicy` set to `0` for Order Checkout/Payment
 
 webchat.**kde.org** - Requires `javascript.options.wasm` set to `true` for core functionality
