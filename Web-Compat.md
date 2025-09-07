@@ -50,6 +50,8 @@ app.**plex.tv** - Requires DRM for playback of certain movies & TV shows provide
 
 www.**pornhub.com** - Requires permission granted to extract *(randomized)* canvas data for thumbnail seeking
 
+**typst.app** - Requires `dom.postMessage.sharedArrayBuffer.withCOOP_COEP` set to `true` - *https://codeberg.org/celenity/Phoenix/issues/181*
+
 open.**spotify.com** - Requires DRM for audio playback *(https://codeberg.org/celenity/Phoenix/issues/108)*
 
 **threejs.org** - Requires `dom.webgpu.enabled` set to `true` for core functionality
