@@ -114,23 +114,6 @@ You can also disable DNS over HTTPS entirely by setting `network.trr.mode` to `5
 
 **Control**: This request can be disabled by appending `,addons.mozilla.org` to the value of `network.dns.localDomains` in your [`about:config`](about:config) *(or by blocking `addons.mozilla.org` on the network level)*; though it is **NOT** recommended to disable or block this connection.
 
-### [Online Certificate Status Protocol (OCSP) Checks](https://wikipedia.org/wiki/Online_Certificate_Status_Protocol)
-
-- `http://ocsp.digicert.com/` - *[Privacy policy](https://privacy.digicert.com/policies/)*
-- `http://ocsp.globalsign.com/*` - *[Privacy policy](https://www.globalsign.com/repository/globalsign-privacy-policy.pdf)*
-- `http://r10.o.lencr.org/` - *[Privacy policy](https://letsencrypt.org/privacy/)*
-- `http://r11.o.lencr.org/` - *[Privacy policy](https://letsencrypt.org/privacy/)*
-
-You may also notice connections to additional servers as part of this functionality *(as specified by website operators)*, but the above specifically are known to result from default connections.
-
-**Purpose**: Validates HTTPS certificates.
-
-**Type(s) of data shared**: User Agent, public IP address.
-
-**How often the connection occurs**: Every time you connect to a server that doesn't support [CRLite](https://blog.mozilla.org/security/2020/01/09/crlite-part-1-all-web-pki-revocations-compressed/) or [OCSP stapling](https://wikipedia.org/wiki/OCSP_stapling).
-
-**Control**: This functionality can be disabled by setting `security.OCSP.enabled` to `0` in your [`about:config`](about:config), **or** on **Desktop**, you can navigate to [`about:preferences#privacy`](about:preferences#privacy), scroll to the `Security` section, and uncheck the box to the left of `Query OCSP responder servers to confirm the current validity of certificates` *(under `Certificates`)*; though it is **NOT** recommended to disable this feature.
-
 ### [Push Service](https://mozilla-push-service.readthedocs.io/en/latest/)
 
 - `wss://push.services.mozilla.com/`
