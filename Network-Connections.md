@@ -259,8 +259,6 @@ You can also disable updates for the `Firefox DevTools ADB Extension` by setting
 
 - `https://api.accounts.firefox.com/v1/account/attached_clients`
 - `https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=*`
-- `https://profile.accounts.firefox.com/v1/avatar/b`
-- `https://profile.accounts.firefox.com/v1/profile`
 - `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/*/info/collections`
 - `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/*/info/configuration`
 - `https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/*/storage/*`
