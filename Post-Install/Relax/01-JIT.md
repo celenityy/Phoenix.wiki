@@ -14,8 +14,6 @@ By default, Phoenix disables JavaScript [Just-in-time Compilation (JIT)](https:/
 
 * Set the values of **`javascript.options.baselinejit`**, **`javascript.options.ion`**, **`javascript.options.jit_trustedprincipals`**, **`javascript.options.jithints`**, **`javascript.options.native_regexp`**, & **`javascript.options.wasm_baselinejit`** to **`true`**.
 
-* Set the value of **`javascript.options.main_process_disable_jit`** to **`false`**.
-
 ## user.js
 
 Add the following to your `user.js` file if you would **only** like to re-enable JIT for **extensions**:
@@ -31,7 +29,6 @@ user_pref("javascript.options.baselinejit", true);
 user_pref("javascript.options.ion", true);
 user_pref("javascript.options.jit_trustedprincipals", true);
 user_pref("javascript.options.jithints", true);
-user_pref("javascript.options.main_process_disable_jit", false);
 user_pref("javascript.options.native_regexp", true);
 user_pref("javascript.options.wasm_baselinejit", true);
 ```
