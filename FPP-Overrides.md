@@ -155,6 +155,7 @@ ___
 - `the-apothecary.club` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
 - `unredacted.org` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
 - `utwente.io` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
+- `vcsynctester.com` ***(In first party contexts)*** -> `-ReduceTimerPrecision`: Disables reduced timer precision by default *(Fixes display issues, see [https://codeberg.org/celenity/Phoenix/issues/190](https://codeberg.org/celenity/Phoenix/issues/190))*
 - `we2.ee` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
 - `yatrix.org` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
 
