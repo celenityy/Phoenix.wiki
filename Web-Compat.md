@@ -30,6 +30,8 @@ search.**brave.com** - Requires permission granted to extract *(randomized)* can
 
 www.**coolmathgames.com** - Some games may require permission granted to extract *(randomized)* canvas data
 
+**Discourse** instances *(ex. `coop.pavilion.tech`, `discourse.gnome.org`, `discuss.privacyguides.net`, `discussion.dsausa.org`, `forums.mst3k.com`, `meta.discourse.org`)* - Requires `javascript.options.baselinejit` set to `true` to fix performance issues when entering text - *[https://codeberg.org/celenity/Phoenix/issues/189](https://codeberg.org/celenity/Phoenix/issues/189)*
+
 **eden.net.nz** - The `SharedArrayBuffer` test *(`https://eden.net.nz/test/sab.html`)* requires `dom.postMessage.sharedArrayBuffer.withCOOP_COEP` set to `true` - *https://codeberg.org/celenity/Phoenix/issues/139*
 
 **favicon.io** - Requires permission granted to extract *(randomized)* canvas data
