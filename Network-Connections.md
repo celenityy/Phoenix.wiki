@@ -173,6 +173,8 @@ Note that disabling this functionality is **NOT** recommended.
 
 - `https://safebrowsing.ironfoxoss.org/v4/fullHashes:find?$ct=application/x-protobuf&*`
 - `https://safebrowsing.ironfoxoss.org/v4/threatListUpdates:fetch?$ct=application/x-protobuf&*`
+- `https://safebrowsing.ironfoxoss.org/v5/hashes:search?*`
+- `https://safebrowsing.ironfoxoss.org/v5/hashLists:batchGet?*`
 
 **Operator**: [IronFox OSS](https://ironfoxoss.org/) - *[Privacy policy](https://codeberg.org/celenity/Phoenix/wiki/Transparency#google-safe-browsing)*
 
@@ -182,7 +184,12 @@ Note that disabling this functionality is **NOT** recommended.
 
 **How often the connection occurs**: Every browser launch, and every 30 minutes after.
 
-**Control**: You can use Google's standard, unproxied Safe Browsing endpoint instead of the IronFox proxy if preferred, by setting `browser.safebrowsing.provider.google4.lists` to **match** the value of `browser.safebrowsing.provider.google4.lists.default` in your [`about:config`](about:config).
+**Control**: You can use Google's standard, unproxied Safe Browsing endpoint instead of the IronFox proxy if preferred, by setting the following preferences in your [`about:config`](about:config):
+
+- `browser.safebrowsing.provider.google4.gethashURL` -> `https://safebrowsing.googleapis.com/v4/fullHashes:find?$ct=application/x-protobuf&key=%GOOGLE_SAFEBROWSING_API_KEY%&$httpMethod=POST`
+- `browser.safebrowsing.provider.google4.updateURL` -> `https://safebrowsing.googleapis.com/v4/threatListUpdates:fetch?$ct=application/x-protobuf&key=%GOOGLE_SAFEBROWSING_API_KEY%&$httpMethod=POST`
+- `browser.safebrowsing.provider.google5.gethashURL` -> `https://safebrowsing.googleapis.com/v5/hashes:search?key=%GOOGLE_SAFEBROWSING_API_KEY%`
+- `browser.safebrowsing.provider.google5.updateURL` -> `https://safebrowsing.googleapis.com/v5/hashLists:batchGet?key=%GOOGLE_SAFEBROWSING_API_KEY%`
 
 **Or**, to disable Safe Browsing entirely:
 
