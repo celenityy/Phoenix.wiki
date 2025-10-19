@@ -160,6 +160,7 @@ ___
 - `vcsynctester.com` ***(In first party contexts)*** -> `-ReduceTimerPrecision`: Disables reduced timer precision by default *(Fixes display issues, see [https://codeberg.org/celenity/Phoenix/issues/190](https://codeberg.org/celenity/Phoenix/issues/190))*
 - `we2.ee` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
 - `yatrix.org` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
+- `zennioptical.com` ***(In first party contexts)*** -> `-CanvasExtractionFromThirdPartiesIsBlocked`: Allows `fittingbox.com` to extract randomized canvas data *(Unbreaks the `Try on` feature)*
 
 ___
 
@@ -180,6 +181,7 @@ ___
 - `discord.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for uploading profile pictures)*
 - `favicon.io` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for downloading converted files)*
 - `figma.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for display of certain elements)*
+- `fittingbox.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(ex. Unbreaks the `Try on` feature on `zennioptical.com`)*
 - `gitlab.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for uploading profile pictures)*
 - `gsi.go.jp` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Causes complete breakage, ex. [https://maps.gsi.go.jp/index_3d.html?z=16&lat=35.653225&lon=139.73539700000003&pxsize=1024&ls=std#&cpx=-54.107&cpy=162.515&cpz=99.300&cux=-0.518&cuy=0.245&cuz=0.820&ctx=1.324&cty=20.508&ctz=33.599&a=1&b=0&dd=0](https://maps.gsi.go.jp/index_3d.html?z=16&lat=35.653225&lon=139.73539700000003&pxsize=1024&ls=std#&cpx=-54.107&cpy=162.515&cpz=99.300&cux=-0.518&cuy=0.245&cuz=0.820&ctx=1.324&cty=20.508&ctz=33.599&a=1&b=0&dd=0))*
 - `harkins.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for seat selection, see [https://github.com/brave/brave-browser/issues/35750](https://github.com/brave/brave-browser/issues/35750))*
@@ -198,6 +200,7 @@ ___
 - `viliusle.github.io` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for extracting/saving projects, see [https://codeberg.org/celenity/Phoenix/issues/68](https://codeberg.org/celenity/Phoenix/issues/68))*
 - `watchduty.org` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Fixes display issues)*
 - `x.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for uploading profile pictures)*
+- `zennioptical.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`:  Allows `fittingbox.com` to extract randomized canvas data *(Unbreaks the `Try on` feature)*
 
 ___
 
