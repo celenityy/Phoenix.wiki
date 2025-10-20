@@ -119,6 +119,7 @@ These overrides **relax** fingerprinting protection for the specified website(s)
 
 ___
 
+- `abeto.co` ***(In first party contexts)*** -> `-WebGLRenderCapability`: Disables spoofing WebGL Render Capability by default *(Required for text rendering, see [https://codeberg.org/celenity/Phoenix/issues/192](https://codeberg.org/celenity/Phoenix/issues/192))*
 - `arcticfoxes.net` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
 - `aria.im` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
 - `bahn.expert` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(see [https://codeberg.org/celenity/Phoenix/issues/157](https://codeberg.org/celenity/Phoenix/issues/157))*
