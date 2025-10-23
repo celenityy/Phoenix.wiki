@@ -128,6 +128,7 @@ ___
 - `chipotle.com` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes estimated arrival times/order confirmation time)*
 - `cinny.in` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
 - `citybbq.com` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes estimated delivery times)*
+- `cryptpad.fr` ***(In first party contexts)*** -> `-CanvasExtractionFromThirdPartiesIsBlocked`: Allows `cryptpad.info` to extract randomized canvas data *(Unbreaks display of certain elements)*
 - `discord.com` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
 - `doordash.com` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes estimated delivery times)*
 - `duesen.chat` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
@@ -180,6 +181,7 @@ ___
 
 - `brave.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Fixes display issues on Brave Search Maps)*
 - `bsky.app` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for uploading profile pictures)*
+- `cryptpad.fr` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows `cryptpad.info` to extract randomized canvas data *(Unbreaks display of certain elements)*
 - `discord.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for uploading profile pictures)*
 - `favicon.io` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for downloading converted files)*
 - `figma.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for display of certain elements)*
