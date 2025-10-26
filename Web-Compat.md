@@ -14,7 +14,9 @@ ___
 
 **Extensions**:
 
-**[Proton Pass](https://addons.mozilla.org/firefox/addon/proton-pass/)** - Requires `extensions.webextensions.base-content-security-policy.v3` set to `script-src 'self' 'wasm-unsafe-eval'; upgrade-insecure-requests;` for password generation and buttons to work properly *(https://codeberg.org/celenity/Phoenix/issues/133)*
+**[Proton Pass](https://addons.mozilla.org/addon/78272b6fa58f4a1abaac99321d503a20@proton.me)** - Requires `extensions.webextensions.base-content-security-policy.v3` set to `script-src 'self' 'wasm-unsafe-eval'; upgrade-insecure-requests;` for password generation and buttons to work properly *([https://codeberg.org/celenity/Phoenix/issues/133](https://codeberg.org/celenity/Phoenix/issues/133))*
+
+**[Yomitan](https://addons.mozilla.org/addon/{6b733b82-9261-47ee-a595-2dda294a4d08})** - Requires `extensions.webextensions.base-content-security-policy.v3` set to `script-src 'self' 'wasm-unsafe-eval'; upgrade-insecure-requests;` to download dictionaries *([https://gitlab.com/celenityy/Phoenix/-/issues/4](https://gitlab.com/celenityy/Phoenix/-/issues/4) + [https://github.com/yomidevs/yomitan/issues/2122](https://github.com/yomidevs/yomitan/issues/2122))* 
 
 ___
 
