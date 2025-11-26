@@ -8,7 +8,7 @@
 
 Please report any issues or inaccuracies!
 
-*Last updated March 22, 2025*
+*Last updated October 16, 2025*
 
 ### ⚠️ Avoid forks if possible
 

@@ -10,7 +10,7 @@ Note that this list is not exhaustive...
 
 - Blocks cookie banners using Firefox's built-in [Cookie Banner Reduction](https://support.mozilla.org/kb/cookie-banner-reduction) & [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin)
 - Blocks known tracking resources using Firefox's built-in [Tracking Protection](https://support.mozilla.org/kb/trackers-and-scripts-firefox-blocks-enhanced-track) *([with the `strict` *(level 2)* list](https://searchfox.org/mozilla-central/source/toolkit/components/nimbus/FeatureManifest.yaml#2804))* & [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin)
-- Blocks websites from accessing geolocation by default
+- Blocks websites from prompting to access geolocation by default
 - Clears active logins *(sessions)* on exit by default
 - Clears browsing history on exit by default
 - Clears cache on exit by default
@@ -23,7 +23,7 @@ Note that this list is not exhaustive...
 - Disables the [Beacon API](https://developer.mozilla.org/docs/Web/API/Beacon_API) *([`Navigator.sendBeacon`](https://developer.mozilla.org/docs/Web/API/Navigator/sendBeacon))*
 - Disables bypassing the proxy *(if configured)* [for system connections that include the `bypassProxy` flag](https://bugzilla.mozilla.org/show_bug.cgi?id=1732792)
 - Disables [Captive Portal Detection](https://www.eff.org/deeplinks/2017/08/how-captive-portals-interfere-wireless-security-and-privacy)
-- Disables collection & generation of background thumbnails
+- Disables collection and generation of background thumbnails
 - Disables coloring of visited links
 - Disables disk caching
 - Disables [DNS over HTTPS](https://support.mozilla.org/kb/dns-over-https) Connectivity Checks
@@ -35,7 +35,7 @@ Note that this list is not exhaustive...
 - Disables [LaterRun](https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues/41568)
 - Disables [Link Prefetching](https://developer.mozilla.org/docs/Glossary/Prefetch)
 - Disables logging [domains blocked as part of Firefox's Enhanced Tracking Protection](https://support.mozilla.org/kb/enhanced-tracking-protection-firefox-desktop#w_what-enhanced-tracking-protection-blocks) in `about:protections`
-- Disables Menu & Toolbar speculative connections
+- Disables Menu and Toolbar speculative connections
 - Disables [Network Connectivity Checks](https://bugzilla.mozilla.org/1460537)
 - Disables the Network Predictor
 - Disables [Preconnect](https://developer.mozilla.org/docs/Web/HTML/Attributes/rel/preconnect)
@@ -80,14 +80,14 @@ Note that this list is not exhaustive...
 - Proxies connections made as part of [Google Safe Browsing](https://feeding.cloud.geek.nz/posts/how-safe-browsing-works-in-firefox/)
 - Removes [cached files from browser windows opened with external applications](https://bugzilla.mozilla.org/buglist.cgi?bug_id=302433,1738574)
 - Removes files deleted in Firefox from session list & history
-- Removes privacy-invasive [AI Chatbot providers](https://support.mozilla.org/kb/ai-chatbot#w_learn-about-chatbot-providers) - `Anthropic Claude`, `ChatGPT`, `Google Gemini`, and `Le Chat Mistral`
+- Removes privacy-invasive [AI Chatbot providers](https://support.mozilla.org/kb/ai-chatbot#w_learn-about-chatbot-providers) - `Anthropic Claude`, `ChatGPT`, `Google Gemini`, `Le Chat Mistral`, and `Microsoft Copilot`
 - Restricts tracking referers
 - Sets the default AI Chatbot *(if enabled)* to [DuckDuckGo](https://duckduckgo.com/duckduckgo-help-pages/aichat/)
 - Sets the default network Geolocation provider to [BeaconDB](https://beacondb.net/) *(instead of [Google](https://www.google.com/intl/en/privacy/lsf.html))*
 - Sets the default search engine to [DuckDuckGo](https://duckduckgo.com/) *(instead of Google)*
 - Strips URL tracking parameters using Firefox's built-in [Query Stripping](https://firefox-source-docs.mozilla.org/toolkit/components/antitracking/anti-tracking/query-stripping/index.html) *(with an extended list of parameters to match Brave and LibreWolf)* & [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin)
 - Trims [cross-origin referers](https://wiki.mozilla.org/Security/Referrer) *(Like Safari)*
-- Uses the proxy (if configured) for remote DNS lookups
+- Uses the proxy *(if configured)* for remote DNS lookups
 - Warns users when attempting to switch tabs in a window being shared over WebRTC
 - When reporting false positives found in Google Safe Browsing, sends the URL *only* to Google instead of sending the URL to both Google *and* Mozilla + your locale to Mozilla
 
@@ -130,7 +130,6 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 - Blocks insecure mixed display content on secure websites
 - Blocks insecure mixed object subrequests on secure websites
 - Blocks `remoteTypes` from triggering process switches they shouldn't be able to
-- Blocks websites [from downloading an infinite number of files to protect against denial of service](https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues/41764)
 - Checks for extension updates `hourly` *(instead of once every `24 hours`...)*
 - Disables [Accessibility Services](https://web.archive.org/web/20240608190300/support.mozilla.org/en-US/kb/accessibility-services) by default
 - Disables Address Bar URL trimming
@@ -140,7 +139,7 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 - Disables Firefox's [built-in Password Manager](https://support.mozilla.org/kb/manage-your-logins-firefox-password-manager) by default
 - Disables [formless capture of log-in credentials](https://bugzilla.mozilla.org/show_bug.cgi?id=1166947)
 - Disables [GNOME Shell Integration](https://searchfox.org/mozilla-central/source/browser/components/shell/nsGNOMEShellService.cpp)
-- Disables [Graphite](https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=firefox+graphite) & [OpenType SVG](https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=firefox+svg) fonts
+- Disables [Graphite](https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=firefox+graphite) and [OpenType SVG](https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=firefox+svg) fonts
 - Disables [insecure background requests in HTTPS-Only Mode](https://bugzilla.mozilla.org/buglist.cgi?bug_id=1642387,1660945)
 - Disables JavaScript in [PDF.js](https://mozilla.github.io/pdf.js/)
 - Disables JavaScript [Just-in-time Compilation (JIT)](https://microsoftedge.github.io/edgevr/posts/Super-Duper-Secure-Mode/)
@@ -191,16 +190,13 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 
 ## 💡 Enhancements
 
-- Adds a curated list of [recommended extensions](https://phoenix.celenity.dev/recommended-extensions) under the `Recommendations` tab in `about:addons`
 - Adds support for syncing more preferences with [Firefox Sync](https://www.mozilla.org/firefox/features/sync/) *(if enabled)*
 - Adds various privacy-respecting search engines - `DuckDuckGo (HTML)`, `DuckDuckGo (Lite)`, `DuckDuckGo (No AI)`, `Marginalia`, `Mojeek`, `Startpage`, and `Startpage (EU)`.
-- Allows configuring settings related to [AI](https://support.mozilla.org/kb/ai-chatbot#w_learn-about-chatbot-providers) in [Firefox Labs](https://support.mozilla.org/kb/firefox-labs-explore-experimental-features-firefox) *(`about:preferences#experimental`)*
 - Allows `LocalCDN` *(if installed)* to run on [quarantined domains](https://support.mozilla.org/kb/quarantined-domains) by default
 - Allows `Mullvad Browser Extension` *(if installed)* to run on [quarantined domains](https://support.mozilla.org/kb/quarantined-domains) by default
 - Always displays the [Bookmarks Toolbar](https://support.mozilla.org/kb/bookmarks-toolbar-display-favorite-websites) by default
 - Always displays a `reveal password` button in [`password` `<input>` types](https://developer.mozilla.org/docs/Web/HTML/Element/input/password)
 - Automatically exports bookmarks to `HTML` on exit by default
-- Automatically translates webpages via [Firefox Translations](https://support.mozilla.org/kb/website-translation) by default
 - Blocks [media autoplay](https://support.mozilla.org/kb/block-autoplay) by default
 - Blocks web notifications by default
 - Cleans up the default UI/customization state
@@ -236,11 +232,9 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 - Enables a cursor spinning animation when websites are loading by default
 - Enables debugging `chrome` by default
 - Enables debugging `DOM` by default
-- Enables [dynamic filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-quick-guide) in uBlock Origin by default
 - Enables an experimental UI for managing profiles
 - Enables a fire button in Private Browsing Windows to reset session
 - Enables Firefox Home [Wallpapers](https://support.mozilla.org/kb/customize-your-wallpapers)
-- Enables [Firefox Labs](https://support.mozilla.org/kb/firefox-labs-explore-experimental-features-firefox) *(`about:preferences#experimental`)*
 - Enables Firefox's newer `Felt privacy` design for Certificate Errors and Private Browsing windows
 - Enables [long line wrapping in developer tools](https://discourse.mozilla.org/t/long-line-wrapping-in-developer-tools-css-editor-and-debugger-code-views/47058) by default
 - Enables long line wrapping in `view-source:` by default
@@ -255,14 +249,13 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 - Enables support for custom CSS by default
 - Enables the `Unload Tab` context menu item
 - Enables the `View Image Info` context menu item
-- Exposes the ability to disable browser animations (`toolkit.cosmeticAnimations.enabled`) in the `about:config` by default
 - Exposes the ability to disable UI animations (`ui.prefersReducedMotion`) in the `about:config` by default
 - Exposes the ability to enable [dynamic rounding of content dimensions](https://bugzilla.mozilla.org/show_bug.cgi?id=1407366) (`privacy.resistFingerprinting.letterboxing`) in the `about:config` by default
 - Exposes the ability to log geolocation requests (`geo.provider.network.logging.enabled`) in the `about:config` by default
 - Exposes the ability to log policies (`browser.policies.loglevel`) in the `about:config` by default
 - Exposes the ability to prevent the Permission Manager from writing to disk (`permissions.memory_only`) in the `about:config` by default
 - Fixes [IPv6 connectivity when DNS over HTTPS is enabled](https://codeberg.org/divested/brace/pulls/5)
-- Forces pop-up windows to open in new tabs instead by default
+- Forces pop-ups to open in new tabs instead of windows by default
 - Highlights all Findbar *(Ctrl + F)* results by default
 - Highlights syntax in `view-source:` by default
 - Includes a set of granular overrides to unbreak websites with [FPP](https://support.mozilla.org/kb/firefox-protection-against-fingerprinting#w_suspected-fingerprinters) *(via `privacy.fingerprintingProtection.granularOverrides`)* by default
@@ -270,8 +263,6 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 - Leaves the `Bookmarks` menu open after selecting a website by default
 - Limits what events can cause pop-ups by default
 - Opens bookmarks in new tabs by default
-- Opens `PDF`s [inline](https://bugzilla.mozilla.org/show_bug.cgi?id=1772569) by default *(where possible)*
-- Opens search results in new tabs by default
 - Prevents private windows from appearing as separate icons in the taskbar on Windows
 - Prevents scripts from moving, resizing, and messing with windows
 - Prevents websites from [dictating whether autofilling credentials is allowed](https://blog.0xbadc0de.be/archives/124)
@@ -301,7 +292,7 @@ In order to combat fingerprinting, Phoenix enables Mozilla's [Suspected Fingerpr
 - Disables [DNS Over HTTPS/Trusted Recursive Resolver (TRR)](https://firefox-source-docs.mozilla.org/networking/dns/dns-over-https-trr.html) Automatic Rollout
 - Disables [DNS Over HTTPS/Trusted Recursive Resolver (TRR)](https://firefox-source-docs.mozilla.org/networking/dns/dns-over-https-trr.html) Confirmation Request Telemetry
 - Disables [Fakespot](https://www.fakespot.com/)
-- Disables Feedback prompts
+- Disables feedback prompts
 - Disables Firefox Focus promotions
 - Disables Firefox mobile promotions
 - Disables [Firefox Relay](https://relay.firefox.com/) by default

@@ -10,9 +10,7 @@ Phoenix for Android enables a *slightly different* set of protections *([targets
 
 - Phoenix for Android **doesn't** block first-party canvas data extraction *(`-CanvasImageExtractionPrompt`)*, due to prompts unfortunately not being supported on Android. **Third parties are still blocked from extracting canvas data, and canvas data is still randomized when extracted.**
 
-Phoenix for Android **additionally**:
-
-- Enables [dynamic rounding of content dimensions](https://bugzilla.mozilla.org/show_bug.cgi?id=1407366) **regardless of configuration**
+- Phoenix **Extended** for Android also disables [WebGL](https://blog.browserscan.net/docs/webgl-fingerprinting) *(On Desktop, regardless of Phoenix configuration, WebGL is always blocked by default via uBlock Origin. We can't control uBlock Origin on Android though, so we take this measure to disable it globally)*.
 
 ## Enhancements
 
