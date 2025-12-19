@@ -340,10 +340,6 @@ cinny.**the-apothecary.club** - Requires `javascript.options.wasm` set to `true`
 
 schildichat.**the-apothecary.club** - Requires `javascript.options.wasm` set to `true` for core functionality
 
-cinny.**transfem.dev** - Requires `javascript.options.wasm` set to `true` for core functionality
-
-element.**transfem.dev** - Requires `javascript.options.wasm` set to `true` for core functionality
-
 **twitter.com**/**x.com** - Requires `network.http.referer.XOriginPolicy` set to `1` *(or `0`)* for images to appear in DMs, and requires `media.peerconnection.ice.no_host` & `media.peerconnection.ice.relay_only` set to `false` for speaking in Spaces
 
 **uflix.cc** - Requires `network.http.referer.XOriginPolicy` set to `0` for video playback
