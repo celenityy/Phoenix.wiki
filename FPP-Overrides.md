@@ -103,6 +103,7 @@ ___
 - `twimg.com` ***(In third party contexts)*** -> `+CSSPrefersColorScheme`, `+JSDateTimeUTC`, `+JSLocale`: Enables timezone spoofing (as it doesn't need access), spoofs CSS `prefers-color-scheme`, and spoofs locale
 - `twitter.com` ***(In third party contexts)*** -> `+CSSPrefersColorScheme`, `+JSDateTimeUTC`: Enables timezone spoofing (as it doesn't need access), and spoofs CSS `prefers-color-scheme`
 - `usps.com` ***(In first party contexts)*** -> `+CanvasExtractionBeforeUserInputIsBlocked`, `+CanvasImageExtractionPrompt`: Blocks canvas data extraction before user input, to prevent it from prompting users despite not needing the permission
+- `vhlcentral.com` ***(In first party contexts)*** -> `+CanvasExtractionBeforeUserInputIsBlocked`, `+CanvasImageExtractionPrompt`: Blocks canvas data extraction before user input, to prevent it from prompting users despite not needing the permission
 - `vimeo.com` ***(In third party contexts)*** -> `+CSSPrefersColorScheme`, `+JSDateTimeUTC`: Enables timezone spoofing (as it doesn't need access), and spoofs CSS `prefers-color-scheme`
 - `vimeocdn.com` ***(In third party contexts)*** -> `+CSSPrefersColorScheme`, `+JSDateTimeUTC`: Enables timezone spoofing (as it doesn't need access), and spoofs CSS `prefers-color-scheme`
 - `x.com` ***(In third party contexts)*** -> `+CSSPrefersColorScheme`, `+JSDateTimeUTC`: Enables timezone spoofing (as it doesn't need access), and spoofs CSS `prefers-color-scheme`
