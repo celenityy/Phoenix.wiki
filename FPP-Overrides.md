@@ -133,6 +133,7 @@ ___
 - `aria.im` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
 - `bahn.expert` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(see [https://codeberg.org/celenity/Phoenix/issues/157](https://codeberg.org/celenity/Phoenix/issues/157))*
 - `bitcoinist.org` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
+- `calendly.com` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Ensures the proper timezone is set for scheduling appointments)*
 - `chatwave.org` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
 - `chipotle.com` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes estimated arrival times/order confirmation time)*
 - `cinny.in` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
