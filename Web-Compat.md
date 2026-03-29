@@ -14,11 +14,11 @@ ___
 
 **Extensions**:
 
-**[Bitwarden](https://addons.mozilla.org/addon/{446900e4-71c2-419f-a6a7-df9c091e268b})** - Requires `webextensions.native-messaging.max-input-message-bytes` set to `1048576` and `webextensions.native-messaging.max-output-message-bytes` set to `999999999` for biometrics
+**[Bitwarden](https://addons.mozilla.org/addon/{446900e4-71c2-419f-a6a7-df9c091e268b})** - Requires `webextensions.native-messaging.max-input-message-bytes` set to `1048576` and `webextensions.native-messaging.max-output-message-bytes` set to `2147483647` for biometrics
 
-**[KDE Plasma Integration](https://addons.mozilla.org/addon/plasma-browser-integration@kde.org)** - Requires `webextensions.native-messaging.max-input-message-bytes` set to `1048576` and `webextensions.native-messaging.max-output-message-bytes` set to `999999999` *([https://codeberg.org/celenity/Phoenix/issues/219](https://codeberg.org/celenity/Phoenix/issues/219))*
+**[KDE Plasma Integration](https://addons.mozilla.org/addon/plasma-browser-integration@kde.org)** - Requires `webextensions.native-messaging.max-input-message-bytes` set to `1048576` and `webextensions.native-messaging.max-output-message-bytes` set to `2147483647` *([https://codeberg.org/celenity/Phoenix/issues/219](https://codeberg.org/celenity/Phoenix/issues/219))*
 
-**[KeePassXC-Browser](https://addons.mozilla.org/addon/keepassxc-browser@keepassxc.org)** - Requires `webextensions.native-messaging.max-input-message-bytes` set to `1048576` and `webextensions.native-messaging.max-output-message-bytes` set to `999999999` *([https://codeberg.org/celenity/Phoenix/issues/219](https://codeberg.org/celenity/Phoenix/issues/219))*
+**[KeePassXC-Browser](https://addons.mozilla.org/addon/keepassxc-browser@keepassxc.org)** - Requires `webextensions.native-messaging.max-input-message-bytes` set to `1048576` and `webextensions.native-messaging.max-output-message-bytes` set to `2147483647` *([https://codeberg.org/celenity/Phoenix/issues/219](https://codeberg.org/celenity/Phoenix/issues/219))*
 
 **[Proton Pass](https://addons.mozilla.org/addon/78272b6fa58f4a1abaac99321d503a20@proton.me)** - Requires `extensions.webextensions.base-content-security-policy.v3` set to `script-src 'self' 'wasm-unsafe-eval'; upgrade-insecure-requests;` for password generation and buttons to work properly *([https://codeberg.org/celenity/Phoenix/issues/133](https://codeberg.org/celenity/Phoenix/issues/133))*
 
