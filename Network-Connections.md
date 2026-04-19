@@ -67,9 +67,9 @@ Note that disabling this feature is **NOT** recommended.
 
 ### [DNS over HTTPS](https://wikipedia.org/wiki/DNS_over_HTTPS)
 
-- `https://dns.quad9.net/dns-query`
+- `https://base.dns.mullvad.net/dns-query`
 
-**Operator**: [Quad9](https://quad9.net/) - *[Privacy policy](https://quad9.net/privacy/policy/)*
+**Operator**: [Mullvad VPN AB](https://mullvad.net/) - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
 
 **Purpose**: Provides encrypted domain name resolution.
 
@@ -77,21 +77,16 @@ Note that disabling this feature is **NOT** recommended.
 
 **How often the connection occurs**: Every time you connect to a domain.
 
-**Control**: You can change DNS providers by setting the values of `network.trr.custom_uri` & `network.trr.uri` in your [`about:config`](about:config) to your preferred provider's URL.
+**Control**: You can change DNS providers by setting the values of `network.trr.custom_uri` and `network.trr.uri` in your [`about:config`](about:config) to your preferred provider's URL.
 
 **Or** on **Desktop**, you can change DNS providers by navigating to [`about:preferences#privacy`](about:preferences#privacy) and scrolling to the bottom, where you'll find the `DNS over HTTPS` section. Under `Max Protection` -> `Choose provider:`, you can either select one of our presets:
 
-- **AdGuard** - `https://dns.adguard-dns.com/dns-query` - *[Privacy policy](https://adguard.com/privacy.html)*
-- **AdGuard (Unfiltered)** - `https://unfiltered.adguard-dns.com/dns-query` - *[Privacy policy](https://adguard.com/privacy.html)*
 - **Cloudflare** - `https://mozilla.cloudflare-dns.com/dns-query` - *[Privacy policy](https://developers.cloudflare.com/1.1.1.1/privacy/cloudflare-resolver-firefox/)*
 - **Cloudflare (Malware Protection)** - `https://security.cloudflare-dns.com/dns-query` - *[Privacy policy](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/)*
 - **DNS4EU (Ad Blocking)** - `https://noads.joindns4.eu/dns-query` - *[Privacy policy](https://www.joindns4.eu/privacy-policy)*
 - **DNS4EU (Protective)** - `https://protective.joindns4.eu/dns-query` - *[Privacy policy](https://www.joindns4.eu/privacy-policy)*
 - **DNS4EU (Unfiltered)** - `https://unfiltered.joindns4.eu/dns-query` - *[Privacy policy](https://www.joindns4.eu/privacy-policy)*
-- **Mullvad (Base)** - `https://base.dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
 - **Mullvad (Unfiltered)** - `https://dns.mullvad.net/dns-query` - *[Privacy policy](https://mullvad.net/help/privacy-policy)*
-- **NextDNS** - `https://firefox.dns.nextdns.io/` - *[Privacy policy](https://nextdns.io/privacy)*
-- **Wikimedia** - `https://wikimedia-dns.org/dns-query` - *[Privacy policy](https://meta.wikimedia.org/wiki/Wikimedia_DNS#Privacy_policy)*
 
 **Or** you can add your own provider by selecting `Custom`, and entering your desired URL.
 
