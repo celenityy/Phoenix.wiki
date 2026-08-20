@@ -1,4 +1,4 @@
-# Fingerprinting Protection Overrides
+# 🔍 Fingerprinting Protection Overrides
 
 By default, Phoenix [provides strong fingerprinting protection](./Features#-fingerprinting) via a hardened configuration of Mozilla's [Suspected Fingerprinters Protection *(FPP)*](https://support.mozilla.org/kb/firefox-protection-against-fingerprinting#w_suspected-fingerprinters).
 
@@ -10,13 +10,9 @@ This page is meant to serve as a reference and document the FPP overrides we set
 
 These overrides apply to **both** Android **and** Desktop.
 
-___
-
 ### Harden
 
 These overrides **strengthen** fingerprinting protection for the specified website(s):
-
-___
 
 - `aa.com`  ***(In first party contexts)*** -> `+CanvasExtractionBeforeUserInputIsBlocked`, `+CanvasImageExtractionPrompt`: Blocks canvas data extraction before user input, to prevent it from prompting users despite not needing the permission
 - `amazon.ae`  ***(In first party contexts)*** -> `+CanvasExtractionBeforeUserInputIsBlocked`, `+CanvasImageExtractionPrompt`: Blocks canvas data extraction before user input, to prevent it from prompting users despite not needing the permission
@@ -122,13 +118,9 @@ ___
 - `zoho.jp` ***(In first party contexts)*** -> `+CanvasExtractionBeforeUserInputIsBlocked`, `+CanvasImageExtractionPrompt`: Blocks canvas data extraction before user input, to prevent it from prompting users despite not needing the permission
 - `zoho.sa` ***(In first party contexts)*** -> `+CanvasExtractionBeforeUserInputIsBlocked`, `+CanvasImageExtractionPrompt`: Blocks canvas data extraction before user input, to prevent it from prompting users despite not needing the permission
 
-___
-
 ### Relax
 
 These overrides **relax** fingerprinting protection for the specified website(s):
-
-___
 
 - `abeto.co` ***(In first party contexts)*** -> `-WebGLRenderCapability`: Disables spoofing WebGL Render Capability by default *(Required for text rendering, see [https://codeberg.org/celenity/Phoenix/issues/192](https://codeberg.org/celenity/Phoenix/issues/192))*
 - `arcticfoxes.net` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
@@ -177,23 +169,16 @@ ___
 - `yatrix.org` ***(In first party contexts)*** -> `-JSDateTimeUTC`: Disables timezone spoofing by default *(Fixes display of time messages were sent)*
 - `zennioptical.com` ***(In first party contexts)*** -> `-CanvasExtractionFromThirdPartiesIsBlocked`: Allows `fittingbox.com` to extract randomized canvas data *(Unbreaks the `Try on` feature)*
 
-___
-
 ## Android
 
 These overrides **only** apply to **Android**.
-
-___
 
 ### Relax
 
 These overrides **relax** fingerprinting protection for the specified website(s):
 
-___
-
 - `brave.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Fixes display issues on Brave Search Maps)*
 - `bsky.app` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for uploading profile pictures)*
-- `cartes.app` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for display of certain elements)*
 - `cryptpad.fr` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows `cryptpad.info` to extract randomized canvas data *(Unbreaks display of certain elements)*
 - `discord.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for uploading profile pictures)*
 - `favicon.io` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for downloading converted files)*
@@ -207,15 +192,12 @@ ___
 - `jerseymikes.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Fixes map display issues)*
 - `jspaint.app` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required to save images, see [https://codeberg.org/celenity/Phoenix/issues/200](https://codeberg.org/celenity/Phoenix/issues/200))*
 - `letterboxd.com` ***(In first party contexts)*** -> `-ScreenRect`: Disables spoofing screen coordinates *(Required for the mobile (instead of desktop) page to display, see [https://github.com/webcompat/web-bugs/issues/150661](https://github.com/webcompat/web-bugs/issues/150661))*
-- `lokjo.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for display of certain elements)*
 - `namemc.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for skins to display)*
 - `mapple.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Fixes map display issues)*
 - `megacloud.blog` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for video playback)*
 - `megacloud.store` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for video playback)*
 - `mit.edu` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Causes breakage for Scratch games - ex. https://scratch.mit.edu/projects/1291454525/)*
 - `nperf.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Causes complete breakage)*
-- `openclimbing.org` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for display of certain elements)*
-- `osmapp.org` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for display of certain elements)*
 - `photopea.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Causes complete breakage)*
 - `piskelapp.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Fixes display issues, see [https://codeberg.org/celenity/Phoenix/issues/200](https://codeberg.org/celenity/Phoenix/issues/200))*
 - `pogo.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows `pogospike.com` to extract randomized canvas data *(Fixes display issues on games, ex. [https://www.pogo.com/games/word-whomp/play](https://www.pogo.com/games/word-whomp/play))*
@@ -229,20 +211,12 @@ ___
 - `x.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`: Allows randomized first party canvas data extraction *(Required for uploading profile pictures)*
 - `zennioptical.com` ***(In first party contexts)*** -> `-CanvasExtractionBeforeUserInputIsBlocked`, `-CanvasImageExtractionPrompt`:  Allows `fittingbox.com` to extract randomized canvas data *(Unbreaks the `Try on` feature)*
 
-___
-
 ## Desktop
 
 These overrides **only** apply to **Desktop**.
-
-___
 
 ### Relax
 
 These overrides **relax** fingerprinting protection for the specified website(s):
 
-___
-
 - `barnesandnoble.com` ***(In first party contexts)*** -> `-ScreenRect`: Disables spoofing screen coordinates *(Required for account sign-in)*
-
-___

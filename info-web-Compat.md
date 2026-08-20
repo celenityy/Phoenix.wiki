@@ -4,13 +4,9 @@ Documenting websites (and extensions) that have issues with Phoenix & why, as we
 
 Please report any breakage as you encounter it!
 
-___
-
 **Note for users of Android 10 and lower**:
 
 In order to fix display of emojis *(See [here](https://tmh.conlang.org/emoji-language/all-emoji.html) for a testing page)*, you may need to add `-FontVisibilityBaseSystem,-FontVisibilityLangPack` to `privacy.fingerprintingProtection.overrides`
-
-___
 
 **Extensions**:
 
@@ -22,9 +18,7 @@ ___
 
 **[Proton Pass](https://addons.mozilla.org/addon/78272b6fa58f4a1abaac99321d503a20@proton.me)** - Requires `extensions.webextensions.base-content-security-policy.v3` set to `script-src 'self' 'wasm-unsafe-eval'; upgrade-insecure-requests;` for password generation and buttons to work properly *([https://codeberg.org/celenity/Phoenix/issues/133](https://codeberg.org/celenity/Phoenix/issues/133))*
 
-**[Yomitan](https://addons.mozilla.org/addon/{6b733b82-9261-47ee-a595-2dda294a4d08})** - Requires `extensions.webextensions.base-content-security-policy.v3` set to `script-src 'self' 'wasm-unsafe-eval'; upgrade-insecure-requests;` to download dictionaries *([https://gitlab.com/celenityy/Phoenix/-/issues/4](https://gitlab.com/celenityy/Phoenix/-/issues/4) + [https://github.com/yomidevs/yomitan/issues/2122](https://github.com/yomidevs/yomitan/issues/2122))* 
-
-___
+**[Yomitan](https://addons.mozilla.org/addon/{6b733b82-9261-47ee-a595-2dda294a4d08})** - Requires `extensions.webextensions.base-content-security-policy.v3` set to `script-src 'self' 'wasm-unsafe-eval'; upgrade-insecure-requests;` to download dictionaries *([https://gitlab.com/celenityy/Phoenix/-/issues/4](https://gitlab.com/celenityy/Phoenix/-/issues/4) + [https://github.com/yomidevs/yomitan/issues/2122](https://github.com/yomidevs/yomitan/issues/2122))*
 
 **Websites**:
 

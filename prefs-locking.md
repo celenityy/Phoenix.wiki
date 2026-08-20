@@ -1,4 +1,4 @@
-# Locked preferences
+# 🔒 Locking Preferences
 
 The goal of this wiki page is to define a clear criteria for determining when to 'lock' certain preferences and functionality and when not to.
 
@@ -13,3 +13,4 @@ Generally speaking, I believe we should take the following into consideration:
 * Does it pose a detrimental risk to privacy and/or security? If so, it should be locked.
 
 One of the main goals of Phoenix is to **prevent** users from having to dig around and use custom 'override' files like this. Phoenix is supposed to be easy and accessible to use - so where viable, users should be able to change functionality via `about:preferences` or the `about:config`.
+

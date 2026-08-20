@@ -1,4 +1,4 @@
-# ⭐ Recommended Extensions
+# ➕ Recommended Extensions
 
 This page details a curated list of high quality extensions, that may or may not be useful to you, depending on your personal preference and use case. **Please note that it is strongly recommended to keep your installed extensions to a minimum; only get what you actually need/use**. Just because an extension is listed here doesn't necessarily mean you should use it, especially if you don't have a use for it.
 

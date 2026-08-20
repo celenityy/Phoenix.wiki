@@ -2,7 +2,7 @@
 
 This page serves to document connections commonly made by your browser with Phoenix installed. It will explain the purpose of each connection, what data is shared, and how to disable *(or override if applicable)* the connection if desired.
 
-Please also see [Transparency](Transparency.md) for more details.
+Please also see our [Privacy Notice](./Transparency-Privacy-Notice.md) for more details.
 
 ## Default
 

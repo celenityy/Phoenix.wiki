@@ -1,6 +1,6 @@
-# 🔒 Privacy Notice
+# 👁️ Privacy Notice
 
-*Also see [Network Connections](Network-Connections.md) for more details*.
+*Also see [Network Connections](./Transparency-Network-Connections.md) for more details*.
 
 Privacy Considerations when using Phoenix
 

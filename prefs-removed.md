@@ -2,8 +2,6 @@
 
 Preferences that were historically included in Phoenix, but no longer are:
 
-___
-
 ```sh
 "browser.download.enable_spam_prevention", true
 "browser.firefox-view.search.enabled", false
